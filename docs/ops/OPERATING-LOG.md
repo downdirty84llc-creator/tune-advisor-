@@ -14956,4 +14956,145 @@ $1,000–$10,000, with no midpoint presented for either.
 
 ---
 
-## Next entry: OL-0130
+## OL-0130 — 2026-11-30 inbox and lead intake
+
+**Run** 10:20:41Z–10:26:10Z, both read from the clock (T-116). Routine
+`/dd84-inbox-intake`, Class A. **Nothing was sent, forwarded, replied to,
+labelled, archived, marked, downloaded or followed** — the last covering a
+payment-update link, a permissions-approval URL and a brokerage's reset links.
+
+**Checkout** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `dcd39c2`, no
+`src/`, clean, **116 tracked files against the prompt's 28 — sixty-fifth run
+reporting the drift** (A-10).
+
+**Skeleton committed at `aa774b1`.** The weekend window produced more than the
+two quiet days before it, and the reads were the run's expensive part.
+
+**Output** `docs/ops/briefs/2026-11-30-inbox-intake.md`. **56 threads
+classified: 9 actionable, 7 mapped and verified unchanged, 40 no-action. New
+leads 0. New drafts 0.** 50 + 2 + 4 = 56, and 9 + 7 + 40 = 56.
+
+**A finish time drafted ahead of the clock was caught and replaced again — the
+sixth consecutive run.** The defect is no longer interesting as news; it is
+worth recording only because catching it in the draft rather than after
+publication is now the routine's reliable behaviour rather than a lucky one.
+
+### A developer account six days from closure, and the remedy is gated
+
+**One thread carried the whole ladder, and reading all three messages is what
+made it a finding rather than a reminder:** **"60 days" on 2026-10-07, read; "31
+days" on 2026-11-06, read; "7 days" on 2026-11-29, UNREAD.** **Deadline
+2026-12-06 — six days.**
+
+**The remedy is not quick, and the register did not have this part.** The notice
+requires **verifying the email address and phone number** and **publishing an
+app or an update to one**. **Publishing an app in six days is a project.** And
+**the phone half collides with a pending packet**: T-141 records that this
+platform's trader status publishes a phone number, which is what **A-17** has
+been pending on since October. **So the cheap half of the remedy is blocked on
+an unanswered packet and the other half is not cheap.** T-143 retitled;
+**T-262** raised for the collision, because the register showed the deadline
+without showing that one of its two remedies is gated.
+
+### A second card has failed on the same subscription
+
+**Three notices in four days, read together:** on **2026-11-26** a credit card
+went over its limit and the issuer approved the charge anyway (T-258), the
+charge being a monthly software subscription; on **2026-11-28** that same
+subscription **could not use the primary card and a backup card was charged
+instead** (`1a221917e3804380`, unread).
+
+**Two different cards have now failed to carry one recurring monthly software
+charge, two days apart.** **T-103 records this exact pattern from October** — a
+front-end renewal falling to a backup card after the primary refused — **so this
+is the second occurrence, on a different service and different cards.**
+
+**Withheld: both cards' last four digits (§5), the amount and order number (A-30
+— the amount is the same one the over-limit notice named and was withheld
+there), and the vendor.** **The shape is the point: the business is relying on
+fallback payment methods for recurring software.** **T-263, Critical.**
+
+### A dated decision expires tomorrow, unopened
+
+**T-248's 8% building increase lands 2026-12-01.** The thread was re-read
+directly today: **still UNREAD, five days on, still filed under promotions.**
+**Tomorrow it stops being a decision and becomes a fact.**
+
+### Four unread credential notices in eight days
+
+A brokerage notice (`1a21cf55897f3474`, 2026-11-27, unread) confirming **a
+username inquiry or a change to a username or password** makes **four credential
+or sign-in events in eight days, on four different platforms, all unread**: the
+processor sign-in (11-23), the Google Windows sign-in (11-24), the family
+account recovery (11-27) and this.
+
+**No conclusion is drawn and the innocent reading is entirely available** — one
+person tidying credentials over a holiday weekend produces exactly this pattern.
+**What is certain is that nobody has opened any of the four, so the innocent
+reading is assumed rather than established.** **Full legal name, reset links and
+the notice reference withheld.** **T-265, Normal**, because routine is the
+likeliest reading.
+
+### A permissions request on the account this repository sits on
+
+**A GitHub App installed on the account is requesting additional access**
+(`1a21dfd332a9546c`, unread). **The notice states that ignoring it leaves
+current permissions unchanged — so the safe default needs no action and there is
+no urgency, only a decision.** The account is the one **this public repository
+lives on**, so an app's access to it is not a private matter. **Installation
+identifier and approval URL withheld.** **The requested scopes were not read:
+the notice does not list them and the settings page was not opened, so the
+request is reported as existing, not as characterised.** Class G. **T-264.**
+
+### Money
+
+**An automatic payment left for an overseas software vendor**
+(`1a21cc5c473bbd3e`); **amount and payee withheld**, and **read from mail
+because that wallet's connector authorisation is expired** — which is why it is
+the first activity from it the record has seen in weeks. **T-266.**
+
+**Three more debit-card on/off pairs over the weekend, all three complete** —
+**per T-184 the pairs were looked for rather than halves reported.** T-104's
+programmatic pattern at three cycles in three days; T-205 retitled, no new row.
+
+**A prepaid-card statement is ready** for a channel **T-55 records as absent
+from the venture registry**. **A credit-monitoring service reports a new high
+credit amount and a consumer lender sent a personal-loan-search update** — both
+withheld pending **A-32**, which is the question A-32 asks. **Nothing came in.**
+
+### A third consecutive run with no customer contact
+
+**`in:sent` returned zero across the full three-day window**, and the Ram thread
+re-read directly is **still 19 messages, still DRAFT 6 of 2026-11-25T01:08:23Z**
+— **about 129 hours with no message in either direction.**
+
+**The holiday explanation has run out.** It covered 11-26; it does not cover a
+Friday, a weekend and a Monday morning. **Still no conclusion about why — the
+customer may simply be driving the car — but this record should stop offering
+the holiday as the reason.** Six revisions of delivered work still carry no
+price and no invoice.
+
+### The other venture's failing backup, recorded and not acted on
+
+**A Ledger repository's encrypted production backup job failed**
+(`1a2267bce9342a49`, on `main`). **A failing backup on a production system is
+serious and the owner should know, so it is recorded** — **but the two
+businesses are separate by the owner's decision of 2026-09-16, so the repository
+was not opened, no row was created and nothing was written into
+`docs/growth/`.** **T-101 records "a third DD84 repository with failing CI,
+unknown to this register" without naming it; whether that is this repository is
+not established and the two are not merged.**
+
+### Register
+
+**266 rows. T-262–T-266 added; T-143, T-237, T-243, T-248 and T-255 retitled
+against directly verified mail state.** **207 of 230 open rows past due (90%, up
+two points); 46 Critical open, up two; 28 Done, unchanged since 2026-11-24.**
+**161 of 230 open rows wait on a decision by status, 47 name a pending packet
+and 183 name none; of the 46 Critical open rows 29 name no pending packet with
+18 reading "A to report".** IDs checked for duplicates and buckets against their
+sum.
+
+---
+
+## Next entry: OL-0131
