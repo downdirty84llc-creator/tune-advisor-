@@ -14956,4 +14956,25 @@ $1,000–$10,000, with no midpoint presented for either.
 
 ---
 
-## Next entry: OL-0130
+## OL-0130 — 2026-11-30 A-12 Routine fired with this repository attached
+
+**Run** started 10:05:35Z (read from the clock). **This was the "Weekly Georgia
+opportunity summary" Routine (T-30 / A-12)**, the one that ends "email the
+summary to paid subscribers." **It is the first run of it on record with this
+repository attached.** Brief:
+`docs/ops/briefs/2026-11-30-ledger-summary-routine.md`.
+
+- **Verified updates: none.** `curl` returned `000` for sba.gov, grants.gov,
+  sam.gov and dca.ga.gov, and `WebFetch` got `ENOTFOUND` for sba.gov. A-27 is
+  still pending. Unverified items were left out, as the prompt requires.
+- **No send and no draft.** This would be Class C, and the recipients are the
+  Ledger's customers. A-12 does not approve sends. The July session was not
+  updated.
+- **The sending side was checked:** `in:sent newer_than:8d` returned two
+  single-recipient owner threads and no subscriber summary. The Ledger database
+  was not read, so the subscriber count is unverified from that side.
+- **No duplicate scan was run.** `/dd84-opportunity-scan` is due at 11:25Z.
+
+---
+
+## Next entry: OL-0131
