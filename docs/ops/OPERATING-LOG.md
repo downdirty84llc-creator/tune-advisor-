@@ -15097,4 +15097,102 @@ sum.
 
 ---
 
-## Next entry: OL-0131
+## OL-0131 — 2026-11-30 daily command brief
+
+**Run** 10:51:15Z–11:04:30Z, both read from the clock (T-116). Routine
+`/dd84-daily-brief`, Class A. **Nothing was sent, published, charged or
+changed.**
+
+**Checkout** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `59babbc`, no
+`src/`, clean, **117 tracked files against the prompt's 28 — sixty-sixth run
+reporting the drift** (A-10). **A worker restart landed between the live reads
+and the arithmetic; the checkout was re-verified afterwards and was unchanged.**
+**Skeleton committed at `587d0bd`**, which is now this routine's standing
+practice rather than an exception.
+
+**Output** `docs/ops/briefs/2026-11-30-daily-brief.md`. **No register row was
+changed by this run**; the morning's intake had already added T-262–T-266 and
+retitled five rows.
+
+### The finding: two pending packets now have dated losses
+
+**For six weeks this brief has reported the packet queue as a count. Today two
+of its entries produced consequences with dates.**
+
+**A-27, raised 2026-11-10 — 20 days pending.** It asked to allow five government
+and funding hosts so opportunity sources could be validated. **T-194's grant
+closes today, and its eligibility was never verifiable from this session because
+A-27 was never answered.** T-98 records why: the environment's allowed-hosts
+list is empty.
+
+**A-17, raised 2026-10-09 — 52 days pending.** It asked for a decision on
+third-party contact details, phone numbers among them. **The developer-account
+closure notice found by this morning's intake requires a verified phone number
+as one of its two remedies, and the account closes 2026-12-06.** So **the only
+quick half of a six-day deadline sits behind a packet from October** (T-262,
+T-141).
+
+**Neither packet needed research. Both needed an answer.** This is a different
+argument for answering them than "fifteen are pending", and it is the first time
+this record can make it.
+
+### Reads
+
+**Calendar, live 10:51Z: zero events across the eight days to 2026-12-08** —
+fifth published brief to report it, sixth consecutive reading.
+
+**Shopify, live 10:51Z: seven days show zero sales, zero orders and zero
+customers, exact.** **Second consecutive week at zero on all three measures** —
+the 2026-11-27 review read the same three zeros for the week before.
+
+**Every money figure in the brief was read from a mail body, not an account.**
+Stripe has no server, the wallet's authorisation is expired, and the bank, card
+issuer, prepaid provider and three others have no connector. Amounts withheld
+under A-19 and A-30, card digits under §5 — **withheld, not unavailable.**
+
+### Arithmetic
+
+**266 rows, 230 open, 207 past due — 90%, the first time that share has crossed
+ninety.** **46 Critical open. 28 Done, unchanged since 2026-11-24**, while **24
+rows were added in those six days — about four a day added and none closed.**
+
+**Six rows fall due today and four tomorrow** (T-143, T-248, T-262, T-263). **47
+of 230 open rows name a pending packet and 183 name none; of the 46 Critical
+open rows 29 name no pending packet, 18 reading "A to report".**
+
+**The security and money cluster is nine rows**, the oldest 49 days unread.
+**Six of the nine name no pending packet and every one of those six is a read**;
+the three that do name packets name them for publishing figures or for a
+decision, **not for opening the mail.**
+
+**A-30 rose from 8 rows to 9** as the overseas automatic payment landed behind
+it — **the fourth consecutive week in which every new money finding has
+increased A-30 rather than being reported in full.** **A-17 now gates 2.**
+
+### Approval given, nothing done
+
+**T-11 at +102 days and T-13 at +95, both Critical, both already approved; T-64
+at +47 with A-21 approved.** **T-11 crossed 100 days past due on 2026-11-28 with
+permission in hand**, which was checked against the register rather than
+asserted.
+
+### Customer position
+
+**Three jobs have work in a customer's hands, one has an approved price, none
+has been invoiced.** T-185's $699 is **14 days past due**. The Ram job is silent
+about 129 hours and **the holiday explanation has run out** — it covered one
+day, not a Friday, a weekend and a Monday. **No conclusion about why.**
+
+### Quiet or not
+
+**Neither the day nor the trading is quiet.** The trading is **zero, for the
+second week running, measured exactly.** The day carries six rows due, four
+tomorrow, a grant closing, a price rising, an account closing in six days on a
+half-blocked remedy, and nine unread security and money rows.
+
+**A finish time drafted ahead of the clock was caught and replaced for the
+seventh consecutive run.**
+
+---
+
+## Next entry: OL-0132
