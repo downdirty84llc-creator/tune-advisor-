@@ -227,7 +227,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-191 | A 2% $25k local loan exists; eligibility turns on T-164 county                                | finance    | **High**     | **Awaiting Owner**       | Owner | **T-164** first              | 2026-11-23   |
 | T-192 | Has DD84 ever paid occupation tax to any local government?                                    | compliance | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-23   |
 | T-193 | NIGP 99219 names DD84 exact service — carry it to T-160 form                                  | sales      | Normal       | Planned                  | Agent | **T-160** first              | 2026-11-23   |
-| T-194 | A $1k-$10k grant closes 2026-11-30; eligibility unverifiable here                             | finance    | Normal       | **Awaiting Owner**       | Owner | **A-27** blocks it           | 2026-11-23   |
+| T-194 | Georgia's Own grant: issuer says 85% youth mission, $10k cap - ineligible                     | finance    | Normal       | No Action (accepted)     | A     | closed by T-235              | 2026-11-23   |
 | T-195 | 5 Georgia fleet bids ran Apr-Sep 2026 and DD84 saw none of them                               | sales      | **High**     | **Awaiting Owner**       | Owner | **T-160** argument           | 2026-11-20   |
 | T-196 | BELOW zero on 11-16, not at zero — T-136 overtaken in 7 days                                  | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-25** underneath          | 2026-11-18   |
 | T-197 | A sales channel rejected DD84 proof of address — 3rd T-164 gate                               | sales      | **Critical** | **Awaiting Owner**       | Owner | **T-164** first              | 2026-11-18   |
@@ -268,7 +268,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-232 | A class-action settlement offers a payment if a claim is filed; deadline unread               | finance    | Normal       | **Done**                 | Owner | claim filed                  | 2026-11-24   |
 | T-233 | A consumer lender notice arrived 11-21; bears on whose account this is                        | finance    | **High**     | **Awaiting Owner**       | Owner | **A-25**                     | 2026-11-24   |
 | T-234 | SBA drought EIDL: 3 declarations, 1 expired, deadlines differ; county gates it                | finance    | **High**     | **Awaiting Owner**       | Owner | **T-164** first              | 2026-11-30   |
-| T-235 | Georgia's Own grant looks nonprofit-only; last week's #2 should be withdrawn                  | finance    | **High**     | In Verification          | A     | answers T-194                | 2026-11-30   |
+| T-235 | Georgia's Own grant withdrawn: issuer's own terms exclude an LLC                              | finance    | **High**     | **Done**                 | A     | answers T-194                | 2026-11-30   |
 | T-236 | Quick Start offers free TCSG training and names automotive; no size threshold                 | ops        | Normal       | Planned                  | Agent | A to read                    | 2026-12-07   |
 | T-237 | A processor sign-in notice, STILL UNREAD on day 7; verified by direct read                    | compliance | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-11-24   |
 | T-238 | category:primary matches nothing over 7 days; query 1 does not find customers                 | ops        | **Critical** | **Awaiting Owner**       | Owner | fix proposed                 | 2026-11-26   |
@@ -300,24 +300,33 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-264 | A GitHub App wants more access to the account this public repo sits on                        | compliance | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-02   |
 | T-265 | A 4th unread credential notice in 8 days, this one a brokerage; all 4 unread                  | compliance | Normal       | **Awaiting Owner**       | Owner | **T-237**, T-247             | 2026-12-02   |
 | T-266 | An automatic payment left for an overseas software vendor; read from mail only                | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**                     | 2026-12-02   |
+| T-267 | GA@WORK supplier registration: NIGP bid notices, not county-gated; fee unknown                | ops        | **High**     | **Awaiting Approval**    | Owner | **A-34**                     | 2026-12-07   |
+| T-268 | 10 GA fleet solicitations found, all closed; the whole 2026 cycle was missed                  | ops        | Normal       | Planned                  | Agent | A to read                    | 2027-03-01   |
+| T-269 | Holman runs state vehicle service; vendor enrolment route not found at all                    | ops        | Normal       | Planned                  | Agent | A to read                    | 2026-12-14   |
+| T-270 | GA Business Certification is MWVBE-only; needs ownership answer + tax position                | ops        | Normal       | **Awaiting Owner**       | Owner | **T-271**                    | 2026-12-14   |
+| T-271 | Ownership demographics not on record - a 2nd gate, alongside T-164 county                     | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-07   |
+| T-272 | 8 scans hand-searched a notice stream DD84 could subscribe to; method defect                  | ops        | **High**     | **In Verification**      | A     | **T-267**                    | 2026-12-07   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **28 Done** · **6 No Action** · **2 Accepted Risk** · 28 In Verification
-· 4 In Progress · **8 Awaiting Approval** · **146 Awaiting Owner** · 7 Blocked ·
-35 Planned · 2 Backlog. **266 tasks.** Recounted mechanically with
+Counts: **29 Done** · **7 No Action** · **2 Accepted Risk** · 28 In Verification
+· 4 In Progress · **9 Awaiting Approval** · **147 Awaiting Owner** · 7 Blocked ·
+37 Planned · 2 Backlog. **272 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-11-30** (**T-262–T-266 added;
-T-143, T-237, T-243, T-248 and T-255 retitled against directly verified mail
-state**). **146 of the 266 rows are Awaiting Owner**, **207 of the 230 open rows
-are past due**, and **forty-six rows are Critical and open.** **Fifteen approval
-packets pending.** **By status 161 of the 230 open rows wait on a decision — but
-only 47 name a packet that is still pending, and 183 name none.** **Of the 46
-Critical open rows, 29 name no pending packet and 18 of those read "A to
-report".** **This figure counts pending packets only; counting answered ones too
-overstated it by ten on 2026-11-25 — see T-257.**
+and IDs checked for duplicates — last **2026-11-30** (**T-267–T-272 added by the
+opportunity scan; T-194 closed No Action and T-235 closed Done against the
+issuer's own relayed terms**). **147 of the 272 rows are Awaiting Owner**, **206
+of the 234 open rows are past due**, and **forty-six rows are Critical and
+open.** **Sixteen approval packets pending.** **By status 163 of the 234 open
+rows wait on a decision — but only 47 name a packet that is still pending, and
+187 name none.** **Of the 46 Critical open rows, 29 name no pending packet and
+18 of those read "A to report".** **This figure counts pending packets only;
+counting answered ones too overstated it by ten on 2026-11-25 — see T-257.**
+**Done moved for the first time since 2026-11-24**, and **past due fell from 90%
+to 88% — because two rows closed and six opened with future due dates, not
+because anything was delivered.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

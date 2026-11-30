@@ -59,6 +59,7 @@ and actual result.
 | A-31 | What happens to the 51 unsent drafts?                                       | B + C | **Pending**                         | T-210, T-215, T-42                 |
 | A-32 | May personal, non-business outflows be recorded here?                       | G     | **Pending**                         | T-222, T-137, A-25                 |
 | A-33 | How are identity documents arriving in the inbox handled?                   | G     | **Pending**                         | T-246, A-19, A-13                  |
+| A-34 | May DD84 register as a State of Georgia bidder?                             | C + E | **Pending**                         | T-267, T-272, A-27                 |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -103,6 +104,14 @@ the thirteen counts below were asking for.
 > A-27 were raised is still worth reading. **A-22's premise is recorded false
 > and it should be closed rather than answered; A-10 cannot be answered from
 > inside a session at all.**
+
+> **Updated, 2026-11-30.** **A-34 has been raised by the weekly opportunity
+> scan, so sixteen are pending**, the fifteen above plus A-34. **Its row and its
+> packet landed in the same write** — the practice the note above kept asking
+> for. **The scan said in its own brief that this makes a sixteenth packet on a
+> queue where none has been answered in twenty days**, rather than presenting it
+> as routine: A-34 is cheap, reversible, commits no established capital, and the
+> single unknown blocking it is one page the owner can read himself.
 
 > **A-28 was raised on 2026-11-09 and its row was written in the same edit** —
 > the second time since the 2026-10-12 note that a packet and its row have
@@ -3518,6 +3527,103 @@ been written into it beyond their existence.**
 written rule instead of raising this packet again; no identifier from either
 document appears in any file in this repository, the append-only log included;
 and the two threads are still findable by the IDs this run recorded.
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+---
+
+## A-34 — May DD84 register as a State of Georgia bidder?
+
+**Raised** 2026-11-30 by `/dd84-opportunity-scan` · **Class C + E** ·
+**Pending** · Links: T-267, T-272, A-27
+
+**Decision requested** — Authorise DD84's registration in **GA@WORK Marketplace
+for Suppliers** as a **bidder**, with small-business self-designation and NIGP
+codes covering vehicle diagnostics, ECU and PCM work — **conditional on the
+registration fee being confirmed first, and on that fee being zero or nominal.**
+
+**Business objective** — To receive Georgia Procurement Registry bid notices
+instead of discovering solicitations after they close. **This scan found ten
+Georgia public-sector vehicle-service solicitations in 2026 and every one of
+them has already closed**, including two whose scope names diagnostics
+explicitly. The registry sends notices **based on the NIGP codes in a supplier
+profile**; DD84 has no profile, so it receives none.
+
+**Source and context** — Relayed by the search layer from `doas.ga.gov` and
+`sao.georgia.gov` at approximately 11:52Z on 2026-11-30, recorded in
+`docs/ops/briefs/2026-11-30-opportunity-scan.md` §2.1:
+
+- GA@WORK Marketplace for Suppliers **replaced Team Georgia Marketplace and went
+  live 2026-07-01.**
+- A company that has **never done business with Georgia registers as a bidder**;
+  one that holds a purchase order or contract registers as a supplier.
+- The form asks which categories apply — **Small Business**, Women-Owned,
+  **Georgia Resident** — and the applicant checks all that apply. **Small
+  business status is self-designated**, not certified.
+- **Georgia basing is not required** to register.
+- For purchases **under the $25,000 bidding threshold**, entities are
+  **encouraged to use small businesses.**
+
+**No page was opened.** The allowed-hosts list is empty (T-98) and A-27, the
+packet that would change it, is twenty days pending. **Everything above is
+relayed from the issuer's own domain by the search layer, which is better than
+an aggregator and is not a read page.**
+
+**Recommended plan**
+
+1. **Confirm the fee and the registration requirements** from the DOAS "Vendor
+   Enrollment Guide" dated 2026-07, linked in the scan's §10. **One page.**
+2. If the fee is zero or nominal, **register as a bidder**, self-designating
+   small business and, if the one-year premises test is met, Georgia Resident.
+3. **Select NIGP codes** for vehicle diagnostics and electronic/engine control
+   work — **not** general fleet maintenance, which DD84 cannot perform.
+4. Let notices arrive. **Bid on nothing without a further decision.**
+
+**Alternatives**
+
+- **A — the owner registers himself.** **Recommended.** It needs no agent, no
+  host allowance and no packet answered, and it is faster than any of this.
+  **This packet exists because the routine may not do it, not because the owner
+  needs permission.**
+- **B — register and also pursue the Georgia Business Certification Program.**
+  **Not recommended yet.** That programme is minority-, women- and veteran-owned
+  only, needs a partner certifier first, and **its statutory test includes
+  "paying all taxes duly assessed"** — which sits awkwardly beside an unresolved
+  question in our own file about whether the Georgia sales tax DD84 charged has
+  been registered for or remitted. **Settle that first.** T-270.
+- **C — do nothing.** The 2027 bid cycle is then discovered the way the 2026 one
+  was: after it closed.
+
+**Cost and cash impact** — **Unknown and that is the blocker.** No official DOAS
+statement on a registration fee was found either way, and one third-party guide
+says the pages it reviewed state none. **It is not assumed free.** No other
+spend is proposed. **If the fee is material, this packet should be rejected and
+re-raised with the figure.**
+
+**Risks and safeguards** — Registration is an application to a state system, so
+it is a decision rather than an agent action; that is why this is a packet.
+Safeguards: **nothing is bid on**, registration carries no obligation to respond
+to a notice, and **the NIGP codes are deliberately narrowed to DD84's actual
+trade** so the notices that arrive are answerable. The real risk is the opposite
+one — **registering under broad fleet codes and receiving solicitations DD84
+cannot perform**, which wastes attention and, if bid on, reputation.
+
+**Systems affected** — A new external account with the Georgia Department of
+Administrative Services. No existing system is changed. **No credential from it
+goes into this repository** (§5).
+
+**Customer and public impact** — None directly. A state bidder registration is
+public information by design; **that is a point in its favour given this
+repository is already world-readable, not a new exposure.**
+
+**Success test** — DD84 holds a GA@WORK bidder profile with NIGP codes recorded;
+**a bid notice in DD84's trade arrives before the spring 2027 cycle opens**; and
+the next opportunity scan can report a solicitation while it is still open
+rather than listing another closed one.
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
 

@@ -15195,4 +15195,154 @@ seventh consecutive run.**
 
 ---
 
-## Next entry: OL-0132
+## OL-0132 — 2026-11-30 weekly Georgia opportunity scan
+
+**Routine** `/dd84-opportunity-scan`, Class A, **fired by "DD84 Weekly Georgia
+Opportunity Scan (repo-attached)" at 11:26:06Z** against an 11:25Z schedule.
+**Run 11:28:34Z–12:00:50Z, both read from the clock** (T-116).
+
+**Scan: `docs/ops/briefs/2026-11-30-opportunity-scan.md`.** **Nobody was
+contacted, nothing was applied for, no capital was committed. No
+`mcp__Supabase__*` tool was called.** Nothing was written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `a2e5d11`, clean, no `src/`, **118 tracked files
+against the prompt's 28 — sixty-seventh run reporting the drift.** 266 register
+rows, 15 packets pending.
+
+### Source classes searched, so the next run knows what was not covered
+
+**Searched:** state and local procurement (Georgia Procurement Registry via
+three independent aggregators, BidNet Direct, SamSearch, govly), state supplier
+registration and certification (`doas.ga.gov`, `sao.georgia.gov`), grant
+programmes with December 2026 and January 2027 windows, county and city fleet
+solicitations, and one named private fleet-management network.
+
+**Not searched:** Google Drive (owner criteria and prior due-diligence
+assumptions therefore unconfirmed), the 2025 solicitation cycle, and Jackson and
+Madison County purchasing portals directly. **Gmail was not independently
+re-read**: today's intake read the mailbox at 10:21Z (OL-0130) and **its brief
+contains no instance of grant, opportunity, RFP, procurement, funding or
+solicitation across 326 lines** — checked with a control term that does appear
+fourteen times, so the empty result is evidence of absence rather than a broken
+search (T-254). **Cited, not independently searched.**
+
+### The instrument limit
+
+`get_environment`, read live: `allowed_hosts: []`. **Still empty. A-27 twenty
+days pending. Eighth consecutive scan to open no primary source.** **A-27 was
+not re-proposed**, honouring its own recorded reasoning that an approval card
+shown to nobody is not a decision.
+
+**What changed in how the limit bites:** twice this run the search layer
+returned content it attributed to **the issuing body's own domain** rather than
+an aggregator — `georgiasownfoundation.org`, and several `doas.ga.gov`
+documents. **Scored as relayed, not as read**, but it is materially better
+evidence than eight weeks of aggregator summaries, and it is what let this run
+close T-194.
+
+### Four candidates scored
+
+| Candidate                                              | Score      | Band                   |
+| ------------------------------------------------------ | ---------- | ---------------------- |
+| **GA@WORK supplier registration and NIGP bid notices** | **56/100** | Worth Investigating    |
+| Holman / the state's fleet vendor network              | 44/100     | Limited or Specialized |
+| The Georgia county and city fleet bid cycle, 2027      | 39/100     | Information Only       |
+| Georgia Business Certification Program                 | 34/100     | Information Only       |
+
+**The top entry is the highest-scoring live candidate this board has carried**,
+by one point over T-191's 55, and **the first in eight scans that is not gated
+on T-164's unanswered county question.** It scores 56 rather than higher because
+three caps were applied honestly: **its value is access rather than money, the
+registration fee is genuinely unknown and was not scored as free, and no page
+was opened.**
+
+**39 is one point below the Limited or Specialized band and was left at 39.**
+The fleet bid cycle scores low because **DD84 probably cannot perform the work
+it describes** — no employees on record, no verified premises, and full fleet
+maintenance is not its trade. **Diagnostics is**, and two of the ten
+solicitations name diagnostics explicitly.
+
+### The structural finding
+
+**Ten Georgia public-sector vehicle-service solicitations were found and every
+one has closed.** The 2026 cycle ran April to August and is entirely gone. The
+mechanism by which DD84 would have known is explicit in the sources: **bid
+notices come from the Georgia Procurement Registry based on the NIGP codes
+selected in a supplier profile**, and DD84 has no supplier profile.
+
+**So this routine has spent eight weeks approximating, by web search, a notice
+stream the State of Georgia would send DD84 directly.** The evidence that the
+approximation fails is the scan's own table of ten closed solicitations.
+**T-272** records it as a method defect rather than a market finding.
+
+**This reframes A-27 without weakening it.** A-27 would let the scan read what
+it finds; registration would make the opportunities arrive instead of being
+hunted. **Both are worth having, and only one is free of this session
+entirely.**
+
+**A second gate appeared, alongside the county question.** **DD84's ownership
+demographics are not on record** and now gate the Business Certification Program
+and a dated national grant. **Neither gate is research. Both are facts the owner
+already knows.** T-271.
+
+### T-194 resolved — and a correction to this morning's own brief
+
+The search layer relayed **the foundation's own terms**: applications accepted
+**April 1 – November 30 each year**, cutoff **midnight 11-30**, **online portal
+only**, grants **"up to, but not to exceed $10,000"**, and **"at least 85% of
+the Foundation's grants must fall within our mission of empowering local
+youth."** **The apparent date conflict dissolves — both prior readings had the
+date right and the year wrong, because the window recurs annually.**
+
+**T-235 closed Done** on that evidence; **T-194 closed No Action (accepted)** —
+DD84 is an LLC, not a nonprofit, and runs no youth programme.
+
+> **This corrects a claim published 37 minutes earlier in OL-0131.** This
+> morning's daily brief led on two pending packets with dated losses, the first
+> being that A-27's delay left T-194's grant closing today unverified. **It is
+> now verified, and the grant was never available to DD84. The cost of A-27 on
+> T-194 was twenty days of not knowing, not a lost grant.** **The A-17 half of
+> that argument is untouched** — a verified phone number is still half the
+> remedy for an account closing 2026-12-06. **The packet-delay finding is real
+> and one of its two examples was weaker than I stated.**
+
+**The Georgia Green Energy Expansion Grant is recorded as not substantiated.**
+No official source exists; **two listings on the same aggregator give different
+sponsors**; GEFA's real programme is closed and restricted to state agencies and
+local governments. **That is two aggregator-only "grants" discarded in two
+weeks.**
+
+### Writes
+
+**Six rows added, T-267–T-272.** Two closed: **T-194 No Action, T-235 Done.**
+**A-34 raised — authorise registration as a Georgia bidder — with its board row
+and its packet in the same write**, which is the practice that board's own notes
+kept asking for. **That makes sixteen packets pending**, said plainly in the
+brief rather than presented as routine.
+
+**Register: 272 rows, 234 open, 206 past due (88%), 46 Critical and open, 29
+Done.** Recounted mechanically: every bucket printed, the buckets summed against
+the total, and all 272 IDs checked for duplicates.
+
+**Two movements worth naming, one of them hollow.** **Done moved for the first
+time since 2026-11-24.** And **past due fell from 90% to 88% — because two rows
+closed and six opened with future due dates, not because anything was
+delivered.** The share improved for a mechanical reason and the register says
+so.
+
+### Process
+
+**A worker restart hit at about 11:35Z, before anything was written.** The
+checkout was re-verified at 11:49:51Z and was unchanged. **A skeleton was then
+committed at `2a3d25c` with the first four searches captured**, because by that
+point the research was the product a second restart would have destroyed —
+T-259's extension of OL-0050: the test is the size of what a restart would
+destroy, and **research output counts, not just inputs.** The 2026-11-26 daily
+brief is the counter-example that rule came from.
+
+**The finish time was read from the clock and substituted into both the brief
+and this entry**, not drafted ahead of it.
+
+---
+
+## Next entry: OL-0133
