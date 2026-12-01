@@ -15534,4 +15534,124 @@ it.**
 
 ---
 
-## Next entry: OL-0134
+## OL-0134 — 2026-12-01 daily command brief · the second unattributed payment
+
+**Routine** `/dd84-daily-brief`, Class A, **fired by "DD84 Daily Command Brief
+(repo-attached)" at 10:50:24Z** against a 10:50Z schedule. **Run
+10:50:42Z–12:05:59Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-01-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `748f559`, clean, no `src/`, **120 tracked files
+against the prompt's 28 — sixty-ninth run reporting the drift.** 287 register
+rows, 17 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0133) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**This is the second payment this record cannot attribute to a job.**
+
+| Row       | Amount      | Arrived     | Attributed? | Question's age |
+| --------- | ----------- | ----------- | ----------- | -------------- |
+| **T-88**  | **$450.00** | ~2026-10-26 | **No**      | **36 days**    |
+| **T-273** | **$600.00** | 2026-11-30  | **No**      | 1 day          |
+
+**$1,050.00 of received revenue is attached to no job**, against `ventures.md`'s
+all-time **$3,507.86**, verified 2026-08-03 and **120 days old** — **30% of
+recorded all-time revenue in two untraceable payments.** Both figures published
+under A-13; identities, account digits and confirmation codes withheld.
+
+**This morning's intake treated the $600 as a record gap. T-88 makes it a
+pattern the board has carried for thirty-six days.** Together they say what
+neither row says alone: **DD84 takes money through channels the operating record
+cannot see, and then cannot say what the money was for.** **The defect is the
+finding, not either payment.**
+
+### Reads
+
+**Google Calendar, live 12:02Z: zero events across 2026-12-01 to 2026-12-09.**
+The call returned the primary calendar's metadata with no event list, which is
+evidence of absence rather than a failed read. **Seventh consecutive reading.**
+
+**Shopify, live 10:51Z: 11-29, 11-30 and 12-01 each show zero sales, zero
+orders, zero customers and zero items sold.** **Third consecutive week at zero
+on every storefront measure — and the business was paid during it.** The
+storefront reading is correct and blind at once; that is §1, not a Shopify
+defect.
+
+**GitHub, live 12:02Z: three open pull requests, all targeting `dd84/main`,
+which is not this repository's default branch.** #5 is a bot's draft last
+touched **2026-08-05 (118 days)**; #4 last touched **2026-09-15 (77 days)**; #1
+last touched **2026-09-25 (67 days)**. **#4 and #1 propose adding `CLAUDE.md`,
+the operations specification and the Torque definition — all of which are
+already committed on the default branch.** `mergeable_state` is null on all
+three. **This repository is public by A-13, so three stale pull requests are
+among the first things a visitor sees, two of them advertising it as missing
+documents it has had for months.** **Closing a pull request changes a public
+artifact and is not this routine's to do: recommended, not done. T-288.**
+**Workflow runs on this branch: zero — there is no CI here and nothing is
+failing.**
+
+**Every money figure except Shopify's zeros was read from a mail body, not an
+account.** Stripe has no MCP server, the wallet's authorisation is expired, and
+the bank, card issuer, prepaid provider and three others have no connector.
+**Unpaid invoices were not checked, because no invoicing system is reachable —
+that is not "there are none".**
+
+### Arithmetic
+
+**288 rows, 250 open, 211 past due (84%), 49 Critical and open, 29 Done.**
+Recounted mechanically: every bucket printed, buckets summed against the total,
+all 288 IDs checked for duplicates.
+
+**Past due has fallen 90% to 88% to 85% to 84% across four consecutive runs and
+every step was mechanical. The count of past-due rows itself went 207, 206,
+211, 211.** **Nothing was delivered.** The brief says so explicitly because a
+falling percentage reads like progress.
+
+**Six rows fall due today, four of them Critical** (T-143, T-262, T-263, T-277,
+plus T-248 and T-278). **Nine fall due tomorrow, two Critical.** **53 of 250
+open rows name a pending packet and 197 name none; of the 49 Critical open rows
+31 name no pending packet and 19 read "A to report".**
+
+**Seventeen packets pending. A-35 is new today. A-30 rose 9 to 10** — the fifth
+consecutive week in which a new money finding increased it rather than being
+reported in full. **Fifteen of the seventeen are decidable today**; A-10 cannot
+be answered from inside a session and A-22's premise is recorded false.
+
+### Approval given, nothing done
+
+**T-11 at +103 days and T-13 at +96, both Critical, both already approved; T-64
+at +48 with A-21 approved.** Checked against the register rather than asserted.
+
+### Customer position
+
+**The Ram chase is written and unsent** (T-277, drafted 2026-11-30T17:48Z) —
+**the cheapest revenue-protecting action on the board and Class C, so this
+routine cannot send it.** **T-185's $699 of priced work with no invoice is
+fifteen days past due.** **Whether the $600 job needs an invoice is unknown,
+because the job is not in the register** — unknown, not zero.
+
+### On T-248, an honest unknown
+
+**The 8% building rise lands today.** Yesterday's brief said the lock-in offer
+expired last night. **It was not acted on, the message is still unread, and no
+connector reaches that vendor**, so **whether the lock-in survives cannot be
+determined from here.** Reported as unknown rather than as expired.
+
+### Process
+
+**A worker restart landed at about 10:51Z, after the live reads and before any
+writing.** The checkout was re-verified at 12:02:16Z and was unchanged. **The
+restart cost about seventy minutes of wall clock**, which is why the run span is
+long for one brief. **A counts-paragraph edit then failed its own assertion
+because prettier had reflowed the anchor across a line break; nothing was
+written, and it was reapplied against a structural anchor instead.** **The
+finish time was read from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0135
