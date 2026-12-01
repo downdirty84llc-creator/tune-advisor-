@@ -306,27 +306,41 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-270 | GA Business Certification is MWVBE-only; needs ownership answer + tax position                | ops        | Normal       | **Awaiting Owner**       | Owner | **T-271**                    | 2026-12-14   |
 | T-271 | Ownership demographics not on record - a 2nd gate, alongside T-164 county                     | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-07   |
 | T-272 | 8 scans hand-searched a notice stream DD84 could subscribe to; method defect                  | ops        | **High**     | **In Verification**      | A     | **T-267**                    | 2026-12-07   |
+| T-273 | $600 paid 11-30 for a Yukon tune; no row in 272 describes the job                             | sales      | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-12-02   |
+| T-274 | Revenue arrives outside every connector; automated reads correctly blind                      | ops        | **High**     | **In Verification**      | A     | **T-273**                    | 2026-12-04   |
+| T-275 | Vendor billing address places DD84 in Jackson County; T-164 narrowed                          | ops        | **High**     | **Awaiting Owner**       | Owner | **T-164**, T-213             | 2026-12-02   |
+| T-276 | Colbert site: no sewer, no water connection available, septic unapproved                      | real est.  | **Critical** | **Awaiting Owner**       | Owner | **T-164**, T-278             | 2026-12-02   |
+| T-277 | Ram follow-up written 11-30 and left unsent; silence is partly ours                           | sales      | **Critical** | **Awaiting Approval**    | Owner | **A-31** (Class C)           | 2026-12-01   |
+| T-278 | Colbert zoning letter drafted 11-30, unsent; asks a reply by 12-04                            | real est.  | **High**     | **Awaiting Approval**    | Owner | **A-31** (Class C)           | 2026-12-01   |
+| T-279 | Marketplace shop rejected: proof-of-address authenticity not verified                         | compliance | **High**     | **Awaiting Owner**       | Owner | **T-164**                    | 2026-12-04   |
+| T-280 | That appeal route asks that verification docs be link-viewable by anyone                      | compliance | **High**     | **Awaiting Owner**       | Owner | **A-33**, T-279              | 2026-12-02   |
+| T-281 | Georgia SSBCI: lender-backed, statewide, not county-gated; no deadline given                  | finance    | **High**     | Planned                  | Agent | A to score                   | 2026-12-07   |
+| T-282 | New high credit amount on personal report while 3 financings are open                         | finance    | **High**     | **Awaiting Owner**       | Owner | **T-258**, A-32              | 2026-12-02   |
+| T-283 | Tooling order declined then succeeded on a backup card 20 seconds later                       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-263**, A-30              | 2026-12-02   |
+| T-284 | 5th security notice: new sign-in to a linked account, this inbox recovery                     | compliance | Normal       | **Awaiting Owner**       | Owner | **T-237**, T-265             | 2026-12-03   |
+| T-285 | Gig-platform lead: owner replied in 14 min; requested service unknown                         | sales      | Normal       | **Awaiting Owner**       | Owner | A to report                  | 2026-12-03   |
+| T-286 | An AI subscription cancels 2026-12-28, no refunds; cause not established                      | finance    | Normal       | **Awaiting Owner**       | Owner | **T-263**                    | 2026-12-07   |
+| T-287 | A personal thread in a category no approval reaches; not described here                       | compliance | **High**     | **Awaiting Approval**    | Owner | **A-35**                     | 2026-12-04   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **29 Done** · **7 No Action** · **2 Accepted Risk** · 28 In Verification
-· 4 In Progress · **9 Awaiting Approval** · **147 Awaiting Owner** · 7 Blocked ·
-37 Planned · 2 Backlog. **272 tasks.** Recounted mechanically with
+Counts: **29 Done** · **7 No Action** · **2 Accepted Risk** · 29 In Verification
+· 4 In Progress · **12 Awaiting Approval** · **157 Awaiting Owner** · 7 Blocked
+· 38 Planned · 2 Backlog. **287 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-11-30** (**T-267–T-272 added by the
-opportunity scan; T-194 closed No Action and T-235 closed Done against the
-issuer's own relayed terms**). **147 of the 272 rows are Awaiting Owner**, **206
-of the 234 open rows are past due**, and **forty-six rows are Critical and
-open.** **Sixteen approval packets pending.** **By status 163 of the 234 open
-rows wait on a decision — but only 47 name a packet that is still pending, and
-187 name none.** **Of the 46 Critical open rows, 29 name no pending packet and
-18 of those read "A to report".** **This figure counts pending packets only;
-counting answered ones too overstated it by ten on 2026-11-25 — see T-257.**
-**Done moved for the first time since 2026-11-24**, and **past due fell from 90%
-to 88% — because two rows closed and six opened with future due dates, not
-because anything was delivered.**
+and IDs checked for duplicates — last **2026-12-01** (**T-273–T-287 added by the
+inbox intake**). **157 of the 287 rows are Awaiting Owner**, **211 of the 249
+open rows are past due**, and **forty-nine rows are Critical and open.**
+**Seventeen approval packets pending.** **By status 176 of the 249 open rows
+wait on a decision — but only 53 name a packet that is still pending, and 196
+name none.** **Of the 49 Critical open rows, 31 name no pending packet and 19 of
+those read "A to report".** **This figure counts pending packets only; counting
+answered ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due
+fell from 88% to 85% for the second day running, and again mechanically: fifteen
+rows were added with future due dates. Nothing was delivered.** **Critical and
+open rose 46 to 49.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

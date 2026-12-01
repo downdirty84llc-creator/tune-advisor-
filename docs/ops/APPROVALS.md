@@ -60,6 +60,7 @@ and actual result.
 | A-32 | May personal, non-business outflows be recorded here?                       | G     | **Pending**                         | T-222, T-137, A-25                 |
 | A-33 | How are identity documents arriving in the inbox handled?                   | G     | **Pending**                         | T-246, A-19, A-13                  |
 | A-34 | May DD84 register as a State of Georgia bidder?                             | C + E | **Pending**                         | T-267, T-272, A-27                 |
+| A-35 | How is a personal thread no approval reaches handled?                       | G     | **Pending**                         | T-287, A-19, A-32                  |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -112,6 +113,14 @@ the thirteen counts below were asking for.
 > queue where none has been answered in twenty days**, rather than presenting it
 > as routine: A-34 is cheap, reversible, commits no established capital, and the
 > single unknown blocking it is one page the owner can read himself.
+
+> **Updated, 2026-12-01.** **A-35 has been raised by the inbox intake, so
+> seventeen are pending**, the sixteen above plus A-35. **Its row and its packet
+> landed in the same write.** A-35 follows A-19's pattern deliberately: the
+> intake met material in a category no existing decision reaches, **published
+> the finding without the content, and asked for the rule.** **A-31 also rose
+> from three gated rows to five** — two drafts were written on 2026-11-30 and
+> left unsent, and unlike the rest of that backlog they are live and dated.
 
 > **A-28 was raised on 2026-11-09 and its row was written in the same edit** —
 > the second time since the 2026-10-12 note that a packet and its row have
@@ -3624,6 +3633,94 @@ repository is already world-readable, not a new exposure.**
 **a bid notice in DD84's trade arrives before the spring 2027 cycle opens**; and
 the next opportunity scan can report a solicitation while it is still open
 rather than listing another closed one.
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+---
+
+## A-35 — How is a personal thread in a category no approval reaches handled?
+
+**Raised** 2026-12-01 by `/dd84-inbox-intake` · **Class G** · **Pending** ·
+Links: T-287, A-13, A-19, A-32
+
+**Decision requested** — A standing rule for how this platform treats a thread
+in the business mailbox that is **the owner's personal business, in a category
+more sensitive than anything A-13, A-19 or A-32 contemplates.** The thread is
+**`1a0d9485c452c9f8`**. **Its subject and content are deliberately not
+reproduced in this packet, in this run's brief, or in the operating log.**
+
+**Business objective** — To stop a daily routine from writing the owner's most
+private material into a world-readable repository, without the routine having to
+make that judgement afresh every morning.
+
+**Source and context** — The triage-label query in today's intake returned 65
+threads. One of them is personal and is not DD84 business of any kind.
+
+`CLAUDE.md` §5 is explicit that **"a new category of sensitive material needs
+its own decision. A-13 covers what was exposed on 2026-10-08, not whatever gets
+added later. If a routine wants to write something that would be awkward in
+public, that is an approval packet, not a judgement call."**
+
+**A-19 is the named worked example and this packet follows it exactly:** the
+intake met a bank balance, recognised A-13 did not reach it, **published the
+finding without the figure, and raised a packet.** Here the finding is published
+without the category.
+
+**What the three existing decisions do and do not cover:**
+
+| Decision | Covers                                                      | Reaches this?                                |
+| -------- | ----------------------------------------------------------- | -------------------------------------------- |
+| **A-13** | Revenue figures and system identifiers, public repository   | **No**                                       |
+| **A-19** | Cash position — shape, never the figure, plus the thread ID | **No**                                       |
+| **A-32** | Personal, **non-business outflows** — i.e. money            | **No.** This is not an outflow and not money |
+
+**Recommended plan — Option A, and it is the recommendation.**
+
+**A standing rule: a thread the routine judges to be the owner's personal
+business outside DD84 is recorded as one line — "a personal thread, withheld" —
+with its thread ID and nothing else.** No subject, no sender, no
+characterisation, no category name, no task describing its content. The thread
+ID gives the owner one click to the thing itself, which is where it should live.
+
+**Alternatives**
+
+- **B — record such threads normally.** **Rejected, and it should be rejected.**
+  This repository is public by A-13 and the material is the owner's private
+  life. **A-13 was a decision about business figures, not about this.**
+- **C — exclude the triage labels from the intake's queries.** Rejected: that
+  label set holds 65 threads, most of them real DD84 work. **The cost is
+  blindness to actual business.**
+- **D — leave it to the routine's judgement each run, as happened today.**
+  **Workable but wrong to rely on.** A-19's own record notes **thirteen days of
+  correct behaviour on an agent's judgement before the owner's answer made it a
+  rule.** The same exposure applies here, and judgement that is right every day
+  until it isn't is not a control.
+
+**Cost and cash impact** — None. No spend, no system change.
+
+**Risks and safeguards** — Under A: the owner loses nothing, because the thread
+ID resolves to the full message in his own mailbox. Under D, the risk is a
+single run that classifies it as ordinary administrative mail and writes a
+subject line into a public file, **which cannot be undone** — T-256 records that
+limit plainly: nothing a session does can un-publish what is already committed.
+
+**Systems affected** — `docs/ops/` recording rules; the intake, follow-up and
+daily-brief routines, all three of which read this mailbox.
+
+**Customer and public impact** — **The public impact is the entire reason for
+the packet.** Nothing about this thread beyond its existence and its ID has been
+written anywhere, and that was a judgement this run made rather than a rule it
+followed.
+
+**Success test** — A future intake meeting a thread of this kind **applies a
+written rule instead of raising this packet again**; no subject line, sender or
+category description from thread `1a0d9485c452c9f8` appears in any file in this
+repository, the append-only log included; and the thread is still findable by
+the ID recorded here.
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
 

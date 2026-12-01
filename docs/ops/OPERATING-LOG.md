@@ -15345,4 +15345,193 @@ and this entry**, not drafted ahead of it.
 
 ---
 
-## Next entry: OL-0133
+## OL-0133 — 2026-12-01 inbox and lead intake · DD84 was paid, and this record did not know
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired by "DD84 Inbox and Lead
+Intake (repo-attached)" at 10:20:51Z** against a 10:20Z schedule. **Run
+10:21:08Z–10:34:27Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-01-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `5644eff`, clean, no `src/`, **119 tracked files
+against the prompt's 28 — sixty-eighth run reporting the drift.** 272 register
+rows, 16 packets pending.
+
+**Window** since the last intake entry, 2026-11-30T10:21Z (OL-0130), queried as
+`newer_than:2d`. **Six queries run, all six reported.** **50 threads reviewed
+from list metadata, 12 read in full, 2 drafts read in full. 15 actionable, 35
+no-action.**
+
+### The finding
+
+**A $600.00 payment arrived 2026-11-30 by person-to-person bank transfer, memo
+"tune for yukon."** Thread `1a22f06ca3ec2c91`, unread when read.
+
+**The amount is published and that is a considered decision.** A-19 withholds
+balances and account-level figures; **A-13 permits revenue**, and the
+cash-review rule draws the line "between what DD84 earned and what is in its
+account." **A memo naming a tune puts this on the earned side.** **Withheld:**
+the receiving account's digits, the transaction confirmation code, and **the
+payer's identity** — a limited company, and A-13 does not extend to customer
+identity.
+
+**No Yukon appears anywhere in the 272 rows this run started with.** T-223/T-255
+is a Ram, T-206/T-224 a Silverado. **A job was agreed, delivered and paid that
+this operating record never captured**, for a commercial customer in a register
+with no business-to-business dimension. **T-273, Critical.**
+
+**And it explains two weeks of correctly-measured zeros.** Shopify was queried
+live during this run: **2026-11-28 to 2026-12-01 show zero sales, zero orders,
+zero customers — including 11-30, the day the money arrived.** The platform was
+not broken and the cash review was not wrong. **The money arrived in a channel
+with no connector, so every automated revenue reading this platform takes is
+blind to how DD84 actually gets paid.** **T-274.**
+
+**`ventures.md` carries $3,507.86 all-time, verified 2026-08-03 — 120 days ago.
+This single payment is 17% of it.** Not edited here: that registry is Rev's
+record and this is Torque's run.
+
+### Two drafts written yesterday and left unsent
+
+**The Ram follow-up exists.** Draft created 2026-11-30T17:48:56Z, unsent,
+checking whether revision 6 — **sent November 24** — loaded, and asking for
+symptoms, fault codes and a log. **Yesterday's brief reported the Ram job silent
+about 129 hours and retired the holiday explanation without a replacement. Here
+is part of the replacement: the chase was written and not sent.** **T-277,
+Critical.**
+
+**The Colbert zoning letter exists**, created 17:45:57Z, unsent, and it recites
+three dated replies: **the city clerk said Colbert has no sewer (10-13)**; the
+county environmental health lead said shop, parking, septic and replacement area
+**may be difficult to fit** and had **not approved feasibility (10-22)**; **the
+water utility confirmed no new Colbert water connections are available
+(11-13)**. **Recorded as the owner's recitation in an unsent draft, not as
+source readings this session verified.** The letter asks for a reply **by
+2026-12-04 and has not been sent, so that clock is not running.** **T-276
+Critical, T-278.**
+
+### T-164 — the answer was in a vendor receipt
+
+**A tooling order confirmation carries DD84's billing address and places the
+business in Jefferson, Georgia — Jackson County.** Street and telephone
+**withheld under §5**; the county is the fact the row needs, and that town is
+already in this record by prior decision.
+
+**Corroborated and complicated by DD84's own outbound subjects:** an SBA 504
+review for a **30×50 dyno facility in Jefferson** and a ventilation quote for
+Jefferson, alongside financing for a **"final corrected 36×50×18 Colbert
+scope"**, equipment quotes for Colbert, and due diligence on the Colbert parcel.
+**Two sites, two specifications, in parallel.**
+
+**T-164 is not closed and should not be.** A billing address says where the
+business is domiciled, not which site it is pursuing — and the owner was writing
+to Colbert's city hall yesterday. **What changed: from "one of two places" to
+"domiciled in Jackson; which site is the plan, given Colbert has no sewer and no
+water connection available."** **T-275.**
+
+> **This corrects yesterday's opportunity scan (OL-0132), which called T-164
+> "not researched; decided." Part of it was researchable, and the evidence was
+> in DD84's own mail.**
+
+### Other findings
+
+**A tooling order declined and then succeeded twenty seconds later** on a backup
+card, same order number, **two credits at $99.98.** That figure is named rather
+than withheld **because T-94 already published it** — withholding a number this
+record carries would be theatre. **Second decline-then-backup event in four
+days** after T-263 on 11-28. **No mechanism asserted.** **T-283.**
+
+**Georgia SSBCI arrived in the inbox** — lender participation and credit
+guarantees, **financing to repay, not a grant**, for owner-occupied businesses
+with **500 or fewer employees**, **no deadline stated**, statewide and **not
+county-gated.** The alert came from the other business's product emailing DD84's
+inbox; **reading a message DD84 received is not touching that business's
+database, repository or deployment, and none was touched.** It states 56/100 —
+**the same number as yesterday's top DD84 candidate because it is the same
+ruler**, this routine's bands having been recovered from that product's
+published scoring file. **This intake did not score it.** **It arrived at 13:50Z
+on 11-30, one hour fifty after the scan closed, so nothing was missed — but it
+is the argument for the scan reading mail itself.** **T-281.**
+
+**A marketplace rejected the shop application twice**, specifically on **the
+authenticity of the proof-of-address document** — the same subject as T-164.
+**T-279.** **And its manual-review route instructs the seller to set
+verification documents to "anyone with the link can view."** That would put
+exactly the class of material A-33 is about behind a public link. **No claim of
+phishing; the sender is the platform's own seller support. No link was
+followed.** **T-280.**
+
+**A new high credit amount was flagged on the owner's personal credit report**,
+card-utilisation type, **issuer and amount visible only on login and not
+published.** The notice itself observes that lenders commonly check personal
+credit where a personal guarantee is involved — **and DD84 has three financing
+routes open.** **T-282.** **A fifth security notice in about ten days**: a new
+sign-in to a different account for which this inbox is the recovery address;
+identifier withheld, disavow link not followed. **T-284.** **An AI subscription
+cancels 2026-12-28 with no refunds**; whether that is the owner or a payment
+failure **cannot be told from the notice.** **T-286.** **Two more debit-card
+off/on cycles**, the continuing T-205 pattern.
+
+**A gig-platform lead**, answered by the owner **in fourteen minutes**;
+**requested service genuinely unknown and not invented** — the platform's own
+pitches to this account name data entry, Excel, data analysis and lead
+generation, not tuning. **Flagged as a conflict with the approved catalogue
+rather than resolved.** **T-285.** **The contrast is the finding: fourteen
+minutes to a stranger, and a written chase to a paying customer left unsent
+overnight. No conclusion drawn about why.**
+
+### A thread this log will not describe
+
+**One triage-labelled thread is the owner's personal business, in a category
+more sensitive than anything A-13, A-19 or A-32 reaches.** **Its subject, sender
+and category are not recorded here, in the brief, or in any task.** `CLAUDE.md`
+§5 requires a packet rather than a judgement call for a new category of
+sensitive material, and **A-19 is the worked example: publish the finding,
+withhold the content, raise the packet.** **A-35 does that, carrying only the
+thread ID so the owner is one click from the thing itself.** **T-287.**
+
+### Queries, and why the list exists
+
+**`category:primary newer_than:2d` returned ZERO** while the general sweep
+estimated **126** and returned a full page of 50. **Not one item in the urgent
+section came from the primary tab** — the two most consequential messages in
+this mailbox were a bank alert and a vendor receipt, neither of which Gmail
+files as primary. **The full page was not treated as coverage** (T-44).
+**`list_drafts` was paginated to exhaustion with the API's own page tokens —
+never by arithmetic (T-254): 50 on page one, 4 on page two, 54 total.** That is
+**+2 on the recorded 52, both dated 2026-11-30**, which reconciles exactly and
+is itself evidence both pages were complete. **The 65 triage-labelled threads
+all predate the window and were not re-triaged; stated as skipped rather than
+reported as empty.**
+
+### Writes
+
+**Fifteen rows added, T-273–T-287. A-35 raised with its board row in the same
+write — seventeen packets now pending.** **A-31 rose from three gated rows to
+five**, and its packet body was not edited, that being the owner's record.
+
+**No new draft was prepared, deliberately.** The two actions needing a message
+already have one, written by the owner and unsent; **a third would add to a
+backlog of 54 while the ready ones sit.** **The bottleneck is not drafting.**
+
+**Register: 287 rows, 249 open, 211 past due (85%), 49 Critical and open.**
+Recounted mechanically: every bucket printed, buckets summed against the total,
+all 287 IDs checked for duplicates. **Past due fell from 88% to 85% for the
+second day running and again mechanically — fifteen rows with future due dates.
+Nothing was delivered. Critical and open rose 46 to 49.**
+
+### Process
+
+**A skeleton was committed mid-run at `83c767e`** with the first six sections
+captured, because the findings had already passed what a restart should be
+allowed to destroy (T-259). **The leak gate caught the owner's own email address
+in a line naming the account scanned; it was removed rather than excused.**
+**The finish time was read from the clock and substituted, not drafted ahead of
+it.**
+
+---
+
+## Next entry: OL-0134
