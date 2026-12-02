@@ -322,27 +322,34 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-286 | An AI subscription cancels 2026-12-28, no refunds; cause not established                      | finance    | Normal       | **Awaiting Owner**       | Owner | **T-263**                    | 2026-12-07   |
 | T-287 | A personal thread in a category no approval reaches; not described here                       | compliance | **High**     | **Awaiting Approval**    | Owner | **A-35**                     | 2026-12-04   |
 | T-288 | 3 stale open PRs on this public repo, base dd84/main; #4 and #1 already done                  | ops        | Normal       | **Awaiting Owner**       | Owner | A to report                  | 2026-12-08   |
+| T-289 | Business account below zero + a debt-collection disclosure, 2 days after money in             | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-19**, T-71               | 2026-12-03   |
+| T-290 | Revenue and the overdraft sit in different accounts; bank labels the 2nd business             | finance    | **High**     | **Awaiting Owner**       | Owner | **A-25**                     | 2026-12-04   |
+| T-291 | Business credit: 2 usage changes 12-01, a day after personal credit on 11-29                  | finance    | **High**     | **Awaiting Owner**       | Owner | **T-282**                    | 2026-12-04   |
+| T-292 | Payment-rail terms change 2027-01-06; inaction is acceptance, not deferral                    | compliance | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-09   |
+| T-293 | AI vendor case 24 days open, transferred, now awaiting the owner’s reply                      | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-04   |
+| T-294 | Free SBA-funded statewide advisory: the participating-lender route T-281 needs                | finance    | **High**     | Planned                  | Agent | **T-281**                    | 2026-12-08   |
+| T-295 | 2 lender solicitations in 2 days; one says "apply again", implying prior history              | finance    | Normal       | **Awaiting Owner**       | Owner | A-32                         | 2026-12-08   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
 Counts: **29 Done** · **7 No Action** · **2 Accepted Risk** · 29 In Verification
-· 4 In Progress · **12 Awaiting Approval** · **158 Awaiting Owner** · 7 Blocked
-· 38 Planned · 2 Backlog. **288 tasks.** Recounted mechanically with
+· 4 In Progress · **12 Awaiting Approval** · **164 Awaiting Owner** · 7 Blocked
+· 39 Planned · 2 Backlog. **295 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-01** (**T-273–T-287 added by the
-inbox intake; T-288 by the daily brief**). **158 of the 288 rows are Awaiting
-Owner**, **211 of the 250 open rows are past due**, and **forty-nine rows are
-Critical and open.** **Seventeen approval packets pending.** **By status 177 of
-the 250 open rows wait on a decision — but only 53 name a packet that is still
-pending, and 197 name none.** **Of the 49 Critical open rows, 31 name no pending
-packet and 19 of those read "A to report".** **This figure counts pending
-packets only; counting answered ones too overstated it by ten on 2026-11-25 —
-see T-257.** **Past due has fallen 90% to 88% to 85% to 84% across four
-consecutive runs and every step was mechanical: the count of past-due rows
-itself went 207, 206, 211, 211. Nothing was delivered.** **Critical and open
-rose 46 to 49.**
+and IDs checked for duplicates — last **2026-12-02** (**T-289–T-295 added by the
+inbox intake**). **164 of the 295 rows are Awaiting Owner**, **217 of the 257
+open rows are past due**, and **fifty rows are Critical and open.** **Seventeen
+approval packets pending.** **By status 183 of the 257 open rows wait on a
+decision — but only 55 name a packet that is still pending, and 202 name none.**
+**Of the 50 Critical open rows, 32 name no pending packet and 19 of those read
+"A to report".** **This figure counts pending packets only; counting answered
+ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due went 90%,
+88%, 85%, 84%, 84% across five consecutive runs while the count of past-due rows
+itself went 207, 206, 211, 211, 217. The share stopped falling because the
+overdue count is now rising faster than the denominator. Nothing has been
+delivered in any of those five runs.** **Critical and open rose 46 to 50.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

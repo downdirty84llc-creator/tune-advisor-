@@ -15654,4 +15654,146 @@ finish time was read from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0135
+## OL-0135 — 2026-12-02 inbox and lead intake · paid Monday, below zero Tuesday
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:21:13Z** against a 10:20Z
+schedule. **Run 10:21:34Z–10:27:04Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-02-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `d7321ef`, clean, no `src/`, **121 tracked files
+against the prompt's 28 — seventieth run reporting the drift.** 288 register
+rows, 17 packets pending.
+
+**Window** since 2026-12-01T10:21Z (OL-0133); targeted queries `newer_than:2d`,
+sweep `newer_than:1d`. **Six queries run and all six reported. 50 threads
+reviewed from metadata, 6 read in full. 7 actionable, 43 no-action.**
+
+### The finding
+
+**DD84 was paid on Monday and its business account was below zero on Tuesday.**
+
+Thread `1a231afa2615a71f`, dated 2026-12-01T12:58:42Z for the position at 01:57
+Eastern, **still unread when read today**. **Shape only: the available balance
+on the account the bank itself labels a business account is below zero. The
+figure was read and is withheld under A-19; the account identifier is withheld
+under §5.**
+
+**What is new is not the overdraft — T-71 has carried "the account is overdrawn"
+for 47 days — it is the language.** The alert carries the bank's own
+debt-collection disclosure: "the laws of some states require us to inform you
+that this communication is an attempt to collect a debt and that any information
+obtained will be used for that purpose." **A balance alert that is also a
+collection notice is a different instrument. T-289, Critical.**
+
+**And the money and the overdraft are in different accounts.** The 11-30 deposit
+alert described its account without labelling it; **the 12-01 alert says "for
+business account …".** Both identifiers withheld. **Two statement notices
+arrived today, one per account.** **A-25 asks whose account is the business's
+and gates nine rows; this does not answer it, but it establishes that the
+institution already labels one of them the business account and that it is not
+the one the revenue arrived in. T-290.**
+
+### Nothing has been sent in over 41 hours
+
+**`in:sent` across two days returned exactly one thread, from
+2026-11-30T17:11Z.** **54 drafts, verified by paginating to exhaustion with the
+API's own page tokens — 50 then 4, no further token — and unchanged from
+yesterday**, with page one returning identical rows. **So nothing was sent and
+nothing new was drafted.**
+
+**The Ram follow-up (T-277) is day two unsent and now past its due date. The
+Colbert zoning letter (T-278) is day two unsent and asks for a reply by
+2026-12-04** — **a date that gets less reasonable to ask for with each day it
+sits in drafts.** Sending is Class C and this routine did not.
+
+### Other findings
+
+**A dated terms change on the payment rail, where inaction is acceptance.**
+Stripe's terms govern the Shopify Payments account and are being updated
+**effective 2027-01-06** (or 2027-02-06 where law requires); "continued use …
+will constitute your acceptance." **`CLAUDE.md` gates accepting terms, and this
+routine accepted nothing — but the owner should know the default here is
+acceptance, not deferral.** It also **clarifies something this record has been
+loose about**: part of the Stripe relationship runs through Shopify Payments,
+while `ventures.md` records a standalone Stripe identifier. **Not resolved —
+recorded as needing a check. T-292.**
+
+**Business credit was flagged one day after personal credit.** "2 changes in
+credit usage" on 2026-12-01, against a personal-credit alert on 2026-11-29
+(T-282). **Amounts and issuers visible only on login and not published.** Both
+axes inside two days, **while SBA 504, the JDA loan and SSBCI are all open.**
+**T-291.**
+
+**An AI vendor's support case has been open 24 days and now waits on the
+owner.** An assistant was blocked from publishing an approved post on
+2026-11-04; the vendor replied that custom rules cannot override mandatory
+approval requirements, gathered diagnostics, and **on 2026-12-01 transferred the
+case and asked whether the issue persists.** Unread. **T-293.** **Noted as
+context, not as a recommendation: this platform's gates are owner-approved on
+the record, and if the owner wants agents publishing without per-action approval
+that is a packet, not a drift. No gate was changed.**
+
+**A free, statewide, non-county-gated resource turned up, and it is the one
+T-281 asked for.** The state's SBA-funded small-business development centre — a
+public university outreach unit with 17 Georgia offices — sent its monthly
+guide. **T-281's next action was "identify a participating lender through DCA
+borrower guidance", and this body does that at no cost with no county
+determination.** Its own financing line reads: "strong sales don't always equal
+strong cash flow … reviewing your cash flow alongside existing debt can help you
+understand how prepared you are to borrow" — **which describes this entry's lead
+finding exactly.** The same university also offers **no-cost cybersecurity risk
+reviews**, against a security cluster of eleven rows whose oldest has been
+unread 51 days. **Three paid December webinars were named and not recommended; a
+spend is Class E. T-294.**
+
+**Two unsolicited lender solicitations in two days**, one headed "please don't
+ignore this", offering up to $50,000 and saying "apply again" — **which implies
+a prior application this record does not document.** **Both marketing, neither
+phishing**; the pressure is a sales tactic. **Recorded because two lenders
+solicited a business whose business account is below zero. T-295.**
+
+**No new leads.** `category:primary` returned **zero for the second consecutive
+day.** The gig-platform prospect (T-285) has not written back in 41 hours.
+
+### Arithmetic
+
+**295 rows, 257 open, 217 past due (84%), 50 Critical and open, 29 Done.**
+Recounted mechanically: every bucket printed, buckets summed against the total,
+all 295 IDs checked for duplicates.
+
+**An inflection worth naming.** Past due has gone **90%, 88%, 85%, 84%, 84%**
+across five consecutive runs while the **count** of past-due rows went **207,
+206, 211, 211, 217**. **For four runs the falling share was mechanical dilution
+by new rows with future dates. It has now stopped falling, because the overdue
+count is rising faster than the denominator.** **Nothing has been delivered in
+any of those five runs.**
+
+**Nine rows fall due today. Critical and open rose 46 to 50 across two days.**
+
+### Writes
+
+**Seven rows added, T-289–T-295. No packet raised** — every finding routes to an
+existing one (A-19, A-25, A-32, T-281, T-282) or needs a read rather than a
+decision. **No new draft prepared**, for the reason in the brief: two of the
+owner's own drafts are unsent and past due, and a third would join a verified
+backlog of 54.
+
+### Process
+
+**Queries 2 and 6 did the work again.** The three `is:important` hits carried
+**both** of today's dated items, and **query 1 found nothing for the second day
+running** — this mailbox's consequential traffic is bank alerts, vendor notices
+and terms changes, none of which Gmail files as primary. **The sweep returned a
+full page of 50 against an estimate of 60 and was not treated as coverage**
+(T-44). **Shopify was not re-queried**: yesterday's brief read it live and found
+zero across three days, and re-reading it ninety minutes into a new day would
+not have changed a figure — **stated as skipped rather than reported.** **The
+finish time was read from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0136
