@@ -15796,4 +15796,111 @@ finish time was read from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0136
+## OL-0136 — 2026-12-02 daily command brief · nine rows due, all of them three days old
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:37Z** against a 10:50Z
+schedule. **Run 10:50:51Z–10:59:52Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-02-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `0ecefcc`, clean, no `src/`, **122 tracked files
+against the prompt's 28 — seventy-first run reporting the drift.** 295 register
+rows, 17 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0135) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**Nine rows fall due today and every one of them was created in the last three
+days** — T-264, T-265 and T-266 on 2026-11-30; T-273, T-275, T-276, T-280, T-282
+and T-283 on 2026-12-01. **None of today's due load is inherited backlog: the
+last two intakes generated all of it.**
+
+**Said plainly rather than as a complaint about volume: the routines are finding
+real things faster than anyone is deciding them, and the due dates they assign
+land together.** **Seven of the nine need a read or a sentence, not a project.**
+Two are Critical — the unexplained $600 (T-273) and the Colbert utilities
+finding (T-276).
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-02 to 2026-12-10.**
+The call returned the primary calendar's metadata with no event list — evidence
+of absence, not a failed read. **Eighth consecutive reading.**
+
+**Shopify, live 10:51Z: 11-30, 12-01 and 12-02 each show zero sales, zero
+orders, zero customers and zero items sold.** **Zero on every day this platform
+has looked since 2026-11-28, with the two weekly reviews before that also
+zero.**
+
+**GitHub, live 10:51Z: three open pull requests, unchanged from yesterday**
+(T-288). **Workflow runs on this branch: zero — nothing is failing because there
+is no CI.**
+
+**A claim from yesterday was re-checked rather than carried forward.** Yesterday
+this record said there were exactly two unattributed payments. **T-91 is
+Critical and 35 days past due and looked like it might be a third — it is not.**
+It is a **storefront sale with a known buyer whom the owner replied to on
+2026-11-08**: attributed, not mysterious. **The claim of exactly two stands, and
+it was verified rather than assumed.**
+
+### Arithmetic
+
+**295 rows, 257 open, 217 past due (84%), 50 Critical and open, 29 Done.** No
+rows were added or changed by this run.
+
+**The share has stopped falling, and the reason is the point.** Past due has
+gone **90%, 88%, 85%, 84%, 84%** across five runs while the **count** went
+**207, 206, 211, 211, 217**. **For four runs the falling share was dilution by
+new rows carrying future due dates. The dilution has now been overtaken by the
+overdue count itself.** **Nothing was delivered in any of those five runs.**
+
+**A-25 rose from 9 gated rows to 10**, and today's intake gave it the most
+directly relevant evidence it has ever had: **the bank labels one account
+"business" and it is not the one the $600 arrived in.** **A-32 rose from 2
+to 3.** **No packet was raised yesterday or today** — every finding routed to an
+existing one.
+
+**Three rows fall due tomorrow, one Critical (T-289). Six fall due 2026-12-04.**
+
+### Approval given, nothing done
+
+**T-11 at +104 days and T-13 at +97, both Critical, both already approved; T-64
+at +49 with A-21 approved.** Checked against the register rather than asserted.
+
+### Customer position
+
+**No mail has left this account since 2026-11-30T17:11Z**, confirmed by today's
+intake. **So the Ram chase (T-277) is day two unsent and past due, the Colbert
+letter (T-278) is day two unsent, and the gig-platform silence (T-285) is
+mutual.** **T-185's $699 of priced work with no invoice is sixteen days past
+due.**
+
+**The Colbert letter degrades today**: it asks for a reply by 2026-12-04, and
+each day it waits makes the date it names less reasonable to ask for. **It is
+also the letter that would settle whether a site with no sewer and no available
+water connection is worth further spending.**
+
+### Quiet or not
+
+**Quiet for trading and not otherwise.** **Zero sales, orders and customers,
+measured exactly, for the fifth consecutive reading** — and yet **the business
+was paid $600 on Monday and its business account was below zero on Tuesday, and
+neither fact touched any connected system.**
+
+**What makes today busy is not new events but undecided ones. Nothing on this
+board is waiting on research.**
+
+### Process
+
+**A worker restart landed at about 10:52Z**, after the live reads and before any
+writing; **the checkout was re-verified at 10:57:34Z and was unchanged.** **No
+register rows were added — the first run in several days to add none**, because
+every finding mapped to a row that already exists. **The finish time was read
+from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0137
