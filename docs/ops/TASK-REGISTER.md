@@ -187,7 +187,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-151 | A 3rd Stripe account "Merry Market by DD84" pays into A-25's account                          | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-25** first               | 2026-11-10   |
 | T-152 | 2nd enquiry: ANSWERED BY THE OWNER 2026-11-10T10:32:19Z                                       | sales      | **High**     | In Verification          | Owner | **A-26 row 1 moot**          | 2026-11-11   |
 | T-153 | A card declined for insufficient funds — not for being deliberately off                       | finance    | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-11-11   |
-| T-154 | Netlify credits exhausted: production deploys paused; cycle resets 2026-12-02                 | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-13   |
+| T-154 | Netlify credits: deploys paused, cycle reset 12-02, projects restored 12-03                   | ops        | **High**     | **Done**                 | A     | see T-300                    | 2026-11-13   |
 | T-155 | Payouts move to 2 business days: unverifiable until a sale                                    | finance    | Normal       | In Verification          | Agent | A to verify                  | 2026-12-15   |
 | T-156 | An "AI Executive Automation System" spec was drafted outside this repo                        | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-12   |
 | T-157 | Cold outreach cites DD84's real /contact page on a fabricated prior chain                     | sales      | Normal       | Planned                  | Agent | A to diagnose                | 2026-11-13   |
@@ -329,27 +329,36 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-293 | AI vendor case 24 days open, transferred, now awaiting the owner’s reply                      | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-04   |
 | T-294 | Free SBA-funded statewide advisory: the participating-lender route T-281 needs                | finance    | **High**     | Planned                  | Agent | **T-281**                    | 2026-12-08   |
 | T-295 | 2 lender solicitations in 2 days; one says "apply again", implying prior history              | finance    | Normal       | **Awaiting Owner**       | Owner | A-32                         | 2026-12-08   |
+| T-296 | 2 more tune payments 12-02: $900; $1,500 in 3 days, none in any row                           | sales      | **Critical** | **Awaiting Owner**       | Owner | **T-273**, T-274             | 2026-12-04   |
+| T-297 | One 12-02 payment is exactly T-64’s approved price; check if it is that job                   | sales      | **High**     | **Awaiting Owner**       | Owner | **T-64**                     | 2026-12-04   |
+| T-298 | A 3rd repo holds a Windows calibration app; frontend CI fails on 4 commits                    | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-07   |
+| T-299 | "Merry Market by DD84" is a dropship store; supplier API open since 11-20                     | sales      | **High**     | **Awaiting Owner**       | Owner | **T-244**                    | 2026-12-07   |
+| T-300 | Hosted projects were suspended on credits and restored 12-03; cause open                      | ops        | **High**     | **In Verification**      | A     | **T-154**                    | 2026-12-08   |
+| T-301 | 8 more tooling credits on 12-02 in 2 orders; 10 in 3 days vs $1,500 in                        | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**, T-94               | 2026-12-07   |
+| T-302 | A card autopay is scheduled 2026-12-07; amount withheld under A-19                            | finance    | **High**     | **Awaiting Owner**       | Owner | **A-19**, T-289              | 2026-12-05   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **29 Done** · **7 No Action** · **2 Accepted Risk** · 29 In Verification
-· 4 In Progress · **12 Awaiting Approval** · **164 Awaiting Owner** · 7 Blocked
-· 39 Planned · 2 Backlog. **295 tasks.** Recounted mechanically with
+Counts: **30 Done** · **7 No Action** · **2 Accepted Risk** · 30 In Verification
+· 4 In Progress · **12 Awaiting Approval** · **169 Awaiting Owner** · 7 Blocked
+· 39 Planned · 2 Backlog. **302 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-02** (**T-289–T-295 added by the
-inbox intake**). **164 of the 295 rows are Awaiting Owner**, **217 of the 257
-open rows are past due**, and **fifty rows are Critical and open.** **Seventeen
-approval packets pending.** **By status 183 of the 257 open rows wait on a
-decision — but only 55 name a packet that is still pending, and 202 name none.**
-**Of the 50 Critical open rows, 32 name no pending packet and 19 of those read
-"A to report".** **This figure counts pending packets only; counting answered
-ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due went 90%,
-88%, 85%, 84%, 84% across five consecutive runs while the count of past-due rows
-itself went 207, 206, 211, 211, 217. The share stopped falling because the
-overdue count is now rising faster than the denominator. Nothing has been
-delivered in any of those five runs.** **Critical and open rose 46 to 50.**
+and IDs checked for duplicates — last **2026-12-03** (**T-296–T-302 added by the
+inbox intake; T-154 closed Done against a dated restore notification**). **169
+of the 302 rows are Awaiting Owner**, **225 of the 263 open rows are past due**,
+and **fifty-one rows are Critical and open.** **Seventeen approval packets
+pending.** **By status 188 of the 263 open rows wait on a decision — but only 56
+name a packet that is still pending, and 207 name none.** **Of the 51 Critical
+open rows, 33 name no pending packet and 19 of those read "A to report".**
+**This figure counts pending packets only; counting answered ones too overstated
+it by ten on 2026-11-25 — see T-257.** **Past due has now turned upward: 90%,
+88%, 85%, 84%, 84%, 86% across six runs, while the count went 207, 206, 211,
+211, 217, 225. The four-run fall was dilution by new rows with future dates; the
+dilution is spent and the overdue count is now setting the share.** **Done moved
+29 to 30 — the second movement in ten days. Critical and open rose 46 to 51 in
+three days.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

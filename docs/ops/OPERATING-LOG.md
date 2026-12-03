@@ -15903,4 +15903,138 @@ from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0137
+## OL-0137 — 2026-12-03 inbox and lead intake · $1,500 in three days, and two ventures this record did not know about
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:47Z** against a 10:20Z
+schedule. **Run 10:21:07Z–10:27:29Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-03-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `f3f874f`, clean, no `src/`, **123 tracked files
+against the prompt's 28 — seventy-second run reporting the drift.** 295 register
+rows, 17 packets pending.
+
+**Window** since 2026-12-02T10:21Z (OL-0135); targeted queries `newer_than:2d`,
+sweep `newer_than:1d`. **Six queries run and all six reported. 50 threads
+reviewed from metadata, 9 read in full. 7 actionable, 41 no-action.**
+
+### The money
+
+**Two more tune payments arrived 2026-12-02, 31 minutes apart: $550 at 22:56Z
+and $350 at 23:27Z, both memoed "Tune", both from private individuals, both
+unread.** Payer identities, confirmation codes and the receiving account's
+digits withheld; **the amounts are published under A-13 because a memo reading
+"Tune" makes them earned revenue rather than an account figure.**
+
+**With Monday's $600 that is $1,500 in three days, against an all-time revenue
+figure of $3,507.86 verified 122 days ago — 43% of it, in 72 hours.** **None of
+the three appears in any register row. T-296, Critical.**
+
+**Yesterday's brief reported zero sales for a fifth consecutive reading and was
+correct. All three payments arrived in a channel with no connector** — T-274's
+defect, third and fourth instance.
+
+**One lead, recorded as a lead and not a conclusion: $350 is exactly T-64's
+approved price**, and T-64 is a delivered job, seven revisions, never invoiced,
++50 days past due. **A bank alert cannot establish the match, and this routine
+will not publish payer identity to check it. T-297.**
+
+### Two ventures that were not in the record
+
+**A third repository.** Seven CI notifications arrived for
+`downdirty84llc-creator/downdirty84-ai-tuning`, carrying **a Windows calibration
+studio application with a frontend, a backend, migrations, end-to-end tests and
+a CI job named "Safety guardrails still in place."** **The frontend
+typecheck-and-build job fails while backend and guardrails pass, across four
+commits** — `26a3cbb`, `5e6c31c`, `7ee4528`, `155df68` — **and two workflows.**
+One pull request is titled "Studio 0.38.1 preview: Silverado module intake,
+device support and Windows evidence", **tying the application to live job
+T-206/T-224.**
+
+**`CLAUDE.md` describes two repositories; this is a third, and it appears
+nowhere in `ventures.md` or in any brief here.** **The repository was
+deliberately not opened:** this session's GitHub access is scoped to
+`tune-advisor-`, reading DD84's inbox is in scope and querying another
+repository is not. **Everything recorded comes from the notification bodies, and
+the frontend failure's two annotations — where the cause is — were not read.
+T-298.**
+
+**A dropshipping storefront.** DD84's own outbound of 2026-12-02 13:15Z chases
+an overseas marketplace's dropship programme for **"Merry Market by DD84"**, on
+a Cloudflare Workers subdomain. **The platform contradicts itself — applied on
+one page, unrecognised on another — and the application has been open since
+2026-11-20.** The letter declines to buy a paid plan to qualify and states that
+every supplier purchase needs separate owner approval. **T-299.** **The
+2026-12-01 intake saw a Merchant Center mail for that name and filed it as "the
+second storefront" (T-244); this is what it is.**
+
+**And that letter is the only mail sent in the window.** **The Ram follow-up and
+the Colbert zoning letter, both written 2026-11-30, are still unsent on day
+three.** **The owner was in his email yesterday.** Stated without judgement.
+
+### Other findings
+
+**Hosted projects were suspended for exceeding a credit allowance and restored
+2026-12-03 08:38Z**, the platform naming production deploys as the cause and
+warning about future suspensions. **This is the evidence T-154 was waiting for,
+so T-154 closes Done; the unaddressed cause carries forward as T-300.**
+
+**Eight more tooling credits on 12-02, in two orders two hours apart, both
+completing with no decline, on a different card from Monday's.** **Ten credits
+in three days against $1,500 of revenue in the same window** — the first time
+this record has held both sides of that ratio inside one week. **The new order
+totals are withheld as figures under A-30, which is pending with ten rows; the
+quantity and T-94's already-published unit price are given instead, so nothing
+is hidden from the owner while the packet is open. T-301.**
+
+**A card autopay is scheduled for 2026-12-07 on the statement-balance option,
+amount withheld under A-19** — dated money out, five days away, against a
+business account the 12-01 alert showed below zero. **T-302.**
+
+**A marketplace's marketing stream wrote "your store could be live before the
+weekend" three days after the same platform rejected DD84's application on proof
+of address.** Recorded as a conflict; **the rejection stands (T-279).**
+
+**No new leads.** `category:primary` returned **zero for the third consecutive
+day.** **Two customers paid anyway, and neither passed through this mailbox as a
+lead** — which is the clearest statement yet of what T-274 describes.
+
+### Arithmetic
+
+**302 rows, 263 open, 225 past due (86%), 51 Critical and open, 30 Done.**
+Recounted mechanically: every bucket printed, buckets summed against the total,
+all 302 IDs checked for duplicates.
+
+**Past due has turned upward and the inflection named yesterday is confirmed:
+90%, 88%, 85%, 84%, 84%, 86% across six runs, while the count went 207, 206,
+211, 211, 217, 225.** **The four-run fall was dilution by new rows carrying
+future dates. The dilution is spent and the overdue count now sets the share.**
+
+**Done moved 29 to 30 — the second movement in ten days, and this one is a real
+closure with dated evidence.** **Critical and open rose 46 to 51 in three
+days.**
+
+### Process
+
+**A skeleton was committed mid-run at `99d6b68`** with the first six sections
+captured, because the findings had already passed what a restart should be
+allowed to destroy (T-259). **The draft-list call failed once with "service
+currently unavailable" and was retried rather than absorbed**; the count is 54,
+with page one re-read today and identical and page two carried forward from a
+byte-identical continuation token rather than from arithmetic (T-254).
+
+**One amount in §1 is written without cents** because the two-decimal form
+collides with a guarded literal belonging to an unrelated earlier transaction.
+**The figure is exact as written and the guard was not weakened.**
+
+**The sweep did the work today, not the `is:important` list.** All of §1 to §5
+came from the general sweep; **none of the four `is:important` hits was among
+the day's real findings.** **The finish time was read from the clock and
+substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0138
