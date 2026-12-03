@@ -16037,4 +16037,113 @@ substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0138
+## OL-0138 — 2026-12-03 daily command brief · the storefront read zero on the day $900 arrived
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:51:17Z** against a 10:50Z
+schedule. **Run 10:51:31Z–11:04:12Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-03-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `eb75dbf`, clean, no `src/`, **124 tracked files
+against the prompt's 28 — seventy-third run reporting the drift.** 302 register
+rows, 17 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0137) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**Shopify, live 10:52Z, reports 2026-12-02 as zero sales, zero orders, zero
+customers and zero items. On that day this business received $900 in two tune
+payments 31 minutes apart.** **Both readings are correct.**
+
+**Every previous brief has reported these zeros as a fact about trading. They
+are a fact about instrumentation.** The same business, the same day, two
+instruments: **one says $900, the other says nothing, and neither is wrong.**
+
+**$1,500 has arrived in four days — 43% of the all-time revenue figure in
+`ventures.md`, verified 123 days ago — and no connected system has seen a cent
+of it.** T-274 has recorded the defect since 2026-12-01; **today is the first
+time the zero and the money share a date**, which is what makes it statable
+rather than inferable.
+
+**A second line against the same gap:** the calendar is empty across eight days
+for the **ninth consecutive reading**, and **three customers paid for tuning in
+four days without a single appointment being booked.** Whatever the delivery
+process is, it does not touch the calendar either.
+
+### Reads
+
+**Google Calendar, live 10:52Z: zero events across 2026-12-03 to 2026-12-11.**
+Metadata returned with no event list — evidence of absence, not a failed read.
+**Ninth consecutive reading.**
+
+**Shopify, live 10:52Z: 12-01, 12-02 and 12-03 each zero on all four measures.**
+
+**GitHub, live 10:51Z: three open pull requests on `tune-advisor-`, unchanged**
+(T-288); **zero workflow runs on this branch, so nothing is failing because
+there is no CI.** **The third repository found this morning was deliberately not
+opened** — out of this session's GitHub scope (T-298).
+
+### Arithmetic
+
+**302 rows, 263 open, 225 past due (86%), 51 Critical and open, 30 Done.** No
+rows were added or changed by this run.
+
+**A due-date pile-up, named because it is this week's own making:** **3 rows
+fall due today, 8 tomorrow, 1 on 12-05, 1 on 12-06, 9 on 12-07 and 4 on 12-08 —
+twenty-six inside six days**, and **almost all were created in the last four
+days by the intakes that found them.** Not inherited backlog.
+
+**Past due has turned upward: 90%, 88%, 85%, 84%, 84%, 86% across six runs while
+the count went 207, 206, 211, 211, 217, 225.** The four-run fall was dilution by
+new rows with future dates; **the dilution is spent.**
+
+**A-30 rose to 11 and is now the most-gating packet on the board.** It is a
+publication question rather than a spending one: **answering it costs nothing
+and unblocks eleven rows.** **A-21 row 1 is the one that costs money** — three
+jobs delivered, **three customers now paid, no invoice raised**, held since
+October.
+
+### Approval given, nothing done
+
+**T-11 at +105 days and T-13 at +98, both Critical and already approved; T-64 at
++50 with A-21 approved.** **T-64 is today's one to look at**, because one of
+yesterday's payments is exactly its approved price.
+
+### Customer position
+
+**Three customers paid for tuning in four days and this record cannot name one
+of the jobs.** **The cheapest way in is row T-297: yesterday's $350 matches
+T-64's approved price exactly, and confirming it takes one look at a payer's
+name** — which this routine will not publish and the owner can read in a second.
+
+**The Ram chase is unsent on day three.** **The Colbert letter asks a city hall
+for a reply tomorrow and has never been sent** — sending it today makes the
+request same-day; not sending it makes the date meaningless. **T-185's $699 with
+no invoice is seventeen days past due.**
+
+**The developer account closes 2026-12-06, three days out.** The phone half is
+gated on A-17 at **55 days pending**; the app half cannot be done in three days.
+**Letting it close remains valid, and saying so is a decision rather than a
+default.**
+
+### Quiet or not
+
+**"Quiet" has been the wrong word all week.** The trading number is zero and the
+business took $1,500 in four days. **This platform has been reporting a
+measurement as if it were a market.** **Nothing on this board is waiting on
+research.**
+
+### Process
+
+**A worker restart landed at about 10:53Z**, after the live reads and before any
+writing; **the checkout was re-verified at 11:02:21Z and was unchanged.** **No
+register rows were added — the second run in three days to add none**, because
+every finding mapped to a row that already exists. **The finish time was read
+from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0139
