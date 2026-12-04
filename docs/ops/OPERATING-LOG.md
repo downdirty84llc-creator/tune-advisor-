@@ -16146,4 +16146,169 @@ from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0139
+## OL-0139 — 2026-12-04 inbox and lead intake · a real lead, and a §5 "never" turned into a packet
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:48Z** against a 10:20Z
+schedule. **Run 10:21:09Z–10:31:03Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-04-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `7059bd9`, clean, no `src/`, **125 tracked files
+against the prompt's 28 — seventy-fourth run reporting the drift.** 302 register
+rows, 17 packets pending.
+
+**Window** since 2026-12-03T10:21Z (OL-0137). **Six queries run and all six
+reported. 50 threads reviewed from metadata, 4 read in full, 1 deliberately not
+opened. 5 actionable, 44 no-action, 1 new lead, 1 draft prepared, 1 packet
+raised.**
+
+### A real lead, and it is a good one
+
+**Thread `1a23c7731af05535`, 2026-12-03T15:12:53Z, unread for nineteen hours**,
+through **DD84's own website contact form.** Name, email and telephone all
+present and **all withheld** (§5, A-17).
+
+**A 2003 Ford Mustang with a 5.3-litre GM engine and a camshaft already fitted.
+In the customer's own words: someone was paid to do the swap and the cam "but
+never got around to doing my tune."** The car is described as ready for
+evaluation. **The missing piece is exactly DD84's trade.**
+
+**The form did its job** — it captured the vehicle, the swap, the fuel, the
+intended use and the mechanical condition, **and recorded four honest "not
+sure"s**: transmission, controller, licensing status and modifications. **Those
+four plus a datalog are precisely what a price needs.** His terms: a
+**non-binding, itemized fixed-fee estimate**, with nothing authorised by the
+enquiry.
+
+**Two things block a reply rather than slow it. A-21 row 1 has been held since
+October, so no rung can be quoted — this is the eleventh row waiting on it. And
+he asked to be contacted by text, which this platform cannot do at all.**
+**T-303, Critical.**
+
+### A §5 "never" turned into a decision rather than a judgement call
+
+**Thread `1a23de356d334038`, sent by the owner 2026-12-03T21:51Z** to a
+third-party calibration vendor, for a returning customer's 2019 saloon. **VIN,
+vendor and the specific parameter instructions all withheld** — the last under
+§5, which forbids publishing internal technical procedure.
+
+**In general terms it asks for deceleration behaviour to be reconfigured so that
+unburnt fuel reaches the exhaust tract and produces a sharp report, confined to
+Sport mode.** **The message itself states the car's catalysts have been removed
+and that the hardware is there "to handle the heat."**
+
+**`CLAUDE.md` §5 forbids this platform from marketing emissions-equipment
+defeat.** **This is not that** — the customer removed the catalysts before DD84
+was involved, the request is for sound rather than for power or for passing a
+test, and no DD84 material mentions any of it. **But a tune that puts fuel into
+the exhaust depends on the catalysts being absent, and that is close enough to
+the rule that the boundary is the owner's to draw.** **Repeated combustion in
+the exhaust tract is also a thermal matter the spec says to escalate rather than
+absorb.**
+
+**A-36 asks for the policy.** **It is the first packet here to turn a §5 "never"
+into a decision**, and it says explicitly that it is not an allegation: the
+routine is declining to draw a line that belongs to the owner. **Until it is
+answered no routine here will draft a customer-facing word about that job.**
+**T-304.**
+
+**A separate finding in the same thread touches an open security row.** The
+message tells the vendor to **disregard mail from a secondary personal address —
+the same account whose unrecognised sign-in T-284 recorded two days ago.**
+Identifier withheld. **Whether the owner sent from the wrong account or that
+account is sending mail he does not control cannot be told from this, and
+neither is asserted. T-305.**
+
+**One process observation:** the vendor said on 2026-11-23 that DD84 could build
+the modification itself and the vendor would merge it; **DD84 has now asked the
+vendor to build it. Two weeks on one customer's request.**
+
+### Other findings
+
+**A print-on-demand premium subscription renews today and is explicitly
+non-refundable.** **No amount is stated in the message and none is published —
+unknown, not zero.** **Against the 12-01 below-zero alert and the 12-07 card
+autopay, it is the third dated outflow this week and the only one still
+cancellable. T-306.**
+
+**A fourth money account.** A statement notice establishes **Shopify Balance as
+a Stripe-backed money account with funds held at a third-party bank** — bank
+name withheld (T-256), identifiers withheld (§5). **That answers the Shopify
+half of T-292**, and **A-25, which asks whose account is the business's, now has
+four candidates rather than two: two at the bank, the prepaid card, and this.
+T-307.**
+
+**The third repository is still failing** — two more notifications on a fifth
+commit, **nine in total since 2026-12-02**, same shape. **Deliberately not
+opened; out of this session's GitHub scope** (T-298).
+
+### A thread this log will not describe
+
+**One thread in the window is a personal matter of the owner's, in the same
+category A-35 was raised for on 2026-12-01.** **Its ID is `1a23f7266dc985e6`. It
+was deliberately not opened and is not described, named or characterised
+anywhere.** **It may be time-sensitive; that is said without saying why.**
+**A-35 now covers two threads rather than one, which strengthens it — and this
+is the second time a run has had to make the call unaided.**
+
+### A draft, after three runs of declining to write one
+
+**One draft prepared, in the brief only — no draft was created in the mail
+account, so there is nothing to send by accident.** It asks the five things a
+price needs, states that the dyno work is future scope, commits to nothing, and
+**asks permission to text rather than assuming it.** **It quotes no price,
+because A-21 row 1 is held.** **APPROVAL REQUIRED BEFORE SENDING (Class C).**
+
+**The previous three intakes declined to draft, correctly: the bottleneck was
+unsent drafts, not missing ones.** **Here a qualified lead had no draft at all,
+which is a different problem.**
+
+### The drafts, and a deadline that arrived unsent
+
+**54 drafts, unchanged** — page one re-read today and identical, page two
+carried forward from a byte-identical token rather than arithmetic (T-254).
+
+**The Ram follow-up is unsent on day four, three days past due. The Colbert
+letter is unsent on day four — and the reply it asked a city hall for was due
+today.** **The deadline it set has arrived without the request ever leaving the
+drafts folder.** **Two other messages were sent in the window.**
+
+### The mechanism behind four empty days
+
+**`category:primary` returned zero for a fourth consecutive day, while the day's
+best item — a customer enquiry — sat in `CATEGORY_UPDATES`, because DD84's own
+website submits the form from a no-reply address.** **That is the mechanism
+behind four days of empty primary results, now identified rather than merely
+observed. T-308.** **Query 2 earned its place today after three days of finding
+nothing: three of its six hits are in this brief.**
+
+### Arithmetic
+
+**308 rows, 269 open, 228 past due (85%), 53 Critical and open, 30 Done.**
+Recounted mechanically: every bucket printed, buckets summed against the total,
+all 308 IDs checked for duplicates.
+
+**Past due: 90%, 88%, 85%, 84%, 84%, 86%, 85% across seven runs; counts 207,
+206, 211, 211, 217, 225, 228.** **The share wobbles with each batch of new rows;
+the count has risen every run since 2026-11-30 and nothing has been delivered in
+any of them.** **Critical and open rose 46 to 53 in five days. A-21 now gates
+eleven rows. Eighteen packets pending.**
+
+### Process
+
+**A skeleton was committed mid-run at `012827f`** (T-259). **Two edits to
+`APPROVALS.md` failed their own assertions before writing anything** — the board
+row's anchor had one space fewer than expected and the dated note had been
+reflowed across lines by prettier. **Both were atomic failures that wrote
+nothing**, and both were reapplied against structural anchors instead. **The
+label backlog reads 64, one fewer than the 65 of the last three days, reported
+as a reading rather than a change because `resultCountEstimate` is an estimate
+and a one-thread move sits inside its noise.** **The finish time was read from
+the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0140

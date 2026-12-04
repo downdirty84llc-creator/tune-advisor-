@@ -61,6 +61,7 @@ and actual result.
 | A-33 | How are identity documents arriving in the inbox handled?                   | G     | **Pending**                         | T-246, A-19, A-13                  |
 | A-34 | May DD84 register as a State of Georgia bidder?                             | C + E | **Pending**                         | T-267, T-272, A-27                 |
 | A-35 | How is a personal thread no approval reaches handled?                       | G     | **Pending**                         | T-287, A-19, A-32                  |
+| A-36 | DD84 policy on deceleration-report tuning on catless cars?                  | G     | **Pending**                         | T-304, T-305, A-21                 |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -121,6 +122,14 @@ the thirteen counts below were asking for.
 > the finding without the content, and asked for the rule.** **A-31 also rose
 > from three gated rows to five** — two drafts were written on 2026-11-30 and
 > left unsent, and unlike the rest of that backlog they are live and dated.
+> **Updated, 2026-12-04.** **A-36 has been raised by the inbox intake, so
+> eighteen are pending**, the seventeen above plus A-36. **Its row and its
+> packet landed in the same write.** A-36 is the first packet here to turn a
+> **§5 "never"** into a decision rather than a judgement call: a customer job
+> sits close to the emissions rule without clearly crossing it, and **the
+> routine declined to draw that boundary itself.** **A-21 now gates eleven
+> rows** — a new lead arrived on 2026-12-03 that cannot be quoted while row 1 is
+> held.
 
 > **A-28 was raised on 2026-11-09 and its row was written in the same edit** —
 > the second time since the 2026-10-12 note that a packet and its row have
@@ -3721,6 +3730,117 @@ written rule instead of raising this packet again**; no subject line, sender or
 category description from thread `1a0d9485c452c9f8` appears in any file in this
 repository, the append-only log included; and the thread is still findable by
 the ID recorded here.
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+---
+
+## A-36 — What is DD84's policy on deceleration-report tuning, and what may this platform do with it?
+
+**Raised** 2026-12-04 by `/dd84-inbox-intake` · **Class G** · **Pending** ·
+Links: T-304, T-305, A-21
+
+**Decision requested** — A standing policy on two things:
+
+1. **DD84's own position** on arranging or performing calibration work whose
+   purpose is a loud exhaust report produced by putting unburnt fuel into the
+   exhaust tract, on vehicles whose catalytic converters have been removed.
+2. **What this platform may do with such a job** — record it, draft
+   customer-facing words for it, price it under A-21, flag it, or decline to
+   touch it.
+
+**Business objective** — To stop two agents from making this call one run at a
+time, on a class of work that touches both `CLAUDE.md` §5's emissions rule and
+its safety-escalation rule.
+
+**Source and context** — Thread `1a23de356d334038`, sent by the owner
+2026-12-03T21:51:03Z to a third-party calibration vendor, for a returning
+customer's 2019 saloon. **The VIN, the vendor and the specific parameter
+instructions are withheld** — the last under §5, which forbids publishing
+internal technical procedure.
+
+**What the message asks the vendor for, in general terms:** reconfigure
+deceleration behaviour so that ignition timing is retarded steeply on throttle
+lift and deceleration fuel cutoff is delayed, putting unburnt fuel into the
+exhaust to produce a sharp report; confine it to Sport/manual mode and leave
+normal and economy modes unaffected.
+
+**The two facts that make this a packet rather than a task:**
+
+- **The message itself states the vehicle has a catless downpipe and mid-pipe,
+  and that this hardware is there "to handle the heat."** A tune that routes
+  fuel into the exhaust **depends on the catalysts being absent** — on a
+  catalyst-equipped car it would destroy them. **`CLAUDE.md` §5 forbids this
+  platform from marketing emissions-equipment defeat.**
+- **Repeated combustion in the exhaust tract is a thermal matter**, and the spec
+  requires escalating safety-critical concerns rather than absorbing them.
+
+**What this is not, stated plainly so the packet is not read as an accusation.**
+**The customer removed the catalysts before DD84 was involved**, and the request
+is for exhaust _sound_, not for defeating an emissions control to gain power or
+to pass a test. **No DD84 marketing material mentions any of this**, and nothing
+has been published to anyone. **The routine raising this packet is not alleging
+wrongdoing; it is declining to draw a boundary that belongs to the owner.**
+
+**Recommended plan — Option A.**
+
+**A written policy with three parts:**
+
+1. **A statement of DD84's position** on this class of work — whether it is
+   offered, offered only on customer-supplied catless vehicles with the
+   customer's own written acknowledgement, or not offered.
+2. **A rule for the platform**: that such jobs are **recorded in the register in
+   general terms only**, with parameter detail withheld under §5, and that **no
+   routine drafts customer-facing words about them** until the policy exists.
+3. **A note on where it sits against A-21.** Pricing is already held; **this
+   decides whether such work is priceable at all** before a rung is set.
+
+**Alternatives**
+
+- **B — treat it as ordinary tuning work and let the routines handle it
+  normally.** **Not recommended while §5 stands unamended.** The rule is a
+  "never" in `CLAUDE.md`, and a routine deciding that a given job falls outside
+  it is exactly the judgement call §5 says to turn into a packet.
+- **C — decline to record such jobs at all.** **Rejected.** The record's value
+  is that it carries what happened. **Omitting a customer job because it is
+  awkward is the failure mode this whole register exists against.**
+- **D — leave it to each run's judgement, as happened today.** **Workable once
+  and wrong as a practice**, for the reason A-19's own record gives: thirteen
+  days of correct behaviour on an agent's judgement before the owner's answer
+  made it a rule. **The same exposure applies here, and the consequences are
+  regulatory rather than reputational.**
+
+**Cost and cash impact** — **None to answer.** Option A costs a written
+decision. **The decision may have revenue consequences** — if the answer is that
+this work is not offered, a returning customer's request cannot be fulfilled —
+**and that is the owner's trade-off to make, not an agent's.**
+
+**Risks and safeguards** — Under A: none beyond the time to write it. Under B
+and D: **a routine eventually drafts or publishes something that reads as
+marketing emissions-equipment defeat**, which `CLAUDE.md` forbids outright and
+which **this repository is public enough to make permanent** — T-256 records
+that nothing a session does can un-publish what is already committed.
+**Safeguard already in force: no customer-facing word about this job will be
+drafted by any routine here until this packet is answered.**
+
+**Systems affected** — `docs/ops/` recording rules; the intake and follow-up
+routines, both of which draft customer correspondence; A-21's pricing scope.
+**No live system, no vendor, no customer.**
+
+**Customer and public impact** — **None so far, and that is the point of raising
+it now.** Nothing has been sent to the customer, nothing published, and no DD84
+marketing mentions this class of work. **A packet answered before anything goes
+out costs nothing; one answered afterwards costs whatever went out.**
+
+**Success test** — A written policy exists that a future intake can apply
+without raising this packet again; **the register carries this job in general
+terms with no parameter detail in any file**; and **no customer-facing draft
+about work of this kind exists anywhere in this repository** until the policy
+permits one.
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
 
