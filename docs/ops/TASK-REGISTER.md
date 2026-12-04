@@ -342,28 +342,33 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-306 | A print-on-demand premium subscription renews TODAY and is non-refundable                     | finance    | **High**     | **Awaiting Owner**       | Owner | **T-302**, A-19              | 2026-12-04   |
 | T-307 | A 4th money account, Stripe-backed; A-25 now has four candidates, not two                     | finance    | **High**     | **Awaiting Owner**       | Owner | **A-25**, T-292              | 2026-12-08   |
 | T-308 | Primary empty 4 days because DD84’s own form mails from a no-reply address                    | ops        | **High**     | **In Verification**      | A     | **T-303**                    | 2026-12-08   |
+| T-309 | The front door is scheduled off 2026-12-28; 11-28 renewal and cancellation are one order      | finance    | **Critical** | **Awaiting Approval**    | Owner | **A-37**, T-103, T-286       | 2026-12-08   |
+| T-310 | The 11-28 receipt carries the front door's per-cycle cost T-103 records as absent             | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**, T-103              | 2026-12-08   |
+| T-311 | Only one registry revenue figure is re-verifiable from a session; it was, today               | finance    | **High**     | **In Verification**      | A     | T-274, A-25                  | 2026-12-09   |
+| T-312 | This week's $1,500 is in no revenue figure; the registry's payments row ends 10-29            | finance    | **High**     | **Awaiting Owner**       | Owner | **T-296**, T-273             | 2026-12-08   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **7 No Action** · **2 Accepted Risk** · 31 In Verification
-· 4 In Progress · **14 Awaiting Approval** · **172 Awaiting Owner** · 7 Blocked
-· 39 Planned · 2 Backlog. **308 tasks.** Recounted mechanically with
+Counts: **30 Done** · **7 No Action** · **2 Accepted Risk** · 32 In Verification
+· 4 In Progress · **15 Awaiting Approval** · **174 Awaiting Owner** · 7 Blocked
+· 39 Planned · 2 Backlog. **312 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-04** (**T-303–T-308 added by the
-inbox intake**). **172 of the 308 rows are Awaiting Owner**, **228 of the 269
-open rows are past due**, and **fifty-three rows are Critical and open.**
-**Eighteen approval packets pending.** **By status 193 of the 269 open rows wait
-on a decision — but only 59 name a packet that is still pending, and 210 name
-none.** **Of the 53 Critical open rows, 33 name no pending packet and 19 of
-those read "A to report".** **This figure counts pending packets only; counting
-answered ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due:
-90%, 88%, 85%, 84%, 84%, 86%, 85% across seven runs, counts 207, 206, 211, 211,
-217, 225, 228. The share wobbles with each batch of new rows; the count has
-risen every run since 2026-11-30 and nothing has been delivered in any of
-them.** **A-21 now gates eleven rows — a qualified new lead cannot be quoted
-while row 1 is held. Critical and open rose 46 to 53 in five days.**
+and IDs checked for duplicates — last **2026-12-04** (**T-309–T-312 added by the
+cash review**, after T-303–T-308 from the intake the same morning). **174 of the
+312 rows are Awaiting Owner**, **228 of the 273 open rows are past due**, and
+**fifty-four rows are Critical and open.** **Nineteen approval packets
+pending.** **By status 196 of the 273 open rows wait on a decision — but only 54
+name a packet that is still pending, and 196 name none.** **Of the 54 Critical
+open rows, 38 name no pending packet and 19 of those read "A to report".**
+**This figure counts pending packets only; counting answered ones too overstated
+it by ten on 2026-11-25 — see T-257.** **Past due: 90%, 88%, 85%, 84%, 84%, 86%,
+85%, 85%, 84% across nine runs, counts 207, 206, 211, 211, 217, 225, 228,
+228, 228. The count has not moved in three runs while the share fell twice —
+both falls are dilution by new rows with future due dates, and nothing has been
+delivered in any of the three.** **A-25 and A-30 now gate twelve rows each and
+A-21 eleven. Critical and open rose 46 to 54 in five days.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

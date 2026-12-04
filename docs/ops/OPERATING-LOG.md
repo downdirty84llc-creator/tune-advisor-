@@ -16440,4 +16440,199 @@ it.**
 
 ---
 
-## Next entry: OL-0141
+## OL-0141 — 2026-12-04 weekly cash and revenue review · the funnel's entry point is scheduled off on 12-28
+
+**Routine** `/dd84-cash-review`, Class A, **fired 11:10:49Z** against a Friday
+11:10Z schedule. **Run 11:10:59Z–11:45:37Z, both read from the clock** (T-116).
+
+**Review: `docs/ops/briefs/2026-12-04-cash-review.md`.** **Period
+2026-11-27T11:11Z to 2026-12-04T11:11Z.** **No money was moved. Nothing was
+charged, refunded, transferred, subscribed or cancelled, and no payment system
+was written to.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `458a1f0`, clean, no `src/`, **127 tracked files
+against the prompt's 28 — seventy-sixth run reporting the drift.** 308 register
+rows, 18 packets pending.
+
+**Systems reached:** Shopify (11:12Z, 11:37–11:39Z), Gmail (11:40–11:46Z), the
+operating record. **Not reached:** **Stripe** (no MCP server exists), **PayPal**
+(**retried this run at 11:12Z and refused — the sign-in needs renewing**), the
+bank, the card issuer, the prepaid provider, Square, Melio, Capital on Tap.
+
+### The finding
+
+**The subscription this register treats as DD84's front door is scheduled to be
+cancelled on 2026-12-28, with no refunds.** Thread `1a22d776422df108`,
+2026-11-30T17:18:48Z, **unread**, read at 11:41Z.
+
+**The 2026-11-28 renewal receipt and the 2026-11-30 cancellation notice carry
+the same order number**, and that order dates from 2026-09-04. **They are one
+subscription, and this record has been holding them as two unrelated findings
+raised in two different runs** — the renewal by the 11-30 intake, the
+cancellation by the 12-01 intake as T-286. **T-309 joins them.**
+
+**Why it is not a software expense:** the **standing owner decision of
+2026-08-13** is that `dd84tuning.com` is that vendor's site and is the front
+door, with Shopify a checkout behind it; **T-103 was raised on exactly that
+basis in October.** **And the channel works** — today's best-qualified lead came
+through that site's own contact form (T-303), which **T-308 established this
+morning mails from a no-reply address.** **The one channel that produced a buyer
+this week is scheduled off in twenty-four days.**
+
+**Two things are deliberately not asserted.** **The notice gives no cause**, and
+two cycles of primary-card failure sitting two days before it is adjacency, not
+mechanism — the 12-01 intake made the same refusal. **And it is not established
+that the published site goes down with the subscription**: that is in the
+vendor's terms, which **cannot be read from here** (T-98, A-27). **"The front
+door lapses" is recorded as the risk to establish, not as a fact.**
+
+**A-37 raised**, Class E, asking first whether the cancellation was intended and
+then, if not, on which instrument it is restored. **Restoring or re-subscribing
+is Class E and no agent here may touch a payment instrument.**
+
+### A correction
+
+**The 2026-11-30 intake wrote that the 11-28 failure was "the second occurrence,
+on a different service and different cards."** **The service is not different**
+— both receipts name the same subscription product, and the order number ties
+the 11-28 charge to the same order as the cancellation notice. **The cards may
+differ; the service does not.** Corrected on the evidence of both receipts read
+in full this run.
+
+### Revenue
+
+**$1,500 closed in the period** — $600 on 11-30 ("tune for yukon"), $550 and
+$350 on 12-02 (both "Tune") — **every dollar of it read from a mail body, none
+of it from a payment system, and none of it attributed to a job.**
+
+**Shopify agrees and is correct.** Live 11:12Z: zero sales, orders, customers,
+items, discounts and reversals in the period. Live 11:38Z: **a gateway-level
+payments query returned zero rows** — no transaction of any kind. **This is the
+first cash review in which the entire period's revenue sits inside T-274's blind
+spot.**
+
+**The total is reported as partial and as a floor, not a measure**, because two
+payment systems that could hold DD84 revenue were not reached.
+
+**Recurring revenue: zero, exact**, on the basis that no recurring product
+exists in the store and no retainer appears in the register. **Every dollar of
+five weeks' revenue has had to be won again from scratch**, through the channel
+in the finding above.
+
+### The 30-day rule, applied rather than mentioned
+
+**Of the registry's revenue figures, exactly one is re-verifiable from inside a
+session, and it was re-verified today.** A 400-day Shopify read at 11:39Z
+returns **one order, $550, one customer, two items, with fourteen of fifteen
+months at zero** — **agreeing with the registry's corrected row to the dollar.**
+
+**The rest could not be re-verified and is labelled so:** the **$3,507.86**
+baseline is **123 days old** and sits in a system no session can reach; the
+**+$2,100.00** block is **35 days old** and needs the bank or Stripe. **Average,
+largest and concentration were not re-checked and the registry already says not
+to quote them.**
+
+**Derived and labelled as derived, as the registry labels its own:** all-time
+charged becomes **$7,107.86**. **It carries the baseline's unverified basis** —
+invoiced, collected or net is recorded nowhere — **so it is not a reconciled
+figure.** **This week is 43% of the August baseline and 27% of the derived
+all-time figure, each stated with its basis because the denominators are not the
+same kind of number.** **T-311** carries the re-verification position; **T-312**
+carries the fact that this week's $1,500 is in no revenue figure anywhere,
+because the registry's payments row ends 2026-10-29.
+
+### Pipeline, receivables and what was not chased
+
+**Six pipeline rows and all six unweighted** — not one carries a deposit, a
+booked date or a signed quote, which are the only facts that make a probability
+anything but a feeling. **Two of the six are delivered work sitting in the
+pipeline column because no rung exists to move it** (T-224, T-206).
+
+**$1,049 of priced work has no invoice anywhere** — $350 on T-64 at +51 days and
+**$699 on T-185 at +18 days, which is the largest overdue receivable.** **Both
+are overdue against dates this record set, not against terms a customer
+agreed**, because no invoice was ever raised.
+
+**No collection chase was drafted, deliberately.** This routine's own rule
+forbids chasing money a payment system has not confirmed is still open; **Stripe
+and PayPal were both unreachable, so nothing is confirmed and nothing is
+chased.** **And one 12-02 payment is exactly T-64's approved price** — one look
+at a payer's name settles it (T-297).
+
+### Upcoming spend, and a figure that now exists
+
+**T-103 records that the October receipt carried no amount: "The amount is not
+in the receipt and is not estimated."** **The 2026-11-28 receipt does carry it**
+— a stated per-cycle price with tax shown as zero. **So the figure T-103 has
+been missing since October now exists in the inbox, and A-30 is the packet that
+decides whether it may be written here.** **Withheld under A-30; T-310 records
+it.** Answering A-30 lets `ventures.md`'s cost side carry the front door, which
+**currently has no line for it at all.**
+
+**Also due: the print-on-demand renewal today — no amount stated in the message,
+so unknown, not zero, and not withheld** (three different statements, kept
+apart) — and **the card autopay on 12-07, withheld under A-19.** **If the
+cancellation stands there is no 12-28 charge**, which is a saving of exactly the
+kind nobody wants.
+
+### Margin
+
+**Four rows, four incomplete, every missing input named rather than assumed.**
+The jobs behind the three payments are unknown, so there is no scope to cost
+against revenue; **credit consumption per job is unknown** (T-36) though the
+unit price is on the record at $49.99 (T-94) and the totals are withheld under
+A-30; **and no labour cost rate exists anywhere** — the `$75/hr` in the ladder
+is a **price**, set as the transit anchor on 2026-11-13 (OL-0103), not a cost,
+and no hours are recorded against any job.
+
+**Travel is no longer the gap it was.** A rate has existed since 2026-11-13 —
+**$599** minimum booked on-site scope, **$75/hr** transit each way door to door,
+transport and lodging **at cost, receipted**. **No job this period recorded any
+travel**, so that input is zero by absence of billing, not by absence of a rate.
+
+**DD84 took $1,500 this week and cannot say what any of it cost.** The inputs do
+not exist; two of the three are a decision away (A-30) or an attribution away
+(T-296).
+
+### Cash position — shape only, A-19 Option C
+
+**The business account alerted at or below zero with collection language**
+(`1a231afa2615a71f`, read 11:41Z); **an auto-charge is pending 2026-12-07**
+(`1a2386d78e0dbb5d`, read 11:41Z); **the front door's primary card refused again
+on 11-28** (`1a221917e3804380`, read 11:40Z). **Every figure withheld, A-19 —
+not "not available": each was read and not published.**
+
+**And A-25 now has four candidate accounts** (T-307), so **which account the
+$1,500 went into is not answerable from this record either.**
+
+### Arithmetic
+
+**312 rows, 273 open, 228 past due (84%), 54 Critical and open, 30 Done.** Four
+rows added: **T-309–T-312.** Recounted mechanically: every bucket printed,
+buckets summed against the total, all 312 IDs checked for duplicates.
+
+**Nineteen packets pending** with A-37. **A-25 and A-30 now gate twelve rows
+each; A-21 eleven.** **Past due across nine runs: 90%, 88%, 85%, 84%, 84%, 86%,
+85%, 85%, 84% on counts 207, 206, 211, 211, 217, 225, 228, 228, 228.** **The
+count has not moved in three runs while the share fell twice — both falls are
+dilution by new rows with future dates, and nothing was delivered in any of the
+three.**
+
+### Process
+
+**A worker restart landed at about 11:12Z**, after the first live read and
+before any writing; **the checkout was re-verified at 11:36:11Z and was
+unchanged.** **The restart cost about twenty-four minutes of wall clock, which
+is the second-largest restart cost recorded in this session.**
+
+**A skeleton was committed mid-run at `804662b`** (T-259) — the research by then
+was three live reads, two full thread reads and five register and registry
+passes, and the run had already lost one restart. **The Gmail sweep returned 53
+estimated and 50 actual: a full page, and a full page has filled the page rather
+than covered the window** (T-44) — three further pages were not taken and the
+review says so. **The finish time was read from the clock and substituted, not
+drafted ahead of it.**
+
+---
+
+## Next entry: OL-0142

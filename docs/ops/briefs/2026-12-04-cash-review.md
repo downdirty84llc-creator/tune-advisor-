@@ -1,7 +1,7 @@
 # DD84 cash and revenue review — seven days to 2026-12-04
 
-Run 11:10:59Z–FINISH_PENDING. **Both read from the clock** (T-116). Routine
-fired 11:10:49Z against a Friday 11:10Z schedule.
+Run 11:10:59Z–11:45:37Z. **Both read from the clock** (T-116). Routine fired
+11:10:49Z against a Friday 11:10Z schedule.
 
 **Period: 2026-11-27T11:11Z to 2026-12-04T11:11Z.**
 

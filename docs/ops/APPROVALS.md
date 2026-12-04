@@ -62,6 +62,7 @@ and actual result.
 | A-34 | May DD84 register as a State of Georgia bidder?                             | C + E | **Pending**                         | T-267, T-272, A-27                 |
 | A-35 | How is a personal thread no approval reaches handled?                       | G     | **Pending**                         | T-287, A-19, A-32                  |
 | A-36 | DD84 policy on deceleration-report tuning on catless cars?                  | G     | **Pending**                         | T-304, T-305, A-21                 |
+| A-37 | The front door is scheduled off 2026-12-28 — keep it, and on what card?     | E     | **Pending**                         | T-309, T-310, T-103, A-30          |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -129,7 +130,13 @@ the thirteen counts below were asking for.
 > sits close to the emissions rule without clearly crossing it, and **the
 > routine declined to draw that boundary itself.** **A-21 now gates eleven
 > rows** — a new lead arrived on 2026-12-03 that cannot be quoted while row 1 is
-> held.
+> held. **Updated again, 2026-12-04, by the cash review.** **A-37 makes nineteen
+> pending.** It is the first packet raised against a **date already set by
+> someone else**: the subscription this register treats as DD84's front door is
+> scheduled to be cancelled on **2026-12-28**, and the 11-28 renewal receipt and
+> the cancellation notice carry the same order number. **Whether that was the
+> owner's own cancellation is not asserted** — the packet asks, because
+> restoring it is Class E and no agent here may touch a payment instrument.
 
 > **A-28 was raised on 2026-11-09 and its row was written in the same edit** —
 > the second time since the 2026-10-12 note that a packet and its row have
@@ -3841,6 +3848,124 @@ without raising this packet again; **the register carries this job in general
 terms with no parameter detail in any file**; and **no customer-facing draft
 about work of this kind exists anywhere in this repository** until the policy
 permits one.
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+---
+
+## A-37 — The front door is scheduled off on 2026-12-28. Does it get kept, and on what instrument?
+
+**Raised** 2026-12-04 by `/dd84-cash-review` · **Class E** · **Pending** ·
+Links: T-309, T-310, T-103, T-286, T-303, T-308, A-30
+
+**Decision requested** — Two things, in order:
+
+1. **Was the cancellation intended?** If the owner cancelled it, this packet
+   closes on that answer and the question becomes where the funnel's entry point
+   moves to.
+2. **If it was not intended — is the subscription restored, and on which payment
+   instrument?** Restoring or re-subscribing is **Class E** and no agent here
+   may do it.
+
+**Business objective** — To keep DD84's enquiry channel from closing by default
+on a date already set, rather than discovering it closed.
+
+**Source and context** — **Thread `1a22d776422df108`, 2026-11-30T17:18:48Z,
+unread**, read at 11:41Z today:
+
+> "Your … subscription from [an overseas vendor] on [the app store] **will be
+> canceled on Dec 28, 2026. No refunds will be issued.**"
+
+**The order it names dates from 2026-09-04, and it is the same order number as
+the renewal receipt of 2026-11-28** (thread `1a221917e3804380`). Order number
+withheld under §5. **So the subscription charged to a backup card four days
+before the notice is the subscription being cancelled.**
+
+**Why this is not a software expense.** **The standing owner decision of
+2026-08-13 is that `dd84tuning.com` is that vendor's site and is DD84's front
+door**, with Shopify a checkout behind it. **T-103 was raised on exactly that
+basis in October.** **Today's best-qualified lead arrived through that site's
+own contact form** (T-303), and **T-308 established this morning that the form
+mails from a no-reply address** — which is how it had been invisible to four
+days of primary-inbox queries. **The channel works. It is the only one that
+produced a buyer this week.**
+
+**The payment history behind it, which is the reason this may not be
+voluntary:**
+
+| Date           | Event                                                     |
+| -------------- | --------------------------------------------------------- |
+| **2026-10-28** | Renewed on a **backup** card; the primary refused (T-103) |
+| **2026-11-28** | Renewed on a **backup** card again; the primary refused   |
+| **2026-11-30** | **Will be cancelled 2026-12-28. No refunds.**             |
+
+**What is not asserted.** **The notice gives no cause and none is inferred.**
+Two cycles of primary-card failure sit two days before it; **that is adjacency,
+not mechanism**, and the 2026-12-01 intake made the same refusal. **Nor is it
+established that the published site goes down with the subscription** — that
+depends on the vendor's terms, **which cannot be read from here** (T-98 records
+an empty allowed-hosts list; A-27 asks for the five hosts).
+
+**Recommended plan — Option A.**
+
+1. **Owner establishes, in the vendor's own account, whether the cancellation
+   was his and what it does to the published site.** One look, and it decides
+   everything below.
+2. **If unintended and the site would lapse — restore it before 2026-12-28, on
+   an instrument that has not failed.** Both failures were on the same primary
+   card.
+3. **If intended — say where the enquiry channel moves**, and the agent records
+   the replacement as the front door in `ventures.md`, which currently names
+   this one.
+4. **Either way, answer A-30** so the per-cycle cost can be written against the
+   cost side (T-310).
+
+**Alternatives**
+
+- **B — let it lapse and rely on the storefront.** **Not recommended on the
+  evidence.** The storefront has **one order in four hundred days** (live read
+  11:39Z) and **zero in this period**, while the form produced a qualified lead
+  yesterday. **Replacing the channel that works with the one that does not is a
+  decision, and it should be made knowingly if at all.**
+- **C — replace the site on different hosting before 12-28.** **Possible and not
+  costed.** It is a larger job than twenty-four days comfortably holds alongside
+  everything else on this board, and **nothing here knows what the current site
+  contains**, because it cannot be fetched.
+- **D — do nothing and see what happens on 12-28.** **Rejected.** **The date is
+  known in advance, which is the one advantage this situation offers**, and "no
+  refunds" means a late reversal costs the cycle.
+
+**Cost and cash impact** — **The monthly cost is known to the inbox and withheld
+here under A-30** (T-310). **Restoring it costs one cycle at that rate.**
+**Letting it lapse costs the enquiry channel**, which this week carried the only
+qualified lead. **Against the business account reading at or below zero
+(withheld, A-19) and an auto-charge on 2026-12-07, the instrument question is
+real and is not an afterthought.**
+
+**Risks and safeguards** — Under A: none beyond the owner's time. Under B and D:
+**the enquiry channel closes on a known date and the form that fed T-303
+stops**, with no measurement in place that would notice — **Shopify reads zero
+whether or not the site is up**, which is the whole of T-274. **Safeguard
+already in force: no agent here will restore, re-subscribe or change any payment
+instrument; all three are Class E.**
+
+**Systems affected** — the vendor's subscription and the published site; the
+funnel's entry point; `ventures.md`'s cost side and its front-door statement.
+**No customer, no payment moved.**
+
+**Customer and public impact** — **None yet, and that is the point of the
+date.** If the site lapses, **a prospective customer filling the form gets
+nothing**, and this record would not know: the last four days are the worked
+example of a working form being invisible to this platform's own queries.
+
+**Success test** — Before **2026-12-28**: the record states whether the
+cancellation was intended; **either the subscription is live on an instrument
+that has not failed, or `ventures.md` names a different front door**; and
+**T-309 carries the evidence rather than an assumption.**
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
 
