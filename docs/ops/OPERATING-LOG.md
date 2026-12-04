@@ -16311,4 +16311,133 @@ the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0140
+## OL-0140 — 2026-12-04 daily command brief · demand arrived and the business cannot answer it
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:38Z** against a 10:50Z
+schedule. **Run 10:50:48Z–10:58:26Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-04-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `56dd749`, clean, no `src/`, **126 tracked files
+against the prompt's 28 — seventy-fifth run reporting the drift.** 308 register
+rows, 18 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0139) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**A qualified buyer has been waiting twenty hours and the reply to him is
+already written.** It cannot leave: **sending it is Class C and unapproved, and
+the price it would have to quote is A-21 row 1, held since October.** He also
+asked to be contacted by text, which this platform cannot do at all. **Three
+blockers, all of them the owner's to clear, none of them technical.**
+
+**That is this week's pattern at its sharpest.** Three customers paid $1,500 in
+four days with no invoice raised; **a fourth is waiting for a number nobody here
+is authorised to give him.** **The constraint is neither demand nor capability —
+it is eleven open rows behind one held decision.**
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-04 to 2026-12-11.**
+Metadata returned with no event list — evidence of absence, not a failed read.
+**Tenth consecutive reading, eight days forward.**
+
+**Shopify, live 10:51Z: 11-30, 12-01, 12-02, 12-03 and 12-04 each zero on sales,
+orders, customers and items.** **The five-day window now closes over both
+payment days.** Yesterday's brief could say the zero and the money shared one
+date; **today they share the whole window — $600 on 11-30 and $900 on 12-02
+inside five days Shopify reads as nothing.** T-274, which records the defect,
+**fell due today and is the better-evidenced row for it.**
+
+**GitHub, live 10:54Z: three open pull requests on `tune-advisor-`, unchanged**
+(#5 draft, #4, #1 — T-288); **zero workflow runs on this branch, so nothing is
+failing here because there is no CI.** **The third repository was again
+deliberately not opened** — out of this session's GitHub scope (T-298).
+
+**No new money in.** Today's intake read the inbox to 10:21Z and found no new
+payment. **The print-on-demand renewal falls today and the message states no
+amount, so none is published — unknown, not zero, and not withheld.** **Vendor
+outflow was not re-checked**, and the brief says that no new order is reported
+but that the intake's queries were not aimed at vendor receipts, so it is not
+evidence of none.
+
+### Arithmetic
+
+**308 rows, 269 open, 228 past due (85%), 53 Critical and open, 30 Done.** **No
+rows were added or changed by this run** — every finding mapped to a row that
+already exists.
+
+**Unchanged from this morning's intake, because nothing was added and nothing
+delivered in the forty-five minutes between the two runs.** Across eight runs:
+**90%, 88%, 85%, 84%, 84%, 86%, 85%, 85%** on counts **207, 206, 211, 211, 217,
+225, 228, 228.**
+
+**Thirty-one rows fall due inside six days** — 9 today, 2 on 12-05, 1 on 12-06,
+11 on 12-07, 6 on 12-08, 2 on 12-09 — and **almost every one was created in the
+last five days by the intakes that found them.** Not inherited backlog.
+
+### A counting correction worth keeping
+
+**The packet board's status cells do not all read `Pending`.** A first parse
+matching that word exactly returned **seventeen** pending packets and silently
+dropped **A-22**, whose cell reads `Pending (premise false — DEFER)`. **The
+eighteen this run reports is the substring count, which is the right one.**
+
+**The same parse also showed why A-21 is not among them.** Its cell reads
+`Approved — row 1 held`, so **A-21 is not a pending packet** — and it is still
+the decision that costs money, with **eleven open rows naming it**: T-37, T-64,
+T-111, T-166, T-206, T-221, T-223, T-224, T-249, T-255 and now T-303. **The
+brief reports it separately rather than inflating the pending count with it**
+(T-257).
+
+### Customer position
+
+**Four customers now, and no invoice between them.** T-303 waiting twenty hours;
+T-64 delivered at +51 days with a seventh revision unacknowledged; **$900 on
+12-02 and $600 on 11-30 attached to no job**; **T-185's $699 of priced work with
+no receivable at +18 days.** **The cheapest way in is still row T-297** — one
+12-02 payment is exactly T-64's approved price, and one look at the payer's name
+settles it.
+
+**T-304 is a different kind of risk**: a returning customer's job held not by
+price but by **a compliance boundary a routine declined to draw**. Until A-36 is
+answered no routine here will draft a word to that customer. **Correct, and also
+a customer waiting.**
+
+### Approval given, nothing done
+
+**T-11 at +106 days and T-13 at +99, both Critical, both still Blocked, and
+approval was the only thing either was waiting for** — A-05 and A-06, approved
+in August.
+
+### Watching
+
+**The developer account closes 2026-12-06 — two days.** The remedy needs a
+verified phone, gated by A-17 at **56 days pending**. **Letting it close is
+still a valid answer, and saying so is a decision rather than a default.**
+
+**The Colbert letter asked a city hall for a reply by today and never left the
+drafts folder.** **That deadline is now unmeetable**; what is left is whether it
+goes out re-dated or not at all.
+
+### Quiet or not
+
+**No.** **A buyer is waiting and the answer is written.** Nine rows fell due
+today, eleven fall on Sunday, a non-refundable renewal lands today, and an
+account closes in two days. **Nothing on this board is waiting on research.**
+
+### Process
+
+**No skeleton commit was taken.** The research — three live reads and five
+register and approval passes — stayed in context across a single write, and the
+brief was written in one pass; **the earlier restarts in this session preserved
+context, so the skeleton's protection was not the risk here** (T-259, OL-0050).
+**The finish time was read from the clock and substituted, not drafted ahead of
+it.**
+
+---
+
+## Next entry: OL-0141
