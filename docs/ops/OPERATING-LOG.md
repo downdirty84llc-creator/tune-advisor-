@@ -16812,4 +16812,127 @@ from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0143
+## OL-0143 — 2026-12-07 daily command brief · what the funnel is worth, and a duplicate row that came due
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:31Z** against a 10:50Z
+schedule. **Run 10:50:43Z–11:02:54Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-07-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `a91fd96`, clean, no `src/`, **129 tracked files
+against the prompt's 28 — seventy-eighth run reporting the drift.** 319 register
+rows, 19 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0142) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding, which is this morning's finding put to work
+
+**Today's intake produced the first top-of-funnel measurement in this record:
+153 Google Business Profile views across two live profiles in November, which
+produced 4 website visits and 1 telephone call** — **and the profile with more
+views sent nobody to a website at all.**
+
+**That is the number A-37 was missing.** The packet asks whether DD84's front
+door survives 2026-12-28. **The site is where those four visits land, and where
+the contact form that produced T-303 lives.** **If the subscription lapses the
+measurable channel points at nothing, and this platform would not notice**,
+because the storefront reads zero whether the site is up or not (T-274).
+**Twenty-one days left.**
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-07 to 2026-12-14.**
+Metadata returned with no event list — evidence of absence, not a failed read.
+**Eleventh consecutive reading.**
+
+**Shopify, live 10:55Z: zero orders created since 2026-12-01**, `hasNextPage`
+false.
+
+**The instrument changed and is named, because a changed instrument that is not
+named looks like a changed result.** **`run-analytics-query` was unavailable
+this run**, so the **orders resource itself was read through the Admin API**
+instead of the analytics layer. **That is the stronger read** — it counts orders
+rather than summarising them — **and it agrees with every analytics read since
+11-30.** **The cost is that sessions, conversion and product-level figures were
+not read at all**, and the brief says so.
+
+**GitHub, live 10:59Z: three open pull requests on `tune-advisor-`, unchanged**
+(T-288, due tomorrow); **zero workflow runs on this branch.** The third
+repository was again **deliberately not opened** (T-298).
+
+### Money
+
+**A mobile cheque deposit of 2026-12-06 credits today, and the card autopay was
+scheduled for today** — both into the account that **read at or below zero on
+12-01** (T-289, T-302, T-315). **Shape only; every figure withheld under A-19,
+and the thread IDs are in OL-0142.**
+
+**The deposit stays withheld and the reason is restated here because it is a new
+line:** last week's $600, $550 and $350 were published **because their memos
+read "Tune"**, which made them identifiable customer revenue under A-13. **This
+cheque has no payer and no memo**, so whether it is revenue is not established
+and it is treated as an account-level figure. **One answer from the owner moves
+it into the revenue line or out of the brief.**
+
+**The print-on-demand renewal of 12-04 went through and its amount was never
+stated in the notice** — unknown, not zero (T-306).
+
+### A register correction made today
+
+**T-286 closes, superseded by T-309.** Raised on 12-01 as "an AI subscription
+cancels 2026-12-28, cause not established", **it came due today still describing
+the event that way.** **Friday's cash review established by order number that it
+is the same subscription as the front door** (OL-0141), which **T-309 and A-37
+now carry.** **Two rows held one event for six days, and the duplicate was the
+one with today's date on it.**
+
+### Arithmetic
+
+**319 rows, 278 open, 239 past due (86%), 56 Critical and open, 30 Done.** No
+rows were added by this run; **one was closed.**
+
+**Past due rose eleven over the weekend, 228 to 239, because a weekend's due
+dates arrived and nothing was delivered.** Across six runs: **84%, 86%, 85%,
+85%, 84%, 86%** on counts **217, 225, 228, 228, 228, 239.**
+
+**Ten rows fall due today and eleven tomorrow; twenty-nine inside five days**,
+and almost every one was created in the last eight days by the runs that found
+them. **A-21, A-25 and A-30 gate twelve rows each — A-21 gained one this morning
+when T-318 was added.** **A-17 is 59 days pending and now gates three rows.**
+
+### Customer position
+
+**A qualified buyer wrote on 2026-12-03 and this business has sent nothing to
+anyone since.** The reply has existed since 12-04. **Three decisions stand
+between it and the customer and all three are the owner's**: approval to send, a
+price, and whether a text message is permitted (T-303, T-318).
+
+**$1,049 of priced work still has no invoice** — $699 on T-185 at +21 days, the
+largest overdue receivable, and $350 on T-64 at +54. **T-11 and T-13 stand at
++109 and +102 days, both Critical, both Blocked, and approval was the only thing
+either ever needed.**
+
+**T-304 is due today** and is held on A-36 rather than on price — a returning
+customer's job waiting on a compliance boundary a routine declined to draw.
+
+### Quiet or not
+
+**No, and the reason is sharper than last week's.** **Last week the complaint
+was that nothing could be measured; today something can** — and what it measures
+is a front door twenty-one days from closing. **Nothing on this board is waiting
+on research.**
+
+### Process
+
+**A worker restart landed at about 10:52Z**, after the calendar read and before
+any writing; **the checkout was re-verified at 10:59:56Z and was unchanged.**
+**No skeleton was committed** — the research was three live reads and the
+register passes, all of which survived the restart in context, and the brief was
+written in one pass. **The finish time was read from the clock and substituted,
+not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0144
