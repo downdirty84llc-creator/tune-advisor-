@@ -353,31 +353,36 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-317 | Card toggling continues: 6 notices in 3 days and a card-link verification declined            | finance    | Normal       | **Awaiting Owner**       | Owner | **T-104**, T-71, A-19        | 2026-12-10   |
 | T-318 | Nothing sent in 3 days; the 12-03 lead is unanswered on day four, reply written               | sales      | **Critical** | **Awaiting Approval**    | Owner | **A-21** row 1, T-303        | 2026-12-08   |
 | T-319 | The label backlog was reported from an estimate; list_labels gives the exact count            | ops        | Normal       | **In Verification**      | A     | T-254, T-44                  | 2026-12-11   |
+| T-320 | Decatur grant window 2027-01-11 to 02-01, 52/100; one eligibility fact moves it 2 bands       | finance    | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-14   |
+| T-321 | SBA 504 runs only through a CDC; Georgia CDCs named, route identified, contact is Class C     | finance    | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-14   |
+| T-322 | A trade-exact federal ECU solicitation failed a targeted re-search; not scored, not recorded  | ops        | **High**     | **In Verification**      | A     | **T-98**, A-27               | 2026-12-11   |
+| T-323 | Scope question: should the Georgia scan surface federal solicitations in DD84 trade?          | ops        | Normal       | **Awaiting Owner**       | Owner | **T-322**                    | 2026-12-14   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **9 No Action** · **2 Accepted Risk** · 34 In Verification
-· 4 In Progress · **16 Awaiting Approval** · **176 Awaiting Owner** · 7 Blocked
-· 39 Planned · 2 Backlog. **319 tasks.** Recounted mechanically with
+Counts: **30 Done** · **9 No Action** · **2 Accepted Risk** · 35 In Verification
+· 4 In Progress · **16 Awaiting Approval** · **179 Awaiting Owner** · 7 Blocked
+· 39 Planned · 2 Backlog. **323 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-07** (**T-313–T-319 added by the
-inbox intake**; **T-306 closed No Action** on the renewal confirmation, **T-141
-moved to In Verification** on the trader-status confirmation, and **T-286 closed
+and IDs checked for duplicates — last **2026-12-07**, a four-run day
+(**T-313–T-319** from the inbox intake, **T-320–T-323** from the opportunity
+scan; **T-306 closed No Action** on the renewal confirmation, **T-141 moved to
+In Verification** on the trader-status confirmation, and **T-286 closed
 superseded by T-309** — two rows had been carrying one event since 12-01, and
-the duplicate was the one that came due). **176 of the 319 rows are Awaiting
-Owner**, **239 of the 278 open rows are past due**, and **fifty-six rows are
-Critical and open.** **Nineteen approval packets pending.** **By status 199 of
-the 278 open rows wait on a decision — but only 56 name a packet that is still
-pending, and 197 name none.** **Of the 56 Critical open rows, 39 name no pending
+the duplicate was the one that came due). **179 of the 323 rows are Awaiting
+Owner**, **239 of the 282 open rows are past due**, and **fifty-six rows are
+Critical and open.** **Nineteen approval packets pending.** **By status 202 of
+the 282 open rows wait on a decision — but only 57 name a packet that is still
+pending, and 200 name none.** **Of the 56 Critical open rows, 39 name no pending
 packet and 19 of those read "A to report".** **This figure counts pending
 packets only; counting answered ones too overstated it by ten on 2026-11-25 —
-see T-257.** **Past due: 84%, 86%, 85%, 85%, 84%, 86% across the last six runs,
-counts 217, 225, 228, 228, 228, 239. The count sat still for three runs and then
-rose eleven over one weekend, because a weekend's due dates arrived while
-nothing was delivered.** **A-21, A-25 and A-30 now gate twelve rows each.
-Critical and open rose 46 to 56 in eight days.**
+see T-257.** **Past due: 86%, 85%, 85%, 84%, 86%, 85% across the last six runs,
+counts 225, 228, 228, 228, 239, 239. The share fell a point today only because
+four new rows with future dates diluted it — the count did not move.** **A-21,
+A-25 and A-30 gate twelve rows each; A-17 and A-27 three each. Critical and open
+rose 46 to 56 in eight days.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

@@ -1,7 +1,7 @@
 # DD84 Georgia opportunity scan — 2026-12-07
 
-Run 11:25:44Z–FINISH_PENDING. **Both read from the clock** (T-116). Routine
-fired 11:25:30Z against a Monday 11:25Z schedule.
+Run 11:25:44Z–11:32:26Z. **Both read from the clock** (T-116). Routine fired
+11:25:30Z against a Monday 11:25Z schedule.
 
 **This scan is DD84 looking for its own opportunities.** Nothing in it is
 editorial input for the Georgia Opportunity Ledger, which is a different

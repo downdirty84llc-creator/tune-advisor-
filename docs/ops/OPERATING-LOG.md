@@ -16935,4 +16935,158 @@ not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0144
+## OL-0144 — 2026-12-07 Georgia opportunity scan · a trade-exact find that did not survive verification
+
+**Routine** `/dd84-opportunity-scan`, Class A, **fired 11:25:30Z** against a
+Monday 11:25Z schedule. **Run 11:25:44Z–11:32:26Z, both read from the clock**
+(T-116).
+
+**Scan: `docs/ops/briefs/2026-12-07-opportunity-scan.md`.** **Nobody was
+contacted, nothing applied for, no capital committed. No Supabase tool was
+called.** Nothing written into `docs/growth/`, and **nothing found here becomes
+a Georgia Opportunity Ledger record.**
+
+**Before** `HEAD` = origin = `dea3de7`, clean, no `src/`, **130 tracked files
+against the prompt's 28 — seventy-ninth run reporting the drift.** 319 register
+rows, 19 packets pending.
+
+**Instruments: `WebSearch` working — five searches, three extended. Page fetch
+unavailable** (T-98; A-27 asks for five hosts). **Gmail not re-read** (OL-0142
+read it at 10:21Z). **Google Drive not checked, so the owner's own criteria
+could not be confirmed and every fit judgement rests on the register.**
+
+### The finding, which is not a candidate
+
+**The first extended search reported a federal solicitation for
+"post-installation diagnostic services, ECU calibration, and drivability
+testing" with a response deadline of 2026-12-14** — **DD84's trade, described in
+DD84's own words, seven days out.**
+
+**A targeted second extended search could not corroborate any part of it:** not
+the subject, not the date, not the notice. The closest hit was an unrelated,
+now-inactive notice whose offers were due 2026-10-13.
+
+**So it is not scored, not ranked and not recorded as an opportunity.** The
+routine's rule is explicit — never score from a stale or unverifiable listing —
+and **this is the first time this scan has had to apply that rule to something
+it wanted to be true.** **Taking the first result at face value would have
+published a fabricated opportunity with a seven-day deadline.** **T-322 records
+it as an instrument finding.**
+
+**It also raises a scope question the agent will not answer itself.** The
+reported notice was **federal**, and this is a Georgia scan **by an
+owner-approved specification**. **Widening an approved routine's scope is not a
+judgement call**, so it goes to the owner. **T-323.**
+
+### Candidates scored
+
+**Method: the published 100-point method in the command file** — financial value
+25 · accessibility 20 · time sensitivity 15 · source reliability 15 · capital
+requirement 10 · complexity 10 · risk 5. **Bands 85/70/55/40.** **Time
+sensitivity read as higher-is-more-urgent, rolling = 3** (T-125).
+
+| Rank | Candidate                                        | Score      | Band                   | Deadline                           |
+| ---- | ------------------------------------------------ | ---------- | ---------------------- | ---------------------------------- |
+| 1    | **City of Decatur Commercial Grants Program**    | **52/100** | Limited or Specialized | **Opens 2027-01-11, closes 02-01** |
+| 2    | **SBA 504 through a Georgia CDC**                | **44/100** | Limited or Specialized | Rolling — none                     |
+| 3    | **South Fulton municipal fleet maintenance RFP** | **38/100** | Information Only       | **None established**               |
+| 4    | **Georgia FAST Grant (SBIR/STTR Phase 0)**       | **31/100** | Information Only       | Rolling — none                     |
+
+**Nothing reached 55, so no candidate triggered the mandatory due-diligence
+task.** **Two rows were created anyway and each states why** — T-320 because one
+checkable fact moves it two bands, T-321 because it is the financing the owner
+is already pursuing.
+
+**Decatur is the only dated open-and-closing window**, at **$250–$2,500 stated
+for marketing** plus unquantified facade and interior grants. **Its
+accessibility is split and scored that way: the geographic gate is a certain
+feature of the programme; whether DD84 clears it is unknown.** **If it clears,
+accessibility goes 7 → ~16 and the total to ~61, Worth Investigating. If it does
+not, the entry closes rather than being watched.** **T-320.**
+
+**SBA 504 is the largest value on the board and the least accessible, and the
+scan says why in facts rather than judgement.** What it adds is **the access
+route, which the record did not previously name: 504 is available only through a
+Certified Development Company**, and **Georgia CDCs are listed on the SBA's own
+directory** (last updated 2024-04, so contact details need re-verifying).
+**Accessibility 6/20 rests on stated eligibility — three parties, a minimum
+owner injection around 10%, and an ability-to-repay test** that would be
+assessed against **three paying customers, $3,507.86 verified 126 days ago, no
+verified premises, and an account that read at or below zero on 12-01** (figure
+withheld, A-19). **That is a fact about the register, not a verdict on the
+owner.** **Contacting a CDC is Class C and was not done. T-321.**
+
+### Source reliability is capped, and the cap is named
+
+**Every source was relayed by the search layer and none was opened.** **No entry
+scores above 12 of 15**, and the one that reaches 12 does so on the issuing
+body's own domain plus the Code of Federal Regulations. **Five consecutive scans
+now have the instrument as the binding limit rather than Georgia** — and this
+one still produced real, dated, citable results, so **it is not an empty scan.**
+
+### The structural finding
+
+**Two scans in a row, every candidate DD84 can reach is an access or
+registration item, and everything with money attached is gated:** Decatur by a
+city boundary, SBA 504 by a revenue record and a premises, South Fulton by a
+trade and a capacity, Georgia FAST by a technology class, and **GA@WORK — at
+**56**, still the highest-scoring entry this record holds — by an approval
+packet pending since 2026-11-30.**
+
+**DD84's reachable set is bounded by four facts it has not put on the record:
+where it operates, what it earns, what it can service, and who owns it.**
+**Three of the four are already open rows** (T-164, T-271, T-311, T-312) **and
+none of them needs research.**
+
+### Carried forward
+
+**Nothing carried forward changed state by its own motion**, and **two of them
+came due today and are waiting on the owner**: T-267 (GA@WORK, 56, on A-34) and
+T-271 (the ownership question). T-281 (Georgia SSBCI) also came due, still
+Planned. T-269 and T-270 were not re-searched and are carried at their last
+scores.
+
+### Not applicable, recorded so the next scan does not re-find them
+
+**AmeriCorps Georgia** (2027-01-13 — non-profits only), **the SGO list**
+(non-profits; Georgia's own date unpublished), **Verizon Digital Ready**
+(national, and the date found is a decision date), **NerdWallet's Georgia list**
+(windows from January to May 2026, all passed), and **Ogeechee Technical
+College's automotive and EV renovation** (a construction bid; noted only because
+a Georgia technical college building automotive capacity is a partnership
+surface, and **no partnership route was found, so nothing was scored**).
+
+### Arithmetic
+
+**323 rows, 282 open, 239 past due (85%), 56 Critical and open, 30 Done.** Four
+rows added: **T-320–T-323.** Recounted mechanically: every bucket printed,
+buckets summed against the total, all 323 IDs checked for duplicates.
+
+**The past-due share fell a point today and the count did not move** — 239 both
+runs. **The fall is dilution by four new rows with future dates, and it is
+labelled as dilution rather than progress.** **A-21, A-25 and A-30 gate twelve
+rows each; A-17 and A-27 three each.**
+
+### Process
+
+**A skeleton was committed mid-run at `175f08e`** (T-259) — by then the research
+was five searches, three of them extended, and four scored candidate records.
+**No approval packet was raised**: nothing in this scan spends, publishes or
+contacts, and **A-34 already carries the one registration decision.** **The
+finish time was read from the clock and substituted, not drafted ahead of it.**
+
+**One self-inflicted problem, caught by the gate and worth keeping.** T-320 was
+first written with a new workstream value, `opportunity`, **eleven characters in
+a twelve-character column** — which left no trailing space, so **prettier
+widened the column and re-padded all 337 rows.** The register diff went from a
+handful of lines to **679**, and **337 unchanged lines were dragged through the
+leak gate**, where one of them tripped a pattern on text committed in October.
+**The hit was not a leak; the noise was the defect.** The value was narrowed to
+an existing workstream, the column returned to twelve, **the diff fell to 37
+lines and the gate came back clean.** **A column-width overflow is now a known
+way to hide a real hit in a reformat**, and the next run that adds a vocabulary
+value should check the width before writing it.
+
+---
+
+## Next entry: OL-0145
