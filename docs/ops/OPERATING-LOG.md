@@ -16635,4 +16635,181 @@ drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0142
+## OL-0142 — 2026-12-07 inbox and lead intake · the funnel has been measurable all along
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:48Z** against a 10:20Z
+schedule. **Run 10:21:03Z–10:27:56Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-07-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `8d8a592`, clean, no `src/`, **128 tracked files
+against the prompt's 28 — seventy-seventh run reporting the drift.** 312
+register rows, 19 packets pending.
+
+**Window** since 2026-12-04T10:21Z (OL-0139) — **three days including a
+weekend.** **Six queries run and all six reported. 50 threads reviewed from
+metadata, 6 read in full, 1 deliberately not opened. 6 actionable, 1 false lead
+dismissed, no new lead, no draft prepared.**
+
+### The finding
+
+**Two Google Business Profile reports for November 2026 arrived 2026-12-06,
+twenty-two minutes apart, for two live profiles whose names differ only in
+capitalisation.** Together they are **the first top-of-funnel measurement
+anywhere in this record.**
+
+| Profile                 | Interactions | Calls | Website visits | Profile views |
+| ----------------------- | ------------ | ----- | -------------- | ------------- |
+| **"DOWN DIRTY 84 LLC"** | **5**        | **1** | **4** (+300%)  | **68** (−8%)  |
+| **"Down Dirty 84 llc"** | **26**       | **0** | **0** (−100%)  | **85** (−22%) |
+| **Combined**            | **31**       | **1** | **4**          | **153**       |
+
+**153 profile views produced 4 website visits and 1 telephone call in November**
+— and **the profile with more views sent nobody to a website at all.** **Then
+$1,500 arrived the following week by person-to-person transfer while the
+storefront read zero on every one of those days** (OL-0141).
+
+**This puts a number against A-37.** The packet asks whether the front door
+survives 2026-12-28; **the answer now has a measured cost — four site visits a
+month from the one channel that can be measured, plus the contact form that
+produced T-303.** **If the subscription lapses those visits land on a dead site,
+and nothing in this platform would notice**, because Shopify reads zero whether
+the site is up or not.
+
+**The second report's example advertisement names a different domain from the
+one the owner designated as the front door on 2026-08-13.** **Google builds that
+preview from the profile's own website field**, so it is **evidence that the two
+profiles point at two domains** — but it sits inside a block the mail labels an
+example, **so the brief records it as evidence, not proof.** Checking the field
+on both profiles settles it in one look. **T-313, Critical.**
+
+### An owner action, recorded as the owner's
+
+**The owner declared Google Play trader status on 2026-12-04T13:56:56Z, eighty-
+eight minutes after the final reminder arrived at 12:28:50Z.** **The fastest
+owner turnaround this record has measured on anything.**
+
+**T-141 moves to In Verification, not Done**, and the reason is exact: **the
+declaration is confirmed, but whether it published a telephone number is not
+established from the confirmation** — and that was the half **A-17** has been
+gating. **The action the row waited for has happened; what it disclosed has not
+been verified. Uncertain completion is not Done.**
+
+**Two things remain.** The confirmation itself says to declare trader status
+**per app under App content** — a second declaration, not yet evidenced. And
+**T-143's closure deadline of 2026-12-06 has passed with no closure notice
+anywhere in the window**, which is **evidence the account survived and is not
+confirmation**: the Play Console cannot be read from here. **T-314.**
+
+### A figure withheld, with the reason stated
+
+**A cheque was deposited by mobile on 2026-12-06 at 19:46Z and credits
+2026-12-07.** **Account digits and the confirmation code withheld under §5. The
+amount is withheld under A-19.**
+
+**The reason is worth keeping, because it is a line this record had not yet had
+to draw.** Last week's $600, $550 and $350 were published **because their memos
+read "Tune"** — identifiably customer revenue, which A-13 permits. **This
+deposit carries no payer and no memo, so whether it is revenue is not
+established**, and an account transaction of unestablished character is treated
+as an account-level figure. **If the owner confirms it is a customer payment it
+becomes publishable under A-13 and belongs in the revenue line.** **"Withheld,
+A-19" — not "not available": it was read and not published.** **T-315.**
+
+**One cash-flow observation in shape terms:** the deposit **credits today, and
+the card autopay was scheduled for today** (T-302), into an account that **read
+at or below zero on 12-01** (T-289).
+
+### Business credit, direction unknown
+
+**One or more of DD84's Dun & Bradstreet business credit scores changed on
+2026-12-06** (`1a24baf98a908ecb`). **The alert does not say which way, so
+neither improvement nor deterioration is inferred.** D-U-N-S identifier
+withheld. **A sign-in verification code followed the alert the same day; the
+ordering is stated and nothing about who is asserted.**
+
+**`CLAUDE.md` records that DD84 is pursuing SBA 504 financing, and a business
+credit file is what a lender reads. This record did not previously know the file
+existed. T-316.**
+
+### The card, still
+
+**Six card-state notices in three days and one decline.** The decline, on 12-04,
+gives the reason **"Your card's turned off"** — **T-71's reason, and T-104's
+programmatic-toggling pattern, both continuing.** **The declined amount is
+withheld under A-19 and the card digits under §5.** What is sayable: **a very
+small charge to a peer-to-peer payment application, of the size used to verify a
+newly linked card**, and **the merchant descriptor carries the account holder's
+own name** — so **the benign reading is the owner linking his own card and no
+fraud is asserted.** **It did not succeed, and $1,500 arrived last week on
+exactly that kind of rail; whether the two are connected is a question for the
+owner, not a conclusion here. T-317.**
+
+### Nothing out
+
+**Query 3 returned zero: not one message has been sent from this account in
+three days.** **The Mustang lead is unanswered on day four with its reply
+already written** (T-303), **the Ram follow-up unsent on day seven**, and **the
+Colbert letter unsent on day seven with the reply it requested due three days
+ago.** **The drafts total is exact at 54 and `list_drafts newer_than:4d`
+returned nothing, so not one draft was added either. T-318.**
+
+### An instrument corrected
+
+**`list_labels` returns `threadsTotal` per label, which is a count:** **Respond
+35 threads (28 unread), Pitch 90 threads (77 unread).**
+
+**The last several runs reported this backlog as "64, estimated" then "65,
+estimated", from a search's `resultCountEstimate`. The same search returns 108
+today.** **Three numbers for one quantity and only one of them is a count.** **A
+search estimate moving 65 → 108 in three days was never a measurement of the
+backlog and should not have been reported as one.** **The exact figures are
+adopted and no combined total is stated, because a thread carrying both labels
+would be counted twice.** **T-319.**
+
+**Also exact from the same read:** the inbox holds **25,138 threads, 22,689 of
+them unread.**
+
+### A false lead, recorded because the inference was wrong
+
+**A message titled "Welcome to SpotOn" arrived 12-04 flagged important.** SpotOn
+is a payments and point-of-sale provider, and **the cash review had established
+a fourth money account three days earlier**, so a fifth would have mattered to
+A-25. **Read in full, it is a restaurant loyalty-programme enrolment with DD84's
+owner as the customer** — no merchant account, no processor, no money. Venue
+details withheld. **Guessing from the sender would have put a fifth candidate
+account into a packet that already has four.**
+
+### Closures and arithmetic
+
+**T-306 closes No Action (accepted)** on the renewal confirmation
+(`1a241439cf6e44a0`, 12-04): **the cancellable window passed and the
+subscription renewed.** A future cycle remains cancellable; this one does not.
+
+**319 rows, 279 open, 239 past due (86%), 56 Critical and open, 30 Done.** Seven
+rows added: **T-313–T-319.** Recounted mechanically: every bucket printed,
+buckets summed against the total, all 319 IDs checked for duplicates.
+
+**Past due across the last six runs: 84%, 86%, 85%, 85%, 84%, 86% on counts 217,
+225, 228, 228, 228, 239.** **The count sat still for three runs and then rose
+eleven in one, because a weekend's due dates arrived while nothing was
+delivered.** **A-21, A-25 and A-30 now gate twelve rows each.** **Eleven rows
+fall due today and eleven tomorrow.**
+
+### Process
+
+**A skeleton was committed mid-run at `e356b23`** (T-259) — by then the research
+was six queries, six full thread reads and an exact label read. **No draft was
+prepared**, deliberately: the one that matters already exists in the 12-04
+intake and **has been waiting four days for approval to send**; writing a second
+would not help. **The past-due series in the register was corrected while being
+extended** — the six-run list had carried 211 where the share series required
+217, so the counts and shares now align run for run. **The finish time was read
+from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0143

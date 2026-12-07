@@ -174,7 +174,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-138 | A second recurring charge of the bill amount approved 2026-11-04                              | finance    | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-07   |
 | T-139 | A business card off on purpose since 2026-11-02 declined a payment                            | finance    | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-07   |
 | T-140 | Google Ads exists, unrecorded, with a "destination not working" block                         | sales      | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-09   |
-| T-141 | Google Play trader status due 2027-02-01; publishes a phone (A-17)                            | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-12   |
+| T-141 | Google Play trader status due 2027-02-01; publishes a phone (A-17)                            | ops        | **High**     | **In Verification**      | Owner | A to report                  | 2026-11-12   |
 | T-142 | Two ventures' security mail lands in one inbox; 2 instances in 2 days                         | ops        | Normal       | **Awaiting Owner**       | Owner | A to report                  | 2026-11-09   |
 | T-143 | Developer account closes 2026-12-06: ladder 60d read, 31d read, 7d UNREAD                     | ops        | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-12-01   |
 | T-144 | A selfie sign-in method was added to the primary Google account                               | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-11-09   |
@@ -339,36 +339,43 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-303 | New lead: 2003 Mustang w/ 5.3 swap + cam, tune never done; unread, price gated                | sales      | **Critical** | **Awaiting Approval**    | Owner | **A-21** row 1               | 2026-12-05   |
 | T-304 | Deceleration tune on a catless car needs the owner’s compliance call, not ours                | compliance | **Critical** | **Awaiting Approval**    | Owner | **A-36**                     | 2026-12-07   |
 | T-305 | Owner told a vendor to disregard mail from the account T-284’s sign-in flagged                | compliance | **High**     | **Awaiting Owner**       | Owner | **T-284**                    | 2026-12-07   |
-| T-306 | A print-on-demand premium subscription renews TODAY and is non-refundable                     | finance    | **High**     | **Awaiting Owner**       | Owner | **T-302**, A-19              | 2026-12-04   |
+| T-306 | A print-on-demand premium subscription renews TODAY and is non-refundable                     | finance    | **High**     | No Action (accepted)     | Owner | **T-302**, A-19              | 2026-12-04   |
 | T-307 | A 4th money account, Stripe-backed; A-25 now has four candidates, not two                     | finance    | **High**     | **Awaiting Owner**       | Owner | **A-25**, T-292              | 2026-12-08   |
 | T-308 | Primary empty 4 days because DD84’s own form mails from a no-reply address                    | ops        | **High**     | **In Verification**      | A     | **T-303**                    | 2026-12-08   |
 | T-309 | The front door is scheduled off 2026-12-28; 11-28 renewal and cancellation are one order      | finance    | **Critical** | **Awaiting Approval**    | Owner | **A-37**, T-103, T-286       | 2026-12-08   |
 | T-310 | The 11-28 receipt carries the front door's per-cycle cost T-103 records as absent             | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**, T-103              | 2026-12-08   |
 | T-311 | Only one registry revenue figure is re-verifiable from a session; it was, today               | finance    | **High**     | **In Verification**      | A     | T-274, A-25                  | 2026-12-09   |
 | T-312 | This week's $1,500 is in no revenue figure; the registry's payments row ends 10-29            | finance    | **High**     | **Awaiting Owner**       | Owner | **T-296**, T-273             | 2026-12-08   |
+| T-313 | Two live Business Profiles: 153 views, 4 site visits, 1 call in Nov; domains may differ       | marketing  | **Critical** | **Awaiting Owner**       | Owner | **A-37**, T-309              | 2026-12-09   |
+| T-314 | Owner declared Play trader status 12-04; per-app half outstanding, closure unconfirmed        | ops        | **High**     | **Awaiting Owner**       | Owner | **T-141**, A-17, T-143       | 2026-12-10   |
+| T-315 | A cheque deposited 12-06 credits today; whether it is revenue is not established              | finance    | **High**     | **Awaiting Owner**       | Owner | **A-19**, T-302              | 2026-12-08   |
+| T-316 | D&B business credit scores changed 12-06; direction not stated, file not known here           | finance    | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-10   |
+| T-317 | Card toggling continues: 6 notices in 3 days and a card-link verification declined            | finance    | Normal       | **Awaiting Owner**       | Owner | **T-104**, T-71, A-19        | 2026-12-10   |
+| T-318 | Nothing sent in 3 days; the 12-03 lead is unanswered on day four, reply written               | sales      | **Critical** | **Awaiting Approval**    | Owner | **A-21** row 1, T-303        | 2026-12-08   |
+| T-319 | The label backlog was reported from an estimate; list_labels gives the exact count            | ops        | Normal       | **In Verification**      | A     | T-254, T-44                  | 2026-12-11   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **7 No Action** · **2 Accepted Risk** · 32 In Verification
-· 4 In Progress · **15 Awaiting Approval** · **174 Awaiting Owner** · 7 Blocked
-· 39 Planned · 2 Backlog. **312 tasks.** Recounted mechanically with
+Counts: **30 Done** · **8 No Action** · **2 Accepted Risk** · 34 In Verification
+· 4 In Progress · **16 Awaiting Approval** · **177 Awaiting Owner** · 7 Blocked
+· 39 Planned · 2 Backlog. **319 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-04** (**T-309–T-312 added by the
-cash review**, after T-303–T-308 from the intake the same morning). **174 of the
-312 rows are Awaiting Owner**, **228 of the 273 open rows are past due**, and
-**fifty-four rows are Critical and open.** **Nineteen approval packets
-pending.** **By status 196 of the 273 open rows wait on a decision — but only 54
-name a packet that is still pending, and 196 name none.** **Of the 54 Critical
-open rows, 38 name no pending packet and 19 of those read "A to report".**
+and IDs checked for duplicates — last **2026-12-07** (**T-313–T-319 added by the
+inbox intake**; **T-306 closed No Action** on the renewal confirmation and
+**T-141 moved to In Verification** on the trader-status confirmation). **177 of
+the 319 rows are Awaiting Owner**, **239 of the 279 open rows are past due**,
+and **fifty-six rows are Critical and open.** **Nineteen approval packets
+pending.** **By status 200 of the 279 open rows wait on a decision — but only 56
+name a packet that is still pending, and 198 name none.** **Of the 56 Critical
+open rows, 39 name no pending packet and 19 of those read "A to report".**
 **This figure counts pending packets only; counting answered ones too overstated
-it by ten on 2026-11-25 — see T-257.** **Past due: 90%, 88%, 85%, 84%, 84%, 86%,
-85%, 85%, 84% across nine runs, counts 207, 206, 211, 211, 217, 225, 228,
-228, 228. The count has not moved in three runs while the share fell twice —
-both falls are dilution by new rows with future due dates, and nothing has been
-delivered in any of the three.** **A-25 and A-30 now gate twelve rows each and
-A-21 eleven. Critical and open rose 46 to 54 in five days.**
+it by ten on 2026-11-25 — see T-257.** **Past due: 84%, 86%, 85%, 85%, 84%, 86%
+across the last six runs, counts 217, 225, 228, 228, 228, 239. The count sat
+still for three runs and then rose eleven in one, because a weekend's due dates
+arrived while nothing was delivered.** **A-21, A-25 and A-30 now gate twelve
+rows each. Critical and open rose 46 to 56 in eight days.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3
