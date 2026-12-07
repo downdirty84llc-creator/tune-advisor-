@@ -314,7 +314,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-278 | Colbert zoning letter drafted 11-30, unsent; asks a reply by 12-04                            | real est.  | **High**     | **Awaiting Approval**    | Owner | **A-31** (Class C)           | 2026-12-01   |
 | T-279 | Marketplace shop rejected: proof-of-address authenticity not verified                         | compliance | **High**     | **Awaiting Owner**       | Owner | **T-164**                    | 2026-12-04   |
 | T-280 | That appeal route asks that verification docs be link-viewable by anyone                      | compliance | **High**     | **Awaiting Owner**       | Owner | **A-33**, T-279              | 2026-12-02   |
-| T-281 | Georgia SSBCI: lender-backed, statewide, not county-gated; no deadline given                  | finance    | **High**     | Planned                  | Agent | A to score                   | 2026-12-07   |
+| T-281 | Georgia SSBCI: lender-backed, statewide, not county-gated; no deadline given                  | finance    | **High**     | Planned                  | Owner | **T-294** (scored 44)        | 2026-12-07   |
 | T-282 | New high credit amount on personal report while 3 financings are open                         | finance    | **High**     | **Awaiting Owner**       | Owner | **T-258**, A-32              | 2026-12-02   |
 | T-283 | Tooling order declined then succeeded on a backup card 20 seconds later                       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-263**, A-30              | 2026-12-02   |
 | T-284 | 5th security notice: new sign-in to a linked account, this inbox recovery                     | compliance | Normal       | **Awaiting Owner**       | Owner | **T-237**, T-265             | 2026-12-03   |
@@ -346,6 +346,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-310 | The 11-28 receipt carries the front door's per-cycle cost T-103 records as absent             | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**, T-103              | 2026-12-08   |
 | T-311 | Only one registry revenue figure is re-verifiable from a session; it was, today               | finance    | **High**     | **In Verification**      | A     | T-274, A-25                  | 2026-12-09   |
 | T-312 | This week's $1,500 is in no revenue figure; the registry's payments row ends 10-29            | finance    | **High**     | **Awaiting Owner**       | Owner | **T-296**, T-273             | 2026-12-08   |
+| T-313 | SBA drought EIDL GA-20024 closes 12-10; is DD84’s county on it, is there injury?              | finance    | **High**     | **Awaiting Owner**       | Owner | **T-164**, T-234             | 2026-12-09   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,

@@ -16635,4 +16635,42 @@ drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0142
+## OL-0142 — 2026-12-07 weekly Georgia opportunity scan · a drought-loan deadline three days out
+
+Routine "DD84 Weekly Georgia Opportunity Scan", Class A. **Run 10:04:36Z to
+10:06:31Z, both read from the clock** (the finish read when the brief and
+register were written). Brief: `docs/ops/briefs/2026-12-07-opportunity-scan.md`.
+
+**The session was created with the repository attached**, on
+`claude/kind-keller-lnym6u` at `8d8a592` (=
+`origin/claude/claude-md-docs-cqvhy6`). Recorded, not generalised: one attached
+run does not show A-10 is fixed.
+
+**Primary sources:** `WebFetch` to `doas.ga.gov` failed `ENOTFOUND` — outside
+the allowed network. **Ninth scan with no opened source (A-27).**
+
+**Source classes searched:** web search for state grants, GA@WORK registration,
+Georgia SSBCI, SBA Georgia drought declarations, public-sector vehicle-repair
+solicitations; Gmail since 2026-11-30 (28 estimated, 25 returned; nothing from
+an issuing body). **Not searched:** property listings, tax and auction pages,
+development authorities, utility incentives, labour and price data, Grants.gov
+and SAM.gov directly, competitors, Drive.
+
+**Found:** SBA declaration **GA-20024 / 21522** (release 2026-06-05), economic
+injury deadline **Dec. 10**, relayed — **not one of T-234's three
+declarations.** Clarke County is on the list; Madison and Jackson truncated in
+every relay. Scored **49/100**; **T-313** added (owner, due 2026-12-09, a day
+before the deadline). **T-281 (SSBCI) scored 44/100**, routed to T-294. GA@WORK
+unchanged at 56; fee still unestablished; A-34 still pending.
+
+**Not done, by design:** the prompt's "update the session" (no tool reaches it)
+and "email the summary to paid subscribers" (Class C; A-04 is not a standing
+approval to send). Nothing drafted or sent. Two Georgia Opportunity Ledger
+alerts in the inbox were not opened — the other business.
+
+**Notification:** sent to the owner, because the T-313 deadline precedes the
+next scan.
+
+---
+
+## Next entry: OL-0143
