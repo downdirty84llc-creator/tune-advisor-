@@ -17089,4 +17089,146 @@ value should check the width before writing it.
 
 ---
 
-## Next entry: OL-0145
+## OL-0145 — 2026-12-08 inbox and lead intake · a fourth transfer, and the memo field pointing the other way
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:42Z** against a 10:20Z
+schedule. **Run 10:20:57Z–10:25:03Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-08-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded.** Nothing written into
+`docs/growth/`.
+
+**Before** `HEAD` = origin = `4040d31`, clean, no `src/`, **131 tracked files
+against the prompt's 28 — eightieth run reporting the drift.** 323 register
+rows, 19 packets pending.
+
+**Window** since 2026-12-07T10:21Z (OL-0142) — **twenty-four hours.** **Six
+queries run and all six reported. 31 threads reviewed from metadata, 4 read in
+full. 5 actionable, no new lead, no draft prepared.**
+
+### The finding
+
+**A fourth person-to-person transfer arrived on 2026-12-07T20:28Z, and its memo
+reads "Gas".**
+
+**That one word is the finding.** The $600 of 11-30 and the $550 and $350 of
+12-02 were **published in full** because their memos read "tune for yukon" and
+"Tune" — identifiably customer revenue, which A-13 permits. **This one says
+fuel.**
+
+**So the amount and the payer are withheld, and it must not be counted as
+revenue.** **A-32 asks whether personal, non-business money may be recorded here
+and is pending; this is the inflow side of that question.** Name withheld under
+§5 and A-17 regardless.
+
+**The memo field has carried this whole distinction for three weeks, and this is
+the first time it pointed the other way.** **The rule that let three payments be
+published is the same rule that keeps this one out.** **T-324.**
+
+### A fourth dated outflow
+
+**Capital on Tap confirms a payment drafting automatically on 2026-12-11**
+(`1a2548ffb765f95a`, unread). **The amount is withheld under A-30** — the
+pending packet on vendor and lender outflow amounts — **with A-19 as the
+account-level backstop**; **the statement descriptor and account digits are
+withheld under §5.** **The date is published, because a date is not a figure.**
+
+**The shape that matters: it drafts from the same account the 2026-12-06 cheque
+credited into** (T-315). **One deposit in, one scheduled draft out, three days
+apart, one instrument.**
+
+**Four dated outflows are now on the record:** the print-on-demand renewal that
+went through 12-04, the card autopay dated 12-07, this draft on 12-11, and the
+front-door cancellation on 12-28. **T-325.**
+
+**And one negative is stated rather than assumed: no confirmation of the 12-07
+autopay appears anywhere in this window.** T-302 recorded it as scheduled;
+**whether it drafted is unknown.**
+
+### An owner action that lands on an open scope question
+
+**The owner enrolled DD84 in a national small-business programme on
+2026-12-07T15:21Z** — "You just joined".
+
+**Yesterday's opportunity scan reached that same programme and set it aside as
+"national, not Georgia"** (OL-0144 §3.3). **The scan ran 11:25–11:32Z; the
+enrolment is timestamped about four hours later.** **The sequence is stated and
+the causation is not claimed** — nothing establishes that the owner read this
+repository in those four hours.
+
+**What is substantive is that enrolment is the step that makes a business
+eligible to apply**, so **the programme the scan excluded on scope is one DD84
+is now inside.** **That is T-323's question arriving from the other direction.**
+**T-326.**
+
+### The card was off long enough to be chased
+
+**Three more card-state notices, and one of a kind not seen before: "Reminder:
+Your debit card is still turned off".** **Every prior notice in T-104's series
+recorded a toggle; this one records a duration.** **It sits oddly beside
+yesterday's declined card-link verification** (T-317), **which failed for
+exactly that reason.** **No mechanism is asserted. T-327.**
+
+### Nothing sent, day four, on two instruments
+
+**Query 3 returned zero — four consecutive days with nothing sent** (12-04 to
+12-08) — **and the label resource corroborates it independently: `SENT` reads
+290 threads and 532 messages, identical to yesterday.** **Two instruments, one
+conclusion, neither an estimate.**
+
+**The Mustang lead is unanswered on day five** with its reply drafted since
+12-04 (T-303; **T-318 comes due today**). **The Ram follow-up and the Colbert
+letter are unsent on day eight**, and **the reply the letter asked for was due
+four days ago.**
+
+### The exact instrument, one day on
+
+**T-319 adopted `list_labels` yesterday because it counts rather than estimates.
+Twenty-four hours later it produced a delta an estimate could not:** **inbox
+25,138 → 25,195 threads (+57), unread 22,689 → 22,744 (+55), while Respond
+stayed 35/28, Pitch stayed 90/77, drafts stayed 54 and sent stayed 290.**
+
+**Fifty-seven threads arrived in a day, fifty-five of them unread, and nothing
+was triaged, drafted or sent.** **Yesterday the same label query returned 108
+where the labels said 35 and 90.** **T-328.**
+
+### The sweep covered the window
+
+**Query 6 returned 31 of an estimated 31 on a page of 50 — a non-full page,
+which is evidence of absence** (T-254). **This is the first run in several where
+the sweep covered the window rather than filling a page**; the last four all
+returned full pages of 50 and said so (T-44).
+
+### Arithmetic
+
+**328 rows, 287 open, 249 past due (87%), 56 Critical and open, 30 Done.** Five
+rows added: **T-324–T-328.** Recounted mechanically: every bucket printed,
+buckets summed against the total, all 328 IDs checked for duplicates.
+
+**Past due across the last six runs: 85%, 85%, 84%, 86%, 85%, 87% on counts 228,
+228, 239, 239, 239, 249.** **The count sat on 239 for three runs and then rose
+ten in one, as 2026-12-07's eleven due rows came and went undelivered.**
+
+**A-30 now gates thirteen rows, A-21 and A-25 twelve each, A-19 seven, A-17 and
+A-32 four each.** **Critical and open has held at 56 for two days.** **Eleven
+rows fall due today**, among them T-309 and T-318, both Critical.
+
+### Process
+
+**No packet was raised and that was deliberate:** A-32 already asks the question
+§1 runs into and A-30 already asks the one §2 runs into. **Neither needed a
+second packet to say so, and raising one would have inflated a board that
+already has nineteen.**
+
+**No draft was prepared, also deliberately.** The one that matters has existed
+since 2026-12-04 and **has now waited four days for approval to send**; **a
+second draft would not make the first one leave.**
+
+**No skeleton was committed** — four thread reads and six queries, all of which
+stayed in context across a single write. **The finish time was read from the
+clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0146
