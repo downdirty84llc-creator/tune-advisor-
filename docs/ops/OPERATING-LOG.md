@@ -17231,4 +17231,123 @@ clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0146
+## OL-0146 — 2026-12-08 daily command brief · the reads were quiet, the board was not
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:29Z** against a 10:50Z
+schedule. **Run 10:50:37Z–10:53:25Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-08-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `21fee9a`, clean, no `src/`, **132 tracked files
+against the prompt's 28 — eighty-first run reporting the drift.** 328 register
+rows, 19 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0145) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding, which is a distinction rather than a discovery
+
+**The live reads produced nothing new and eleven rows fell due.** The brief
+separates those two facts instead of letting either stand for the day:
+
+- **New findings from the reads: none.** Calendar empty for the **twelfth
+  consecutive reading**; **no Shopify order since 2026-12-01**; the three stale
+  pull requests unchanged since September; zero workflow runs.
+- **Rows falling due: eleven**, two of them Critical — **T-309**, the front
+  door, and **T-318**, the row that records that nothing has been sent.
+- **New rows created: none.** No finding today changed a task, and the brief
+  says so rather than manufacturing one.
+
+**A quiet set of reads is a real result and is reported as one. What is not
+quiet is that eleven things found in the last eight days all came due at once.**
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-08 to 2026-12-15.**
+Metadata with no event list — evidence of absence, not a failed read. **Twelfth
+consecutive reading.**
+
+**Shopify, live 10:51Z: zero orders created since 2026-12-01**, `hasNextPage`
+false. **`run-analytics-query` was unavailable for a second consecutive run**,
+so the **orders resource was read directly through the Admin API** — the
+stronger read, because it counts orders rather than summarising them — **and the
+cost is stated: sessions, conversion and product-level figures were not read at
+all.**
+
+**GitHub, live 10:51Z: three open pull requests, unchanged** (#5 draft, #4, #1 —
+last touched August and September). **T-288 came due today and its finding was
+re-verified rather than assumed.** **Zero workflow runs on this branch.** The
+third repository was again deliberately not opened (T-298).
+
+### Money, and two different kinds of unknown
+
+**The one new money fact in the window is a transfer that is not revenue** —
+memo "Gas", recorded yesterday as T-324, **withheld because A-32 is pending and
+because it is not customer money.** The $600, $550 and $350 were published
+because their memos read "Tune". **The distinction is the memo field and it
+pointed the other way for the first time.**
+
+**Two outflows, and the brief keeps their unknowns apart:** the **2026-12-11
+Capital on Tap draft has an amount withheld under A-30** — read and not
+published — while **whether the 12-07 card autopay actually drafted is genuinely
+unknown**, because no confirmation reached the inbox. **"Withheld" and "unknown"
+are not the same statement.**
+
+### Packets
+
+**A-30 is now the most-gating packet on the board at thirteen rows**, having
+risen because yesterday's 12-11 draft had to be recorded with its amount
+withheld. **It is a publication question: answering it costs nothing and
+releases thirteen rows, including T-310, which came due today.** **That is the
+largest single unlock available.**
+
+**A-21 remains the one that costs the most** — not pending, recorded _Approved,
+row 1 held_, **twelve open rows naming it**, and **row 1 is the price the
+Mustang lead cannot be quoted without.**
+
+**A-17 is 60 days pending and now gates four rows; A-32 four.** **Seventeen of
+the nineteen pending packets are decidable today.**
+
+### Customer position
+
+**Five days.** A qualified buyer wrote 2026-12-03, **the reply has existed since
+12-04**, and **two independent instruments agree nothing has been sent since** —
+`in:sent` zero and the `SENT` label's exact thread count unmoved (OL-0145).
+**Approval to send, a price, and permission to text: all three are the
+owner's.**
+
+**$1,049 of priced work still has no invoice** — $699 on T-185 at **+22 days**,
+$350 on T-64 at **+55**. **T-11 and T-13 stand at +110 and +103, both Critical,
+both Blocked, approval given in August.** **T-304 is one day past due**, held on
+A-36 rather than on price.
+
+### Arithmetic
+
+**328 rows, 287 open, 249 past due (87%), 56 Critical and open, 30 Done.** **No
+rows added and no statuses changed by this run.**
+
+**Past due is at its highest share in seven runs:** **85%, 85%, 84%, 86%, 85%,
+87%** on counts **228, 228, 239, 239, 239, 249.** **The count sat on 239 for
+three runs, then 2026-12-07's eleven due rows came and went undelivered.**
+**Today's eleven are the next ten points.**
+
+### Quiet or not
+
+**The reads are quiet and the board is not, and conflating the two would be the
+mistake.** Nothing new was found; eleven rows came due; a buyer has waited five
+days for a reply that is written; an outflow drafts in three days; the front
+door switches off in twenty; and the largest unlock on the board costs nothing
+to answer. **Nothing here is waiting on research.**
+
+### Process
+
+**No skeleton was committed** — three live reads and the register passes, all of
+which stayed in context across a single write. **No register row was added**,
+which is the second time in nine days a run has added none, and **both times the
+reason was that every finding mapped to a row that already existed.** **The
+finish time was read from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0147
