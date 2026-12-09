@@ -17511,4 +17511,122 @@ not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0148
+## OL-0148 — 2026-12-09 daily command brief · a date watched for fourteen days arrived unanswered
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:33Z** against a 10:50Z
+schedule. **Run 10:50:44Z–10:53:36Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-09-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `4710277`, clean, no `src/`, **134 tracked files
+against the prompt's 28 — eighty-third run reporting the drift.** 332 register
+rows, 20 packets pending. **The leak gate and counterparty list rebuilt at
+10:2xZ were still present and were used.**
+
+**Today's intake ran at 10:21Z (OL-0147) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**T-250's date is today.** The row was raised 2026-11-25 from a platform notice:
+**third-party access on an ads platform goes default-on 2026-12-09.** Class G, a
+settings decision, the owner's. **It was named with that date in the briefs of
+11-25, 11-27 and 12-01. Fourteen days of notice, and the row is Awaiting Owner
+today.**
+
+**What changed is the shape of the decision, not the decision.** Until today it
+was _prevent_; from today it is _reverse_. **The row was retitled and raised
+from Normal to High to say so** — and **it asserts nothing about the platform's
+actual state**, because that cannot be verified from here: no page can be
+fetched (T-98, A-27) and **no ads connector was queried.**
+
+**T-292 came due today with the same shape** — a payment-rail terms change on
+2027-01-06 where inaction is acceptance rather than deferral. **Two of today's
+four due rows are rows where doing nothing is a decision**, and the brief says
+so once, plainly.
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-09 to 2026-12-16** —
+metadata with no event list, evidence of absence. **Thirteenth consecutive
+reading.**
+
+**Shopify, live 10:51Z: zero orders created since 2026-12-01**, `hasNextPage`
+false. **`run-analytics-query` has now been unavailable for three consecutive
+runs**, so the orders resource was read directly through the Admin API again.
+**The cost is restated rather than dropped: sessions, conversion and
+product-level figures were not read at all.**
+
+**GitHub, live 10:51Z: three open pull requests unchanged** since August and
+September; **zero workflow runs on this branch.** The third repository was again
+deliberately not opened (T-298), **though both T-329 and T-330 touch it.**
+
+### Money
+
+**Yesterday's open line is resolved.** OL-0146 recorded that whether the 12-07
+autopay drafted was genuinely unknown; **the servicer's confirmation arrived and
+today's intake read it** (OL-0147), so **T-302 closed on that evidence.**
+
+**Of four dated outflows, three are resolved and one is ahead:** the
+print-on-demand renewal 12-04, the card autopay 12-07, **the Capital on Tap
+draft on 2026-12-11 — two days out** (amount withheld, A-30), and the front-door
+cancellation 12-28.
+
+### Packets
+
+**Twenty pending, and A-38 is the newest** — raised this morning, **the first
+packet about this session's own controls rather than the business.** **A-30
+gates thirteen rows, A-25 twelve, and A-21 — approved with row 1 held —
+twelve.** **A-17 is 61 days pending.** **Eighteen of the twenty are decidable
+today.**
+
+### Customer position
+
+**Six days, and the corroborations now number three.** The buyer wrote
+2026-12-03, the reply has existed since 12-04, `in:sent` has returned zero five
+days running, and **the `SENT` label's exact thread count has not moved across
+three readings.** **Approval to send, a price, and permission to text are all
+the owner's.**
+
+**$1,049 of priced work still has no invoice** — $699 at +23 days, $350 at +56.
+**T-11 and T-13 stand at +111 and +104, both Critical, both Blocked, approval
+given in August.** **T-304 is two days past due**, held on A-36.
+
+**One juxtaposition recorded rather than acted on:** **T-331, raised this
+morning, is a prompt for customer reviews** — against three paying customers on
+the record, no testimonial library, and four people who have paid or asked to
+pay in ten days. **An opportunity, and the exact place where inventing one would
+be disqualifying.**
+
+### Arithmetic
+
+**332 rows, 290 open, 259 past due (89%), 56 Critical and open, 30 Done.** **No
+rows added. One row changed: T-250's title and priority**, because its date
+arriving changed what the task is.
+
+**Past due has risen on each of the last three runs: 85%, 84%, 86%, 85%, 87%,
+89% on counts 228, 239, 239, 239, 249, 259**, and nothing was delivered in any
+of them. **Critical and open has held at 56 for three days** — the one number
+that has stopped moving.
+
+### Quiet or not
+
+**The reads were quiet for a second day and that is reported as a result.**
+**What is not quiet is that today is a date**: an access default flips after
+fourteen days of notice, a buyer has waited six days for a written reply, an
+outflow drafts in two days, the front door goes in nineteen, and **259 of 290
+open rows are past due.** **Nothing here is waiting on research.**
+
+### Process
+
+**No skeleton was committed** — three live reads and the register passes, all
+surviving in context across a single write. **The register change was
+deliberately minimal:** T-250's title was rewritten to say that **the date
+arrived unanswered**, not that the platform had changed, **because the second
+claim could not be verified from here.** **The finish time was read from the
+clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0149
