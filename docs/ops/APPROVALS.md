@@ -63,6 +63,7 @@ and actual result.
 | A-35 | How is a personal thread no approval reaches handled?                       | G     | **Pending**                         | T-287, A-19, A-32                  |
 | A-36 | DD84 policy on deceleration-report tuning on catless cars?                  | G     | **Pending**                         | T-304, T-305, A-21                 |
 | A-37 | The front door is scheduled off 2026-12-28 — keep it, and on what card?     | E     | **Pending**                         | T-309, T-310, T-103, A-30          |
+| A-38 | Where should the leak gate live? Publishing it here is a disclosure         | B     | **Pending**                         | T-332, A-13, T-256                 |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -137,6 +138,14 @@ the thirteen counts below were asking for.
 > the cancellation notice carry the same order number. **Whether that was the
 > owner's own cancellation is not asserted** — the packet asks, because
 > restoring it is Class E and no agent here may touch a payment instrument.
+> **Updated, 2026-12-09.** **A-38 makes twenty pending**, and it is the first
+> packet raised about the session's own controls rather than about DD84's
+> business. **The container was replaced overnight and took the leak gate with
+> it.** The gate and the counterparty list were rebuilt before anything was
+> written, **and the rebuild produced a false positive the original never did**,
+> which is the evidence that a rebuilt control is an approximation. **The packet
+> cannot be answered by simply committing the gate**: this repository is public
+> and the gate is a list of what DD84 treats as sensitive.
 
 > **A-28 was raised on 2026-11-09 and its row was written in the same edit** —
 > the second time since the 2026-10-12 note that a packet and its row have
@@ -3966,6 +3975,97 @@ example of a working form being invisible to this platform's own queries.
 cancellation was intended; **either the subscription is live on an instrument
 that has not failed, or `ventures.md` names a different front door**; and
 **T-309 carries the evidence rather than an assumption.**
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+---
+
+## A-38 — Where should the leak gate live, when publishing it here would be a disclosure?
+
+**Raised** 2026-12-09 by `/dd84-inbox-intake` · **Class B** · **Pending** ·
+Links: T-332, A-13, T-256
+
+**Decision requested** — Where the leak gate and the named-counterparty list are
+kept, given that **the place that would make them durable is the place that
+would publish them.**
+
+**Business objective** — To stop the control that keeps this public repository
+clean from disappearing with a container, without publishing a map of what DD84
+treats as sensitive.
+
+**Source and context** — **The container was replaced overnight.** Both files
+lived only in the session scratchpad and **neither was present this morning.**
+They were rebuilt before anything was written, from their design rather than
+from a copy: **22 pattern classes** drawn from `CLAUDE.md` §5, A-13, A-19, A-30,
+A-32 and T-256, and **163 named literals** this record has decided to withhold.
+
+**The rebuild is demonstrably not the original.** **Its first real run produced
+a false positive the previous gate never did** — it matched markdown emphasis
+before a year (`**2026`) as though it were a masked account tail. The class was
+tightened to exclude plausible years and **re-verified against five real mask
+shapes, all of which still trip it.** **That is the evidence: a rebuilt control
+is an approximation, and the approximation was wrong on its first attempt.**
+
+**The defect is not the loss. It is that the loss was silent.** **A reset with
+no agent paying attention would have left the next run committing to a public
+repository with no gate and no warning**, and nothing in the record would have
+said so.
+
+**Why this cannot simply be committed here.** **This repository is public by
+decision (A-13).** The gate is a list of the shapes DD84 considers sensitive,
+and the counterparty file is **163 literals that exist precisely because they
+must not be published.** **Committing the counterparty list would publish
+exactly what it protects.** Committing the pattern file alone would publish the
+taxonomy — less damaging, still a disclosure, and `CLAUDE.md` already says never
+to quote the gate's patterns.
+
+**Recommended plan — Option B.**
+
+- **A.** Keep both in the scratchpad and accept the loss on every reset.
+  **Rejected as the status quo**: it is what happened today, and it only worked
+  because a run noticed.
+- **B — recommended. Commit a rebuild _procedure_ to the repository, and no
+  patterns and no literals.** A short file under `docs/ops/` that states: the
+  gate exists, what it scans, which decisions it enforces (§5, A-13, A-19, A-30,
+  A-32, T-256), that it must be rebuilt at the start of any run that finds it
+  missing, and that it must never be committed. **A procedure is not a
+  disclosure.** **Cost: a rebuilt gate is still an approximation — today proved
+  that — but the next run would at least know it is missing.**
+- **C.** Commit the pattern classes without literals. **Not recommended.** It
+  makes the gate durable and publishes the taxonomy, and the taxonomy is the
+  part an adversary would want.
+- **D.** Keep them outside both repositories, in the owner's own storage, and
+  have each run fetch them. **Not possible from here**: T-98 records an empty
+  allowed-hosts list, and A-27 — which asks for five hosts — is still pending.
+  **Worth revisiting if A-27 is ever answered.**
+
+**Cost and cash impact** — **None.** Option B costs one short file and a line in
+the routine's own documentation.
+
+**Risks and safeguards** — Under A: **the next container replacement removes the
+control silently.** Under C: the taxonomy is public permanently, and **T-256
+records that nothing a session does can un-publish what is already committed.**
+Under B: the residual risk is that a rebuilt gate differs from the lost one,
+**which is today's demonstrated fact rather than a hypothetical** — so the
+procedure should say that a rebuild is to be smoke-tested and its first false
+positive recorded, as this run did.
+
+**Systems affected** — the session's own controls and `docs/ops/`. **No live
+system, no customer, no money.**
+
+**Customer and public impact** — **None directly. Indirectly it is the whole
+point**: this control is what has kept customer names, card digits, account
+numbers, tune filenames and cash figures out of a public repository across
+eighty-two runs.
+
+**Success test** — A run that finds the gate missing **knows it is missing from
+the repository alone**, rebuilds it, smoke-tests it, and says so in its brief;
+**and neither the patterns nor the counterparty literals appear anywhere in this
+repository's history.**
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
 

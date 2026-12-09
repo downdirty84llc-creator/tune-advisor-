@@ -17350,4 +17350,165 @@ finish time was read from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0147
+## OL-0147 — 2026-12-09 inbox and lead intake · the container reset took the leak gate with it
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:37Z** against a 10:20Z
+schedule. **Run 10:21:00Z–10:27:59Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-09-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded. No Supabase tool was
+called.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `60bd271`, clean, no `src/`, **133 tracked files
+against the prompt's 28 — eighty-second run reporting the drift.** 328 register
+rows, 19 packets pending.
+
+**Window** since 2026-12-08T10:21Z (OL-0145) — **twenty-four hours.** **Six
+queries run and all six reported. 24 threads reviewed from metadata, 3 read in
+full. 6 actionable, no new lead, no draft prepared.**
+
+### The control was gone before the run started
+
+**The container was replaced overnight. The leak gate and the named-counterparty
+list lived only in the session scratchpad, and neither was present this
+morning** — a new scratchpad path and an empty directory.
+
+**Both were rebuilt before anything was written**, from their design rather than
+from a copy: **22 pattern classes** drawn from `CLAUDE.md` §5, A-13, A-19, A-30,
+A-32 and T-256, and **163 named literals this record has decided to withhold.**
+**The rebuilt gate was smoke-tested first and correctly refused an empty diff.**
+
+**The rebuild is demonstrably not the original.** **Its first real run produced
+a false positive the previous gate never did**: it matched markdown emphasis
+before a year — `**2026` — as a masked account tail. **The class was tightened
+to exclude plausible years and re-verified against five real mask shapes, all of
+which still trip it.** **Recorded rather than quietly fixed, because it is the
+evidence that a rebuilt control is an approximation of the one that was lost.**
+
+**The defect is not the loss; it is that the loss was silent.** **A reset with
+no run paying attention would have left the next commit to a public repository
+with no gate and no warning.** **T-332.**
+
+**A-38 asks where the gate should live, and it cannot be answered by simply
+committing it:** this repository is public by A-13, the gate is a list of the
+shapes DD84 treats as sensitive, and **the counterparty file is 163 literals
+that exist precisely because they must not be published.** **The packet
+recommends committing a rebuild procedure and no patterns and no literals** — a
+procedure is not a disclosure — and records that **the external-storage option
+is impossible while A-27 is unanswered** (T-98's empty allowed-hosts list).
+
+### The AI-tuning project's database is scheduled to pause
+
+**Supabase writes that `dd84-ai-tuning` has seen insufficient activity for more
+than seven days and is scheduled to be paused** (`1a259bdf36e7c38a`, unread,
+2026-12-09T07:39Z). **Project and organisation identifiers withheld** (§5).
+
+**It is not paused yet, and no date is given — "in the near future". No deadline
+is established and none is assumed.** **Once paused it can be unpaused from the
+dashboard for one year; beyond that the data can only be downloaded.**
+**Preventing the pause means a paid plan, which is Class E and was not done.**
+
+**Two links, one asserted and one not.** **T-300 records hosted projects
+suspended on credits and restored 12-03 — this is a different mechanism,
+dormancy rather than billing**, and conflating them would hide one. **T-298
+records a third repository holding a Windows calibration application with a
+failing build, and its name matches this project's — whether they are one
+product is not established from this notice and is not claimed.** **If they are,
+the product nobody is working on is about to lose its backend.**
+
+**No Supabase tool was called**: the intake reads mail, touching a live system
+is outside Class A, and the opportunity scan's standing prohibition was honoured
+here too. **T-329.**
+
+### An app from the vendor DD84 may be leaving wants wider access
+
+**GitHub writes that a GitHub App installed on DD84's account — the front-door
+site vendor's connector — is requesting updated permissions**
+(`1a256487a579cc0d`, unread). **Installation identifier withheld.**
+
+**The notice says plainly that ignoring the request leaves the current
+permissions in place, so doing nothing is safe and changes nothing.** **Which
+permissions are requested is not in the message**; it is behind a link, and **no
+link was followed.**
+
+**The juxtaposition is the finding and it is only a juxtaposition: the same
+vendor's subscription is scheduled to be cancelled on 2026-12-28** (A-37, T-309,
+overdue since yesterday). **An integration from a vendor DD84 may be leaving is
+asking to widen its access to a public repository's account.**
+
+**Recommendation, framed as one: ignore it until A-37 is answered.** **Granting
+it is Class G and no agent here will do it; if the owner wants it granted that
+needs its own packet, and declining needs nothing. T-330.**
+
+### Yesterday's unknown, answered
+
+**The card servicer confirms a payment applied on 2026-12-07**
+(`1a2566f51f165c4e`). **OL-0146 recorded that whether the 12-07 autopay drafted
+was genuinely unknown because no confirmation had arrived. It has now arrived.**
+**The amount is withheld under A-30 with A-19 as the backstop; the account
+digits under §5; the date and the fact are published, because neither is a
+figure.**
+
+**T-302 closes on this evidence — the row existed to flag an upcoming charge,
+the charge went through, and the row is spent. It closes because the event
+completed, not because it was dismissed.** **Of four dated outflows, three are
+resolved; the Capital on Tap draft on 2026-12-11 is two days out.**
+
+### Nothing sent, day five, third corroboration
+
+**Query 3 returned zero — five consecutive days with nothing sent** (12-04 to
+12-09) — **and `SENT` reads 290 threads and 532 messages for the third
+consecutive day.** **Two instruments, three readings, one conclusion, and
+neither is an estimate.** **The Mustang lead is unanswered on day six**; the Ram
+follow-up and the Colbert letter are unsent on day nine.
+
+### The exact instrument, two days on
+
+**Inbox 25,138 → 25,195 → 25,241 threads; unread 22,689 → 22,744 → 22,789.**
+**Respond has stayed 35/28, Pitch 90/77, drafts 54 and sent 290 across all
+three.** **Forty-six more threads in a day, forty-five unread — and the only
+number that moves is the one nobody is acting on.**
+
+### Other mail
+
+**A cold jewellery-collaboration pitch addressed to DD84 by name** — not a lead,
+sender withheld. **Google prompting for reviews on one of the two Business
+Profiles** — the one T-313 measured at 4 website visits — **recorded with the
+caution that `CLAUDE.md` forbids fabricating a review and DD84 has three paying
+customers and no testimonial library** (T-331). **A consumer credit-score
+notice, score withheld, and not the business credit file T-316 records.** **Two
+more card-state notices.**
+
+### Arithmetic
+
+**332 rows, 290 open, 259 past due (89%), 56 Critical and open, 30 Done.** Four
+rows added: **T-329–T-332**; **one closed.** Recounted mechanically: every
+bucket printed, buckets summed against the total, all 332 IDs checked for
+duplicates.
+
+**Past due across the last six runs: 85%, 84%, 86%, 85%, 87%, 89% on counts 228,
+239, 239, 239, 249, 259.** **The count has risen on each of the last three runs
+and the share with it, and nothing has been delivered in any of them.** **Twenty
+packets pending. A-30 gates thirteen rows, A-21 and A-25 twelve each.**
+**Critical and open has held at 56 for three days.**
+
+### Process
+
+**The skeleton was committed mid-run at `f4484f7`** (T-259), and this time the
+reason was not only the research: **the run had already found that a control was
+missing, and committing the finding early was worth more than committing it
+whole.**
+
+**Two edits to `APPROVALS.md` failed before writing anything.** The dated-note
+anchor had been reflowed by prettier, and because the board row and the note
+were written in one script, **the assertion failure left both unwritten** —
+atomic, as intended. **Both were reapplied against an anchor read from the file
+as it then stood.** **The packet body had already been appended by a separate
+command, so for a moment the file held a packet with no board row; the next
+write closed that.** **The finish time was read from the clock and substituted,
+not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0148

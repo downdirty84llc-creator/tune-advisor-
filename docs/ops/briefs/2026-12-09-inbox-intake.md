@@ -1,7 +1,7 @@
 # DD84 inbox and lead intake — 2026-12-09
 
-Run 10:21:00Z–FINISH_PENDING. **Both read from the clock** (T-116). Routine
-fired 10:20:37Z against a weekday 10:20Z schedule.
+Run 10:21:00Z–10:27:59Z. **Both read from the clock** (T-116). Routine fired
+10:20:37Z against a weekday 10:20Z schedule.
 
 **Window: since 2026-12-08T10:21Z** (OL-0145) — **twenty-four hours.**
 
