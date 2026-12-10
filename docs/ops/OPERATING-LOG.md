@@ -17775,4 +17775,115 @@ it.**
 
 ---
 
-## Next entry: OL-0150
+## OL-0150 — 2026-12-10 daily command brief · money arrives in one account and leaves from another
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:32Z** against a 10:50Z
+schedule. **Run 10:50:42Z–10:53:08Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-10-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `a8b4bd7`, clean, no `src/`, **136 tracked files
+against the prompt's 28 — eighty-fifth run reporting the drift.** 336 register
+rows, 20 packets pending.
+
+**Today's intake ran at 10:21Z (OL-0149) and was cited rather than repeated.
+Gmail was not re-read.**
+
+### The finding
+
+**Tomorrow a vendor auto-draft leaves one of DD84's accounts** (T-325, due
+today). **The $500 that arrived on 12-09 — the largest single inflow this month
+— landed in a different account**, as did the "Gas" transfer of 12-07; **the
+12-06 cheque and tomorrow's draft are in the other one.** Account digits
+withheld throughout.
+
+**That is T-290's finding arriving as a dated event** — revenue and outflow in
+different accounts — **and A-25, which asks whose account is the business's, has
+four candidates and twelve rows waiting on it.**
+
+**And the inflow cannot be called revenue.** **The $500 arrived with no memo**,
+where "tune for yukon" and two "Tune" memos were published as revenue and "Gas"
+was withheld as personal. **The discriminator this record has relied on for
+three weeks was simply absent**, so **$500.00 is published as a fact about a
+transfer and sits in no revenue figure.** **One word from the owner decides
+whether this week has revenue in it at all.**
+
+**T-315 asked the identical question about the 12-06 cheque and is two days past
+due. Two unattributable inflows, both unanswered, and the second is the
+larger.**
+
+### Reads
+
+**Google Calendar, live 10:51Z: zero events across 2026-12-10 to 2026-12-17** —
+metadata with no event list, evidence of absence. **Fourteenth consecutive
+reading.**
+
+**Shopify, live 10:51Z: zero orders created since 2026-12-01**, `hasNextPage`
+false. **`run-analytics-query` has now been unavailable for four consecutive
+runs**; the orders resource was read directly through the Admin API again, and
+**the cost is restated rather than dropped: sessions, conversion and
+product-level figures were not read at all.**
+
+**GitHub, live 10:51Z: three open pull requests unchanged** since August and
+September; **zero workflow runs on this branch.** The third repository was again
+deliberately not opened (T-298), **though T-329 concerns the project of that
+name.**
+
+### The money table audits itself
+
+**The credit total from yesterday's purchase is withheld under A-30 while the
+quantity and the unit price are both published**, which means **the arithmetic
+discloses the amount anyway** (T-334, raised this morning). **The brief's table
+says so rather than withholding with a straight face.** **A-30 is now the
+cheapest decision on the board and it got cheaper yesterday: answering it
+releases fourteen rows and discloses nothing that is not already derivable.**
+
+### Arithmetic
+
+**336 rows, 294 open, 263 past due (89%), 57 Critical and open, 30 Done.** **No
+rows added and no statuses changed by this run** — the reads produced nothing
+new.
+
+**Past due has risen on four consecutive runs: 84%, 86%, 85%, 87%, 89%, 89% on
+239, 239, 239, 249, 259, 263.** **Yesterday's correction is carried forward in
+the brief rather than silently inherited**: the series had six shares against
+five counts, and the same count of 239 appears at three different percentages
+because shares and counts diverge when the open total moves.
+
+**Five rows fell due today and four are money** — tomorrow's draft, the "Gas"
+transfer, the business credit scores whose direction is unknown, and the card
+toggling — **plus the per-app trader declaration.**
+
+### Customer position
+
+**Seven days, on a fourth corroboration.** The buyer wrote 2026-12-03, the reply
+has existed since 12-04, `in:sent` has returned zero six days running, and the
+`SENT` label's exact thread count has not moved across four readings.
+
+**Four separate payments now have no job attached: $600, $900 across two, and
+$500.** **That is $2,000 received since 2026-11-30 that this record cannot
+connect to any piece of work**, and **one of those amounts cannot even be called
+revenue.** **$1,049 of priced work still has no invoice**, at +24 and +57 days.
+**T-11 and T-13 stand at +112 and +105**, both Critical, both Blocked, approval
+given in August.
+
+### Quiet or not
+
+**The reads were quiet for a third consecutive day and that is said plainly.**
+**What is not quiet: $500 arrived yesterday and cannot be counted; a draft
+leaves tomorrow from a different account; $2,000 since 2026-11-30 is attached to
+no job; a buyer has waited seven days; and 263 of 294 open rows are past due.**
+**Nothing here is waiting on research.**
+
+### Process
+
+**No skeleton was committed** — three live reads and the register passes, all
+surviving in context across a single write. **No register row was added**, the
+third run in twelve days to add none, **and each time the reason was the same:
+every finding mapped to a row that already existed.** **The finish time was read
+from the clock and substituted, not drafted ahead of it.**
+
+---
+
+## Next entry: OL-0151
