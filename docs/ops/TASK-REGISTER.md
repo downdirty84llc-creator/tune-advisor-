@@ -362,34 +362,38 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-326 | Owner enrolled in a national programme the 12-07 scan set aside on Georgia scope              | ops        | Normal       | **Awaiting Owner**       | Owner | **T-323**                    | 2026-12-11   |
 | T-327 | A card-off reminder: the first notice recording a duration, not a toggle                      | finance    | Normal       | **Awaiting Owner**       | Owner | **T-104**, T-317             | 2026-12-11   |
 | T-328 | +57 inbox threads in a day, +55 unread; triage, drafts and sent all unchanged                 | ops        | Normal       | **In Verification**      | A     | **T-319**, T-254             | 2026-12-11   |
-| T-329 | dd84-ai-tuning database scheduled to pause on dormancy; 1-year revival window, no date        | ops        | **High**     | **Awaiting Owner**       | Owner | **T-298**, T-300             | 2026-12-11   |
+| T-329 | dd84-ai-tuning database PAUSED 2026-12-10; unpause by 2027-12-10 or it cannot be restored     | ops        | **High**     | **Awaiting Owner**       | Owner | **T-298**, T-300             | 2026-12-11   |
 | T-330 | The front-door vendor GitHub App wants wider access; ignoring retains current rights          | compliance | **High**     | **Awaiting Owner**       | Owner | **A-37**, T-309              | 2026-12-11   |
 | T-331 | Google prompts for reviews; 3 customers, no testimonial library, invention disqualifying      | marketing  | Normal       | **Awaiting Owner**       | Owner | **T-313**                    | 2026-12-14   |
 | T-332 | The leak gate lived only in the scratchpad; a container reset took it and it was rebuilt      | ops        | **High**     | **Awaiting Approval**    | Owner | **A-38**                     | 2026-12-11   |
+| T-333 | $500 arrived 12-09 with NO memo; the discriminator is absent, character not established       | finance    | **Critical** | **Awaiting Owner**       | Owner | **T-315**, A-13, A-32        | 2026-12-11   |
+| T-334 | A-30 is defeated by arithmetic: published quantity x published unit price = the amount        | finance    | **High**     | **Awaiting Owner**       | Owner | **A-30**, T-94, T-36         | 2026-12-14   |
+| T-335 | A card is over its limit — the second event in thirteen days; shape only                      | finance    | Normal       | **Awaiting Owner**       | Owner | **T-258**, A-19              | 2026-12-14   |
+| T-336 | Merry Market: 20 products approved, Low store quality, no performance figure at all           | marketing  | Normal       | **Awaiting Owner**       | Owner | **T-299**                    | 2026-12-15   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
 Counts: **30 Done** · **10 No Action** · **2 Accepted Risk** · 36 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **185 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **332 tasks.** Recounted mechanically with
+Verification · 4 In Progress · **17 Awaiting Approval** · **189 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **336 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-09** (**T-329–T-332 added by the
-inbox intake**; **T-302 closed No Action** on the autopay's own payment
-confirmation, which answers the "unknown" OL-0146 recorded). **185 of the 332
-rows are Awaiting Owner**, **259 of the 290 open rows are past due**, and
-**fifty-six rows are Critical and open.** **Twenty approval packets pending —
-A-38 is the first raised about the session's own controls rather than about the
-business.** **By status 209 of the 290 open rows wait on a decision — but only
-61 name a packet that is still pending, and 205 name none.** **Of the 56
-Critical open rows, 39 name no pending packet and 19 of those read "A to
-report".** **This figure counts pending packets only; counting answered ones too
-overstated it by ten on 2026-11-25 — see T-257.** **Past due: 85%, 84%, 86%,
-85%, 87%, 89% across the last six runs, counts 228, 239, 239, 239, 249, 259. The
-count has risen on each of the last three runs and the share with it; nothing
-has been delivered in any of them.** **A-30 gates thirteen rows, A-21 and A-25
-twelve each. Critical and open has held at 56 for three days.**
+and IDs checked for duplicates — last **2026-12-10** (**T-333–T-336 added by the
+inbox intake**, and **T-329 updated in place** because its warning became the
+event: the database is paused and the deadline now has a date). **189 of the 336
+rows are Awaiting Owner**, **263 of the 294 open rows are past due**, and
+**fifty-seven rows are Critical and open.** **Twenty approval packets pending.**
+**By status 213 of the 294 open rows wait on a decision — but only 63 name a
+packet that is still pending, and 206 name none.** **Of the 57 Critical open
+rows, 39 name no pending packet and 19 of those read "A to report".** **This
+figure counts pending packets only; counting answered ones too overstated it by
+ten on 2026-11-25 — see T-257.** **Past due: 84%, 86%, 85%, 87%, 89%, 89% across
+the last six runs, counts 239, 239, 239, 249, 259, 263 — six shares, six counts,
+checked against each other because they diverge when the open total moves. The
+count has risen on four consecutive runs.** **A-30 now gates fourteen rows and
+T-334 records that its protection has already lapsed to arithmetic; A-21 and
+A-25 twelve each. Critical and open rose 56 to 57 after holding three days.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

@@ -17629,4 +17629,150 @@ clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0149
+## OL-0149 — 2026-12-10 inbox and lead intake · $500 with no memo, and A-30 defeated by arithmetic
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:30Z** against a 10:20Z
+schedule. **Run 10:20:48Z–10:25:53Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-10-inbox-intake.md`.** **Nothing was sent,
+forwarded or replied to. No label applied, no thread moved, no mail state
+changed. No link followed, no attachment downloaded. No Supabase tool was
+called.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `e76cede`, clean, no `src/`, **135 tracked files
+against the prompt's 28 — eighty-fourth run reporting the drift.** 332 register
+rows, 20 packets pending. **The gate and counterparty list rebuilt yesterday
+were present and were used.**
+
+**Window** since 2026-12-09T10:21Z (OL-0147) — **twenty-four hours.** **Six
+queries run and all six reported. 31 threads reviewed from metadata, 5 read in
+full. 7 actionable, no new lead, no draft prepared.**
+
+### The finding: $500 with the discriminator missing
+
+**A person-to-person transfer of $500.00 arrived 2026-12-09T23:34Z and it has no
+memo.** Payer withheld (§5, A-17); account digits and confirmation code
+withheld.
+
+**That empty field is the finding, because the memo has carried this record's
+entire revenue test for three weeks:** "tune for yukon" and two "Tune" memos
+were **published as revenue** under A-13; **"Gas" on 12-07 was withheld as
+personal**; **this one says nothing.**
+
+**So the amount is published as a fact about a transfer and is deliberately not
+added to any revenue figure**, because nothing establishes that it is one.
+**Unknown is not zero and unknown is not revenue either.** **$500 sits between
+the $350 and $550 this business has actually charged, which makes it plausible
+and still unestablished.**
+
+**One attribution hint that publishes nothing: the payer's surname matches a
+counterparty already withheld elsewhere in this record.** **Whether they are the
+same person or related is not established; the owner can see both names at
+once.**
+
+**This is the second unattributable inflow in four days, and T-315 asked the
+identical question about the 12-06 cheque and is two days past due. T-333.**
+
+### A self-audit: A-30 has already lapsed to arithmetic
+
+**Two tooling credits were bought 2026-12-09.** Serial number, card digits and
+the receipt's billing name, street address and telephone all withheld (§5).
+
+**A-30 is pending and every brief has cited it as the reason vendor outflow
+amounts are withheld. But this record publishes the unit price — $49.99, on
+T-94, since 2026-10-26 — and it publishes the quantities: 8 on 12-02, 2
+yesterday.** **Quantity times a published unit price is the withheld amount.**
+**A-30's protection has been defeated by arithmetic, in these pages, for a
+week.**
+
+**Today's quantity is published anyway, and the reasoning is recorded rather
+than left implicit:** nothing is gained by withholding a total while publishing
+the quantity, and **the margin input T-36 needs is worth more than a protection
+that no longer protects.** **The owner has two coherent answers to A-30 and
+T-334 gives the fact needed to pick one** — publish these amounts, or withhold
+the quantities too and accept that margin stays uncomputable. **No second packet
+was raised: A-30 is the packet this belongs to.**
+
+**Twelve credits since 2026-11-30.**
+
+### The warning became the event in twenty-five hours
+
+**`dd84-ai-tuning` is paused** as of **2026-12-10T08:15:28Z.** **Yesterday's
+notice said "scheduled… in the near future" and gave no date; T-329 recorded
+that no deadline was established.**
+
+**What is now established: the project is paused, it can be unpaused from the
+dashboard within one year, and after that it cannot be restored though the data
+remains downloadable. The deadline has a date — 2027-12-10.**
+
+**T-329 was updated in place rather than superseded by a new row**, because
+**2026-12-07 is the worked example of what it costs to carry one event in two
+rows** (T-286 and T-309). **No Supabase tool was called and the pause was not
+verified in the dashboard** — the mail body is the whole basis and the brief
+says so.
+
+### Two more, with their limits
+
+**A card is over its limit** (2026-12-09T11:32Z) — **the second such event in
+thirteen days**, after T-258 on 11-26, where the issuer approved the charge
+anyway. **Issuer and every figure withheld** (T-256, A-19). **T-335.**
+
+**The dropship storefront's November report gives 20 approved products, a store
+quality scorecard of "Low" — the lowest of five bands — and no traffic or sales
+figure anywhere in it.** **That third line is reported as an absence, not a
+zero**, and this run refused to convert one into the other. **Against it: the
+tuning ladder, the thing that actually earns, exists in `ventures.md` and in no
+channel at all** (OL-0103). **T-336.**
+
+### Nothing sent, day six, fourth corroboration
+
+**Query 3 returned zero — six consecutive days** (12-04 to 12-10) — **and `SENT`
+reads 290 threads and 532 messages for the fourth consecutive day.** **Two
+instruments, four readings, neither an estimate.** **The Mustang lead is
+unanswered on day seven**; the Ram follow-up and the Colbert letter are unsent
+on day ten.
+
+### The exact instrument, three days on
+
+**Inbox 25,138 → 25,195 → 25,241 → 25,305 threads; unread 22,689 → 22,744 →
+22,789 → 22,853.** **Sixty-four more threads in a day and sixty-four more unread
+— every one of them.** **Respond has held at 35/28, Pitch at 90/77, drafts at 54
+and sent at 290 across all four days.** **Four rows of that table are flat and
+the only moving numbers are the ones nobody is acting on.**
+
+### The queries are not interchangeable
+
+**Query 6 covered the window for a third consecutive run** — 31 of 31 on a page
+of 50, a non-full page (T-254) — **and carried everything that mattered today.**
+**Query 2 returned one thread and it was marketing**, where on 12-09 two of its
+three hits were the day's biggest findings. **Which query earns its place
+changes by the day, and that is worth recording rather than averaging away.**
+
+### Arithmetic
+
+**336 rows, 294 open, 263 past due (89%), 57 Critical and open, 30 Done.** Four
+rows added: **T-333–T-336**; **T-329 updated in place.** Recounted mechanically:
+every bucket printed, buckets summed against the total, all 336 IDs checked for
+duplicates.
+
+**The past-due series was corrected while being extended.** It had been written
+with **six shares against five counts**; it now reads **84%, 86%, 85%, 87%, 89%,
+89% on 239, 239, 239, 249, 259, 263**, with a note that shares and counts
+diverge when the open total moves — which is why the same 239 appears at three
+different percentages. **The count has risen on four consecutive runs.**
+
+**A-30 gates fourteen rows; A-21 and A-25 twelve each. Critical and open rose 56
+to 57 after holding three days.**
+
+### Process
+
+**The skeleton was committed mid-run at `ed979dd`** (T-259) — five full thread
+reads by then. **No packet was raised and no draft prepared**, both deliberate:
+A-30 already asks the question §3 runs into, and the draft that matters has
+existed since 2026-12-04 and **has now waited six days for approval to send.**
+**The finish time was read from the clock and substituted, not drafted ahead of
+it.**
+
+---
+
+## Next entry: OL-0150
