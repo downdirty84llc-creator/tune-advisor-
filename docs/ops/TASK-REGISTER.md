@@ -377,35 +377,35 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-341 | Preview messageCount is not a count: 1 reported for threads holding four and three            | ops        | Normal       | In Verification          | Agent | **T-254**, T-44              | 2026-12-14   |
 | T-342 | Credit score improved per a card issuer; figure withheld, bears on SBA 504                    | finance    | Normal       | **Awaiting Owner**       | Owner | **A-19**, T-256              | 2026-12-15   |
 | T-343 | A brokerage trade confirmation issued - money moved, no amount in the message                 | finance    | Normal       | **Awaiting Owner**       | Owner | **A-19**, T-256              | 2026-12-15   |
+| T-344 | Shopify has ONE lifetime order (EXACT), 2026-10-23; 50 days on, 20 products approved          | sales      | **High**     | **Awaiting Owner**       | Owner | **A-37**, T-299, T-336       | 2026-12-14   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
 Counts: **30 Done** · **10 No Action** · **2 Accepted Risk** · 37 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **195 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **343 tasks.** Recounted mechanically with
+Verification · 4 In Progress · **17 Awaiting Approval** · **196 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **344 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-11** (**T-337–T-343 added by the
-inbox intake**, two of them due the same day they were created, which has not
-happened before in this register). **195 of the 343 rows are Awaiting Owner**,
-**268 of the 301 open rows are past due**, and **fifty-nine rows are Critical
-and open.** **Twenty approval packets pending**, counted from the board rather
-than carried forward. **By status 219 of the 301 open rows wait on a decision —
-but only 65 name a packet that is still pending, and 208 name none.** **Of the
-59 Critical open rows, 40 name no pending packet and 19 of those read "A to
-report".** **This figure counts pending packets only; counting answered ones too
-overstated it by ten on 2026-11-25 — see T-257.** **Past due: 86%, 85%, 87%,
-89%, 89%, 89% across the last six runs, counts 239, 239, 249, 259, 263, 268 —
-six shares, six counts, checked against each other because they diverge when the
-open total moves. The count has risen on four consecutive runs. The share has
-now read 89% three runs running while the count climbed 259 to 268, which is the
-open total growing at the same rate the backlog ages — a plateau in the share is
-not a plateau in the problem.** **A-30 still gates fourteen rows and T-334
-records that its protection has already lapsed to arithmetic; A-21 and A-25
-twelve each. A-19 rose seven to ten and A-32 five to seven, both from today's
-intake, and two of A-32's seven are due today. Critical and open rose 57
-to 59.**
+and IDs checked for duplicates — last **2026-12-11** (**T-344 added by the daily
+brief**, after **T-337–T-343 from the intake the same morning**). **196 of the
+344 rows are Awaiting Owner**, **268 of the 302 open rows are past due**, and
+**fifty-nine rows are Critical and open.** **Twenty approval packets pending**,
+counted from the board rather than carried forward. **By status 220 of the 302
+open rows wait on a decision — but only 66 name a packet that is still pending,
+and 208 name none.** **Of the 59 Critical open rows, 40 name no pending packet
+and 19 of those read "A to report".** **This figure counts pending packets only;
+counting answered ones too overstated it by ten on 2026-11-25 — see T-257.**
+**Past due: 85%, 87%, 89%, 89%, 89%, 89% across the last six runs, counts 239,
+249, 259, 263, 268, 268 — six shares, six counts, checked against each other
+because they diverge when the open total moves. The count held flat this run for
+the first time in five, which broke a run of four consecutive rises, and the
+share has now read 89% four runs running; 268 of 302 is 88.74% and is rounded,
+not asserted.** **A-30 still gates fourteen rows and T-334 records that its
+protection has already lapsed to arithmetic; A-21 and A-25 twelve each, A-19
+ten, A-32 seven with two of them due today. A-37 rose to four because the
+storefront's lifetime order count is now evidence for it. Critical and open held
+at 59.**
 
 **T-206 is the best-qualified enquiry this record has ever carried, and it is
 sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3

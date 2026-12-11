@@ -18079,4 +18079,115 @@ one outcome that tells you it would have caught the real thing.
 
 ---
 
-## Next entry: OL-0152
+## OL-0152 — 2026-12-11 daily command brief · the storefront has produced one order in its lifetime
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:29Z** against a 10:50Z
+schedule. **Run 10:50:45Z–10:55:01Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-11-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `4a78d98`, clean, no `src/`, **138 tracked files
+against the prompt's 28 — eighty-seventh run reporting the drift**, and the
+count rose by one because this morning's intake added a file.
+
+**Today's intake ran at 10:20Z (OL-0151) and was cited rather than repeated.
+Gmail was not re-read.** The calendar and Shopify were read fresh.
+
+### The finding
+
+**Shopify reports `ordersCount` as EXACT and the value is one.** One order in
+the store's entire lifetime: #1001, 2026-10-23, $550, paid. **Fifty days have
+passed since.** Zero orders created since 2026-12-01.
+
+The record has published Shopify's daily zeroes for weeks. **What it had never
+established is the lifetime total**, and the API gives it as exact rather than
+approximate, which makes it a measurement rather than an impression. **It lands
+against two open rows**: 20 products approved on the dropship store with a "Low"
+quality rating and no traffic figure at all (T-299, T-336), and **the front door
+scheduled off 2026-12-28** (T-309, A-37). **A-37's gate rose to four rows on the
+strength of it** — the keep-or-drop decision now has a number behind it instead
+of a preference. T-344.
+
+### A contradiction checked and found not to exist
+
+**An empty December order list sat beside December quantities already in this
+record — 8 on 12-02 and 2 on 12-09 — and that looked like a conflict worth
+stopping for.** It is not one. **T-94's credits at $49.99 are tooling DD84 buys,
+not products it sells**, and the 12-02 entry already recorded Shopify at zero on
+the same day. **The apparent conflict was in this run's reading, not in the
+record.**
+
+**It is reported anyway, because the check was right and the result is worth
+knowing.** The cost of verifying was two queries; the cost of publishing a
+contradiction that did not exist would have been a correction tomorrow and a
+reader's confidence today. **A widened query is how an empty result gets told
+apart from a wrong question**, and the first query alone could not do it: an
+empty connection is also what a wrong store or a wrong resource returns.
+
+### The day
+
+**The calendar holds nothing for 11–12 December — a sixteenth consecutive empty
+reading**, taken live at 10:50Z and so **a second confirmation 25 minutes after
+the intake's**, not a stale one. **The only commitment today is the rental
+pick-up at 15:30 local, 20:30Z, and it is on no calendar.**
+
+**Twelve rows fall due today and three are Critical** — the unattributed $500
+(T-333), the seven card toggles (T-337) and the rental's unestablished character
+(T-338). **Nothing falls due tomorrow.**
+
+**T-327 was read next to T-337 and the pairing is the point**: T-327 recorded a
+card-off notice carrying a **duration** rather than a toggle, before yesterday's
+seven. **The card has a history in this record, not an incident**, and the two
+rows should be answered together rather than separately.
+
+### What is not agent work, said plainly
+
+**T-11 at +113 days and T-13 at +106 are the oldest Critical rows and neither is
+agent work.** A-05 (Class E+F) and A-06 (Class G) were **both approved in
+August**; both rows are Blocked on an action only the owner can take — Stripe
+access this session does not have, and engaging outside counsel, which is spend.
+**The routine asks that an owner action not be re-reported as agent work, and
+these two are the clearest case on the board.**
+
+**All three of today's priorities are the owner's**: confirm the card before
+20:30Z, decide business or personal today, and send the eight-day-old Mustang
+reply that is already drafted. **The third is the only one of the three that
+creates revenue rather than protecting it, and it needs a click rather than a
+decision.**
+
+### Not available this run
+
+**Stripe has no MCP server, PayPal needs the owner's re-authorisation, and no
+bank or card-control connector exists**, so **the card's current state could not
+be confirmed — only the last alert it sent.** **`run-analytics-query` was absent
+for the fifth consecutive run**, so orders were read from the Admin API's own
+`orders` and `ordersCount` instead; **sessions, conversion and product-level
+figures were therefore not read, and no total in the brief spans a system that
+could not be read.**
+
+### Register
+
+**344 rows, 302 open, 268 past due (89%), 59 Critical and open, 30 Done.**
+**T-344 added.**
+
+**Past due: 85%, 87%, 89%, 89%, 89%, 89% on 239, 249, 259, 263, 268, 268.**
+**The count held flat for the first time in five runs, breaking a run of four
+consecutive rises** — because T-344 is due 2026-12-14 and so raised the open
+total without raising the past-due count. **268 of 302 is 88.74% and the 89% is
+rounded, not asserted.**
+
+### Process
+
+**No skeleton was committed** — three live reads and the register passes, all
+surviving in context through a single write. **The finish time was read from the
+clock and substituted.** **The owner-column lesson from OL-0151 held**: T-344
+was written with `Owner`, the register's own vocabulary, the column stayed seven
+wide and the register's diff stayed small instead of re-padding 344 rows. **The
+title assertion fired before anything was written** — T-344's first title was
+one character over the column — **so the check cost a retry rather than a
+malformed table.**
+
+---
+
+## Next entry: OL-0153
