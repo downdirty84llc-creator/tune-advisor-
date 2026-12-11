@@ -18190,4 +18190,193 @@ malformed table.**
 
 ---
 
-## Next entry: OL-0153
+## OL-0153 — 2026-12-11 weekly cash and revenue review · money arriving into cards that cannot be used
+
+**Routine** `/dd84-cash-review`, Class A, **fired 11:10:31Z** against an 11:10Z
+schedule. **Run 11:10:51Z–11:37:33Z, both read from the clock** (T-116).
+
+**Review: `docs/ops/briefs/2026-12-11-cash-review.md`.** **Period: the seven
+days ending at the run timestamp, 2026-12-04T11:10Z to 2026-12-11T11:10Z.** **No
+money was moved. No write tool was called on any payment system.** Nothing
+written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `24bfacb`, clean, no `src/`, **139 tracked files
+against the prompt's 28 — eighty-eighth run reporting the drift.**
+
+**Systems reached:** Shopify Admin API (orders, products), Gmail, the operating
+record. **Not reached:** Stripe (no MCP server), PayPal (**sign-in refused**),
+**Shopify Balance** (**access denied — token lacks `read_shopify_payments`**),
+bank and card issuer (no connector), Supermetrics (not authorised). **Four of
+five money locations unread, so no cross-system total is stated and none is
+estimated.**
+
+### Interrupted, and the skeleton rule earned its keep
+
+**The worker restarted about fifteen minutes into the run.** The checkout was
+re-verified unchanged afterwards at **11:27:01Z**. **The review was then
+committed as a skeleton at `122a51a` before the remaining reads**, because the
+Shopify catalogue read was real research and a second restart would have
+destroyed it (T-259, OL-0050). **The skeleton's pending sections were marked
+pending rather than left looking complete.**
+
+### The finding
+
+**The shape of this week is money arriving into cards that cannot be used.**
+
+**The 12-04 alert is titled "Your debit card was declined — here's why" and its
+body says "Your card's turned off."** The decline was **the off state, not want
+of funds**, and the bank says so in its own words. The transaction's merchant
+descriptor was the owner's own name at a peer-payment service, so **a
+self-transfer rather than a business expense.**
+
+**That card is a different card from the one toggled seven times on 12-10.** So
+**two separate debit cards have been in the off state during this period**, and
+T-327 already recorded an earlier card-off notice carrying a _duration_. **The
+off state has already cost at least one declined transaction, and a rental desk
+needs a working card at 20:30Z today.** T-347, Critical, due today.
+
+Meanwhile money arrived: **a cheque credited 12-07 and a Zelle transfer received
+12-09.** **Neither carries a memo and neither is in any revenue figure.**
+Earlier inflows in this record did carry memos, so **the memo is sender-supplied
+and these two senders supplied none** — a fact about how DD84 gets paid, not a
+gap in the reading.
+
+### A correction the cash review was the right place to make
+
+**The cheque's amount had never been read.** T-315 has tracked it since 12-07
+with no amount, because no run had opened the alert. **It is $200.00.**
+
+**So the unattributed total since 2026-11-30 is $2,200, not $2,000.** This
+morning's intake and OL-0150 both say $2,000; **that was right when written and
+is now superseded**, because the cheque was a known inflow of unknown size and
+is now a known inflow of known size. T-348.
+
+### The storefront, measured for the first time
+
+**`ordersCount` reports EXACT = 1 — one order in the store's lifetime**, #1001
+of 2026-10-23, **$550**, paid, **49 days ago**, against **103 products** in the
+catalogue and **zero orders since 2026-12-01**.
+
+**A monthly fulfilment subscription supports it**, renewed 2026-12-04 inside the
+period and **non-refundable**, next charge **2027-01-04**. **A-39 was raised to
+decide it before that date** — and the packet says plainly that it joins a queue
+of twenty, because **the constraint on this business is not the absence of
+packets but the absence of answers to them.** The only reason to raise a
+twenty-first is the hard date. T-345.
+
+**A-21's hold does not reach the catalogue prices and the review says why:**
+A-21 covers quoting the two delivered jobs (T-37, T-64, T-84, T-107), while
+these are public storefront listings. **The distinction was verified against the
+board rather than assumed.**
+
+### What A-30 cost this document
+
+**Every outflow amount in the review is withheld under A-30, which is pending —
+so the review cannot state what DD84 spends, and therefore cannot compute a
+single margin.** All four margin rows are marked incomplete with their missing
+inputs named: **no labour rate exists anywhere in this record**, parts and
+supplier costs are unrecorded, and vendor amounts are gated.
+
+**The record is already inconsistent about this.** T-94 publishes a vendor
+outflow in full while these are withheld. **The withholding was maintained
+because a pending packet is a rule, not a preference** — but the review states
+that the rule is now producing a worse document than either of its possible
+answers would, and **A-30's gate rose from fourteen rows to sixteen as a direct
+result of this run.**
+
+### No receivables, and that is the bad news
+
+**DD84 has $0.00 of invoiced receivables** — and **$1,049 of priced work that
+has never been invoiced** ($699 on T-185, $350 on T-221). **An uninvoiced amount
+cannot age, be chased, be sent to collections or be financed**, and a lender
+assessing SBA 504 sees neither the revenue nor the receivable. **The $1,049 is
+invisible rather than overdue, which is the worse of the two positions.**
+
+**Every pipeline row is unweighted.** Not one carries a deposit paid or a date
+booked, the only two bases this routine accepts. **A pipeline in which nothing
+has a basis is a list, not a forecast, and it is reported as a list** — the more
+so because T-111 records three prices for one job class inside three days.
+
+### The baseline, re-verified as the 30-day rule requires
+
+| `ventures.md`, August    | Live, 2026-12-11      | Status                        |
+| ------------------------ | --------------------- | ----------------------------- |
+| **0 Shopify orders**     | **1, EXACT**          | **Superseded**                |
+| All-time $3,507.86       | **Not re-verifiable** | Stripe and PayPal unreachable |
+| 10 invoices, 3 customers | **Not re-verifiable** | Same                          |
+| Last payment 2025-09-12  | **Not re-verifiable** | Same                          |
+
+**One line corrected, three unverifiable from this session at all.** They are
+reported as stale-and-unverified rather than carried forward as current.
+**`ventures.md` was not edited** — correcting a verified-baseline file is a
+separate act from reporting that it is stale, and this routine writes briefs.
+T-349. Per the 2026-08-07 decision the ten invoices were not chased and no gap
+in their numbering was raised; per 2026-09-16 the Ledger appears nowhere in the
+figures.
+
+### Register
+
+**349 rows, 307 open, 268 past due (87%), 60 Critical and open, 30 Done.**
+**T-345–T-349 added**, and **A-39 raised, taking the board to 39 rows and 39
+packets with 21 pending.**
+
+**Past due: 87%, 89%, 89%, 89%, 89%, 87% on 249, 259, 263, 268, 268, 268.**
+**The count has held at 268 for three consecutive runs while the share read 89%,
+89% and then 87% — the same count at two different percentages, which is the
+whole reason both are published.** **The share fell today without one overdue
+item being resolved**: five new rows carrying future due dates raised the
+denominator. **268 of 307 is 87.3% and the 87% is rounded, not asserted.**
+
+### Process
+
+**A T-116 violation was caught in this run and is recorded rather than quietly
+fixed.** The review was written with a finish time of **11:41:07Z already in the
+file** — a plausible-looking figure, drafted ahead of the clock. **The clock
+then read 11:35:12Z**, six minutes earlier. **The written figure was in the
+future at the moment it was written**, which is exactly what T-116 was raised
+about, and the file now carries the read value with a note that it was
+substituted rather than drafted. **The lesson is narrower than "read the clock":
+the error was writing the field at all before there was a value to put in it.**
+
+**Two read finish times therefore appear in this run and they are not a
+contradiction.** The review carries **11:35:12Z**, read when that file was
+written, as its routine requires; this entry's range ends at **11:37:33Z**, read
+when this entry was written two minutes later. **Both were read. Neither was
+reconciled to the other, because reconciling them would mean changing one to a
+value nobody read.**
+
+**One ID collision was caught before the commit.** The review's first draft used
+**T-346 for two different findings** — the unreadable Shopify Balance account
+and the stale baseline file. **Reassigned to T-346 and T-349**, and the brief's
+reference was corrected with it. **Two width assertions fired before anything
+was written**, one on a register title and one on the A-39 board row, each
+costing a retry rather than a malformed table. **The owner-column lesson from
+OL-0151 held for a second day: the column stayed seven wide.**
+
+**A third leak-gate pattern was tightened, and this one found a hole that
+matters.** The gate flagged a packet reference as a street address — a number
+followed by two words, a shape this record writes constantly — so the pattern
+now refuses a number that is part of a task or packet reference. **Then the
+regression found two pre-existing holes in the same pattern, and the first is
+serious: it required a street name of exactly one word, so a two-word street
+name had never matched at all.** **That is the shape of the rental desk's
+address this morning's intake withheld by judgement** — meaning **the judgement
+protected it and the gate would not have.** The second hole was an apostrophe
+breaking the word class, so a name of the O'Connor form never matched either;
+**that exact shape appeared in a vendor notice read during this very run.** Both
+are fixed and proved: **eleven address shapes that must hit all hit, sixteen
+record-shaped strings that must stay clean all stayed clean**, and the gate then
+passed the real diff at 541 added lines with its sentinel absent.
+
+**Three patterns have now been corrected in one day, and five of the holes found
+were pre-existing rather than introduced.** **The gate rebuilt on 2026-12-09
+(T-332, A-38) is an approximation of the original and is still being
+discovered** — which is the argument A-38 makes for keeping it somewhere
+durable. The conclusion is not that the control is unreliable but that **a
+control is only as good as the last time someone tried to defeat it, and until
+today nobody had tried this one against an address with a two-word street
+name.**
+
+---
+
+## Next entry: OL-0154

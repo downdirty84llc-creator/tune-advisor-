@@ -64,6 +64,7 @@ and actual result.
 | A-36 | DD84 policy on deceleration-report tuning on catless cars?                  | G     | **Pending**                         | T-304, T-305, A-21                 |
 | A-37 | The front door is scheduled off 2026-12-28 — keep it, and on what card?     | E     | **Pending**                         | T-309, T-310, T-103, A-30          |
 | A-38 | Where should the leak gate live? Publishing it here is a disclosure         | B     | **Pending**                         | T-332, A-13, T-256                 |
+| A-39 | A monthly fulfilment subscription, one lifetime order. Keep it past 01-04?  | E     | **Pending**                         | T-345, A-30, T-299, T-336          |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -4068,6 +4069,79 @@ the repository alone**, rebuilds it, smoke-tests it, and says so in its brief;
 repository's history.**
 
 **APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+## A-39 — A monthly fulfilment subscription supports a store with one order in its lifetime. Keep it?
+
+**Raised** 2026-12-11 by `/dd84-cash-review` · **Class E** · **Pending** ·
+Links: T-345, A-30, T-299, T-336
+
+**Decision requested** — Whether to keep paying the print-on-demand fulfilment
+platform's premium plan past **2027-01-04**, its next renewal date, or cancel it
+before then.
+
+**Business objective** — To stop a recurring outflow from renewing by default
+against a storefront that has produced one order in its lifetime, while not
+cancelling the thing that makes 103 products sellable the week before someone
+decides to sell them.
+
+**Source and context** — The renewal receipt arrived **2026-12-04**, inside this
+review's period, confirming the plan renewed for the following month and that
+**the fee is non-refundable**. The Admin API, read live at 11:11Z and 11:28Z on
+2026-12-11, reports **`ordersCount` EXACT = 1** for the store's entire lifetime:
+order #1001 of 2026-10-23, **$550**, paid, **49 days ago**, with **zero orders
+since 2026-12-01** and **103 products** in the catalogue. The amount of the fee
+is **withheld here under A-30**, which is pending; it is in thread
+`1a241439cf6e44a0`, read 11:34Z.
+
+**Recommended plan** — **Cancel before 2027-01-04**, and re-subscribe at the
+point someone is actually ready to drive traffic at the catalogue. The plan's
+value is a discount on product costs and it only pays for itself on volume;
+there has been no volume for 49 days. **Cancelling is reversible — this is the
+rare outflow decision that can be unwound by re-subscribing**, which is the main
+reason to prefer it.
+
+**Alternatives considered**
+
+1. **Keep it and market the store.** Defensible only if someone commits to the
+   marketing. T-336 records 20 approved products at **"Low" store quality with
+   no traffic figure at all**, and T-313's one front-of-funnel measurement found
+   153 profile views producing 4 website visits in a month. **Nothing in the
+   record suggests traffic is about to arrive.**
+2. **Keep it and decide in January.** This is what default renewal does, and it
+   costs another month's fee to learn nothing new.
+3. **Cancel the storefront entirely**, not just the plan. **Not recommended and
+   not what this packet asks** — the catalogue and the one paid order are
+   assets, and A-37 is already deciding the front door's fate separately.
+
+**Cost and cash impact** — The monthly fee, withheld under A-30, recurring
+indefinitely until cancelled. Against it: **$550 of lifetime storefront revenue
+and $0 in this period.** **No margin can be computed** because supplier costs
+are unrecorded and A-30 withholds the outflow side — so this packet cannot state
+a payback period, and does not pretend to.
+
+**Risks and safeguards** — Cancelling raises per-item product costs, so any
+future order is less profitable; the safeguard is that there is no order flow to
+make less profitable, and re-subscribing restores the discount. Cancelling may
+also remove features the 103 listings depend on — **this run did not verify
+whether the listings survive a downgrade**, and that should be checked before
+cancelling rather than assumed.
+
+**Systems affected** — The fulfilment platform account and, possibly, the
+storefront's product listings. No customer-facing change, no price change.
+
+**Customer/public impact** — **None established.** No customer has ordered from
+the store in 49 days.
+
+**Success test** — The plan is either cancelled before 2027-01-04 with the
+listings verified intact, or kept with a named person and a date for the
+marketing that justifies it. **Either answer is a result. A fourth default
+renewal is not.**
+
+**Decision:** APPROVE / APPROVE WITH CHANGES / DEFER / REJECT
 
 **Response:** _awaiting owner_
 
