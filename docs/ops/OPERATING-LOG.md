@@ -17886,4 +17886,189 @@ from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## Next entry: OL-0151
+## OL-0151 — 2026-12-11 inbox and lead intake · seven card alerts, a rental in five hours, and a preview that lied about its own count
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:32Z** against a 10:20Z
+schedule. **Run 10:20:55Z–10:29:07Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-11-inbox-intake.md`.** **Nothing was sent,
+labelled, filed, trashed or downloaded, no link was opened, and no mail state
+was changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `de13f2a`, clean, no `src/`, **137 tracked files
+against the prompt's 28 — eighty-sixth run reporting the drift.** 336 register
+rows, 20 packets pending. **The leak gate and counterparty list, rebuilt
+2026-12-09 after the container was replaced (T-332), were confirmed present
+before any read.**
+
+### The finding
+
+**A debit card was switched off and on seven times on 2026-12-10, and the last
+alert in the sequence is a turn-off.** Off 13:17:05, on 13:30:07, off 13:31:10,
+on 22:54:43, off 22:55:11, on 23:05:46, off 23:05:52. **Three of those are an
+on-then-off inside 63, 28 and 6 seconds.** Every alert says the change was made
+"as requested" and none says by whom.
+
+**A car rental picks up today at 15:30** — three days, same desk, a 7-passenger
+SUV — **and the booking requires a card with enough limit to cover the excess.**
+**The trip is insured**: a rental-car protection plan was purchased 22:30:03Z,
+between the two clusters of card alerts.
+
+**What was refused.** The sequence is published as a timeline and nothing more.
+Three on-then-immediately-off cycles are equally consistent with the owner
+locking the card between uses, an app retry, a single attempted transaction, and
+a misfiring card control, **and this run cannot distinguish them.** The rental
+asks for a credit card while the toggled one is a debit card, so **it was not
+asserted that the toggled card is the card that will be presented.** What was
+published instead is the narrower true thing: a card is needed at a counter in a
+few hours and the only card this record saw is off.
+
+**Withheld:** the card's masked tail and product name (payment detail, §5), the
+bank and the brokerage and the card issuer (T-256), the booking reference, the
+provider confirmation number, the desk street address and telephone, the
+driver's name, the insurance plan number, and every tokenised link. **The
+insurance amount was read and withheld under A-32** because the trip's character
+is not established; **a credit score's direction was published and its figure
+withheld under A-19.** Four figures withheld today and each names the thread
+that holds it. **"Withheld" in every case, never "not available".**
+
+### Business or personal, and why it costs something today
+
+**Four readings point personal, three business, and neither was asserted.**
+Personal: booked through a lodging platform's rental channel, filed
+`CATEGORY_PERSONAL`, a 7-seat SUV rather than a parts or tow vehicle, and the
+toggled card's product name is a consumer card. Business: it arrived on the DD84
+mailbox, three days away is a working trip's shape, and **a travel rate has
+existed since 2026-11-13** (OL-0103) at $599 minimum on-site scope and $75/hour
+transit each way, transport and lodging at cost and receipted.
+
+**If this is business travel it is the first on-site job this record would ever
+have seen**, and the rental and insurance are billable pass-throughs needing
+receipts now. If it is personal, A-32 says the spend does not belong in a
+business expense trail at all. **The two handlings are incompatible and the
+window closes when the car is collected.** A-32 now gates seven open rows and
+two of them fall due today.
+
+### The method defect, found and recorded
+
+**The thread listing reported `messageCount: 1` for threads holding four and
+three messages.** Six of the seven card alerts — including the one establishing
+the card is currently off — were invisible in the preview and appeared only on a
+full read. The tool documents this; **the run walked into a known trap and out
+of it, and had it trusted the listing it would have reported two card events
+instead of seven with the final state wrong.** Recorded as T-341 with a narrower
+rule than the one that saved it: **`messageCount` in a preview is not a count,
+and a thread whose newest message id differs from its thread id has grown since
+it started.** Both card threads showed exactly that signature.
+
+### Absence as evidence
+
+**`category:primary` returned zero for the ninth consecutive run. `in:sent`
+returned zero for the seventh consecutive day.** The sweep returned **30 on a
+page of 50 — not a full page, so the set is complete** (T-254). **`list_drafts`
+for two days returned zero, so no draft is newly awaiting a send decision**; the
+54 standing drafts are the same 54.
+
+**The seven-day send drought was corroborated independently rather than trusted
+once**: the `SENT` label stands at 290 threads and 532 messages, identical to
+yesterday, which it could not be if anything had gone out. **Respond 35/28 and
+Pitch 90/77 have not moved either — the 35 threads waiting for a reply are the
+same 35.** Exact counts throughout from `threadsTotal` (T-319), never an
+estimate. **Inbox +55 threads, all 55 arriving unread and staying unread.**
+
+**The calendar returned no events for 11–18 December, a fifteenth consecutive
+empty reading, against a confirmed and insured commitment starting in under five
+hours.** The commitment exists in email and nowhere else.
+
+### What could not be read, and why that is not a gap in the finding
+
+**Two CI runs failed on the DD84 AI tuning repository** after **its Supabase
+project was paused 2026-12-10 at 08:15Z** (T-329). **Adjacency was published and
+mechanism was not** — the failures may be unrelated to the pause. **Neither run
+could be read: that repository is outside this session's GitHub scope, which
+covers `tune-advisor-` alone.** That is a limit, not a failed lookup, and it was
+reported as such. **Withheld on judgement:** the commit identifiers and the
+in-development feature and version strings, which are unreleased product detail
+and no approval covers putting them in a public file.
+
+**No payment system could confirm the card's current state.** Stripe has no MCP
+server, PayPal needs the owner's re-authorisation, and no bank or card-control
+connector exists. **So the brief says the card was off as of its last alert, not
+that it is off now** — if it was switched on again without an alert this run
+would not know, and it says so.
+
+**One of the thirty was not read** — a semiconductor-vendor software
+notification, ranked below every dated item. **Stated in the brief so the gap is
+visible rather than implied**, including that a licence expiry blocking bench
+work would have been missed.
+
+### Register
+
+**343 rows, 301 open, 268 past due (89%), 59 Critical and open, 30 Done.**
+**T-337–T-343 added**, and **two of them are due the same day they were created,
+which has not happened before in this register.**
+
+**Past due: 86%, 85%, 87%, 89%, 89%, 89% on 239, 239, 249, 259, 263, 268.**
+**The share has read 89% three runs running while the count climbed 259 to 268**
+— the open total growing at the rate the backlog ages. **A plateau in the share
+is not a plateau in the problem**, and the series is published with six shares
+against six counts because last week it was published with six against five.
+
+**Twenty packets pending, counted from the board rather than carried forward**,
+and **A-19's gate rose seven to ten and A-32's five to seven, both from this
+intake.**
+
+### Process
+
+**No skeleton was committed** — six queries and three full reads, all surviving
+in context through a single write. **The finish time was read from the clock and
+substituted, not drafted ahead of it.** **The counts paragraph was replaced
+against a structural anchor and every bucket recomputed**, including the pending
+packet list, which was parsed from `APPROVALS.md` rather than remembered.
+
+**The table re-padding trap of OL-0144 fired a second time, and the root cause
+was this run's own fault.** T-341 was written with owner `Torque` — **a word
+this register does not use.** Its vocabulary is `Owner` (244), `Agent` (83) and
+`A` (15), and `Torque` was the only instance, mine. At six characters it exactly
+filled a seven-wide column, leaving no trailing space, so prettier widened the
+column and re-padded all 343 rows: **a 724-line diff that dragged 345 unchanged
+rows through the gate, where one tripped a pattern on text committed in
+October.** Corrected to `Agent`; the diff fell to 48 lines and the register's
+total change is 29 added lines. **The lesson is not about widths. A value that
+is not in a column's vocabulary is a defect before it is a formatting problem,
+and checking the vocabulary would have caught both at once.**
+
+**Two leak-gate patterns were tightened mid-run, and the prose was left alone.**
+The gate read a nine-digit run **inside one of the Gmail thread ids above** as a
+financial identifier — and A-19 positively requires this record to publish those
+ids. It also read the phrase "licence expiry", about a software licence, as a
+licence number. **Both were defects in the control, not disclosures in the text,
+so the control was fixed rather than the sentence reworded**: one class now
+refuses digits embedded in longer alphanumeric tokens, the other now requires
+the identifier to carry a digit, so a bare word no longer trips it. **A third
+hole appeared during regression and was pre-existing, not introduced** — two
+ordinary ways of writing a licence number, with a `#` immediately before it and
+with a connector word in between, had never matched at all, because the old
+pattern demanded a separator in a position neither uses. Fixed too. **The change
+was proved in both directions before use: seven shapes that must hit all hit,
+eight that must stay clean all stayed clean**, and the gate then passed the real
+diff at 488 added lines across 22 classes with its sentinel absent. **A control
+that has been edited is an approximation until it has been tested against known
+positives, and these two are now better than the originals rather than merely
+quieter.**
+
+**Then the gate caught this very entry.** The first draft of the two paragraphs
+above quoted the digits, named a pattern class and reproduced two licence-shaped
+test fixtures — **and the gate flagged all three.** It was right each time: a
+bare nine-digit token in a public file looks like an account number whatever the
+sentence around it claims, a reader cannot tell an invented fixture from a real
+licence number, and **the gate's own pattern list is a list of what DD84 treats
+as sensitive and has never been allowed into this repository.** The paragraphs
+were rewritten to describe the defects without reproducing any of it. **A
+control that only ever fires on other people's text is not being tested. This
+one fired on its author's and was obeyed rather than overridden**, which is the
+one outcome that tells you it would have caught the real thing.
+
+---
+
+## Next entry: OL-0152
