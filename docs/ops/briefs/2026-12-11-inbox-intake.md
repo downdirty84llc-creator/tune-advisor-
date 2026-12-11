@@ -14,7 +14,7 @@ No link in any message below was opened.
 
 ---
 
-## The one thing that needs the owner before 15:30 today
+## The one thing that needs the owner before 15:30 local today
 
 **A car rental picks up today at 15:30, and a debit card was switched off and on
 seven times yesterday, ending off.**
@@ -60,15 +60,27 @@ it as a consumer card, not a business card** — which bears on the question in
 the next section. Threads `1a26019af6365e93` (four messages) and
 `1a26025a1140589e` (three messages).
 
-### The rental: today, 15:30, three days
+### The rental: today, 15:30 local, three days
+
+**Correction, made before this brief was reported and after it was first
+committed.** The first draft read 15:30 as UTC and told the owner the pick-up
+was "in under five hours". **Rental confirmations state local desk time**, and
+the desk is in Georgia, which is UTC-5 in December — so 15:30 there is 20:30Z,
+**about ten hours after this run, not five.** The direction of the error
+matters: it understated the time available, which is the safer direction to be
+wrong in but still wrong, and a same-day brief whose clock is off by five hours
+is a defect whichever way it leans. **The email did not state a zone**, so the
+local reading is the natural one rather than a certainty, and the UTC equivalent
+is given above so the owner can check it against the booking rather than trust
+this file.
 
 A car rental confirmation arrived 2026-12-10T20:12:40Z, with a travel reminder
 on the same reference.
 
 | Field        | Value                                          |
 | ------------ | ---------------------------------------------- |
-| Pick-up      | **today, 11 December, 15:30**                  |
-| Drop-off     | 14 December, 15:30 — same desk                 |
+| Pick-up      | **today, 11 December, 15:30 local** (20:30Z)   |
+| Drop-off     | 14 December, 15:30 local — same desk           |
 | Location     | A rental desk in Athens, Georgia               |
 | Vehicle      | "Ford Explorer or similar" — SUV, 7 passengers |
 | Transmission | Automatic                                      |
@@ -80,7 +92,7 @@ That requirement is why the card sequence above matters today rather than in
 general. **It does not follow that the toggled card is the card the owner
 intends to present** — the booking asks for a credit card and the toggled one is
 a debit card. The honest statement is narrower and still worth acting on: **a
-card is required at the desk in a few hours, and the only card this record saw
+card is required at the desk this afternoon, and the only card this record saw
 yesterday is off.**
 
 Withheld: the booking reference, the provider's confirmation number, the desk
@@ -120,7 +132,7 @@ choose cleanly closes when the car is collected.** T-338.
 
 The calendar was read for 11–18 December and returned **no events** — the
 fifteenth consecutive empty reading. A confirmed, insured, three-day commitment
-starting in under five hours exists in email and nowhere else. If a customer or
+starting this afternoon exists in email and nowhere else. If a customer or
 supplier reaches the owner this afternoon, nothing in the scheduling system says
 why they are unreachable. T-338.
 

@@ -17886,7 +17886,7 @@ from the clock and substituted, not drafted ahead of it.**
 
 ---
 
-## OL-0151 — 2026-12-11 inbox and lead intake · seven card alerts, a rental in five hours, and a preview that lied about its own count
+## OL-0151 — 2026-12-11 inbox and lead intake · seven card alerts, a rental this afternoon, and a preview that lied about its own count
 
 **Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:32Z** against a 10:20Z
 schedule. **Run 10:20:55Z–10:29:07Z, both read from the clock** (T-116).
@@ -17909,10 +17909,10 @@ on 22:54:43, off 22:55:11, on 23:05:46, off 23:05:52. **Three of those are an
 on-then-off inside 63, 28 and 6 seconds.** Every alert says the change was made
 "as requested" and none says by whom.
 
-**A car rental picks up today at 15:30** — three days, same desk, a 7-passenger
-SUV — **and the booking requires a card with enough limit to cover the excess.**
-**The trip is insured**: a rental-car protection plan was purchased 22:30:03Z,
-between the two clusters of card alerts.
+**A car rental picks up today at 15:30 local, which is 20:30Z** — three days,
+same desk, a 7-passenger SUV — **and the booking requires a card with enough
+limit to cover the excess.** **The trip is insured**: a rental-car protection
+plan was purchased 22:30:03Z, between the two clusters of card alerts.
 
 **What was refused.** The sequence is published as a timeline and nothing more.
 Three on-then-immediately-off cycles are equally consistent with the owner
@@ -17922,6 +17922,14 @@ asks for a credit card while the toggled one is a debit card, so **it was not
 asserted that the toggled card is the card that will be presented.** What was
 published instead is the narrower true thing: a card is needed at a counter in a
 few hours and the only card this record saw is off.
+
+**One correction, made after the first commit and before the run was reported.**
+The brief first read 15:30 as UTC and told the owner the pick-up was in under
+five hours. It is local desk time in Georgia, so 20:30Z — **about ten hours
+after this run.** **The error understated the time available**, which is the
+safer direction but still an error, and the fix is recorded here rather than
+quietly amended because a same-day brief's clock is the part of it most likely
+to be acted on.
 
 **Withheld:** the card's masked tail and product name (payment detail, §5), the
 bank and the brokerage and the card issuer (T-256), the booking reference, the
