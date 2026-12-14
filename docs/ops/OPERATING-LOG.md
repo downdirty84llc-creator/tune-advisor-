@@ -18622,4 +18622,150 @@ was delivered 2026-11-20.**
 
 ---
 
-## Next entry: OL-0156
+## OL-0156 — 2026-12-14 Georgia opportunity scan · a financing window closed while the fact that gates it sat unanswered
+
+**Routine** `/dd84-opportunity-scan`, Class A, **fired 11:25:35Z** against an
+11:25Z schedule. **Run 11:25:58Z–11:30:12Z, both read from the clock** (T-116).
+
+**Scan: `docs/ops/briefs/2026-12-14-opportunity-scan.md`.** **Nothing was
+contacted, applied for or committed. No `mcp__Supabase__*` tool was called.
+Nothing from this scan is a Georgia Opportunity Ledger record.** Nothing written
+into `docs/growth/`.
+
+**Before** `HEAD` = origin = `369402e`, clean, no `src/`, **142 tracked files
+against the prompt's 28.** **Since the last scan, 2026-12-07 (OL-0144) — one
+week.**
+
+**Source classes searched:** state and local grant and loan programmes, SBA
+disaster declarations, Athens-Clarke County economic development postings,
+Georgia state and local fleet and vehicle-service solicitations. **Not
+searched:** commercial and surplus property, Gmail opportunity mail, Google
+Drive owner criteria — **named in the brief so the next run knows the gap.**
+
+### The finding
+
+**An SBA drought economic-injury window closed on 2026-12-10 — four days ago —
+while T-234 sat Awaiting Owner, gated on T-164.** T-164 is _"No location on
+record"_, Critical, and asks for a fact the owner holds about his own business.
+**A financing window expired during the wait for DD84's own county.** That is
+the backlog's cost in its most concrete form yet, and it is reported as a closed
+window rather than as a missed opportunity, because nothing establishes DD84 was
+eligible in the first place. T-358.
+
+### What was refused
+
+**The SBA drought EIDL was not scored, and the refusal is the point.** Two
+searches in this run **disagree about the central fact**: the first reported an
+economic-injury deadline of 4 January 2027, and a second search aimed at exactly
+that claim **could not find it**, surfacing instead a June 2026 declaration with
+a 10 December deadline and a May 2026 declaration showing none. **Neither
+surfaced county list includes Clarke.** Three independent reasons, so no total
+was assigned.
+
+**The command file pulls against itself here and the brief says so.** It
+requires validation on the issuing body's own page and says never to state an
+unseen deadline, while also saying an unfetchable candidate is still listed with
+source reliability scored low. **The line this run drew: score a candidate whose
+terms several independent results agree on, with source reliability low and the
+reason named; do not score one whose central fact two searches actively disagree
+about.** **Four earlier scans refused to invent a classification band rather
+than guess one — this is the same discipline applied to a deadline.**
+
+**A first-pass reading was corrected before it reached the brief.** An early
+search surfaced "up to $100,000" against the ACC workforce grant; **that is the
+programme's total ARPA funding, not a per-award figure** — the range is
+$1,000–$10,000. **The larger number was not carried forward.**
+
+### The fetch is dead, tested live
+
+**`getaddrinfo ENOTFOUND accgov.com`** — a DNS non-resolution, because the host
+is outside the session's allowed domains. **This was tested this run rather than
+carried forward from T-98**, and it means **no primary source can be validated
+in any scan while A-27 is pending.** Every deadline in the brief is therefore
+labelled an assumption. T-361.
+
+### What is actually new, and what is not
+
+**Zero new scoreable candidates.** One scored at **50/100, Limited or
+Specialized** — below the 55 threshold, so **no due-diligence task was created
+on score.**
+
+- **Turntable Revolving Loan Fund** — a **duplicate of T-191**, not merged, with
+  a real update: **a second eligibility gate, a minimum credit score of 650**,
+  alongside the county gate already recorded. **Newly checkable**, because a
+  card issuer reported the score **improved** on 12-11 and an account
+  **current** on 12-12 (OL-0154). **Whether either clears 650 is not
+  established** — the figures are withheld under A-19 and sit in the owner's
+  inbox. T-357.
+- **ACC Small Business Workforce Development Grant** — **withdrawn, kept not
+  deleted.** Its only round closed **10 September 2025** on **documented
+  COVID-19 harm**. **Dressing a closed COVID-era grant up as a live opportunity
+  would be the easiest way to make this scan look productive and the fastest way
+  to make it worthless.** T-359, closed as No Action with the evidence.
+- **Georgia fleet solicitations** — every dated solicitation surfaced has
+  already closed, and none showed a small-business set-aside. **The useful
+  residue is the route: the Georgia Procurement Registry is the state's official
+  bid listing**, which is the thing T-269 recorded as not found. T-360.
+- **ACC FY2027 CDBG, ~$1,210,965** — **new to this record, zero prior hits** —
+  but nothing read states it is for small businesses and its companion programme
+  is explicitly for nonprofits. **Information only, not scored.**
+
+**T-323 remains unanswered** — whether this scan should surface federal
+solicitations in DD84's trade. It is due today. **This run did not widen its own
+scope to answer it**, which is the same position the 12-07 scan took.
+
+### Register
+
+**361 rows, 318 open, 281 past due (88%), 62 Critical and open, 30 Done.**
+**T-357–T-361 added, one of them closed on arrival as No Action.**
+
+**Past due: 89%, 89%, 89%, 87%, 89%, 88% on 263, 268, 268, 268, 281, 281.**
+**The count has now sat at 281 across two runs while the share fell 89% to 88%,
+and the same thing happened at 268 earlier in the series** — new rows with
+future due dates enlarge the denominator, so the share falls **without one
+overdue item being resolved.** **281 of 318 is 88.36% and the 88% is rounded,
+not asserted.**
+
+### Process
+
+**The brief's own finish time was substituted from the clock at the moment the
+line was written**, after Friday's run was caught writing a finish time six
+minutes into the future. **Two timestamps appear across this run's two files and
+neither was reconciled to the other**, for the same reason as OL-0153:
+reconciling them would mean publishing a value nobody read.
+
+**Deduplication ran against the register and the prior briefs, which is the
+whole of the universe this routine knows.** Eleven keyword probes were run
+before anything was scored, and **three of the four live findings turned out to
+have existing rows** — which is the duplicate check doing its job rather than
+failing to find anything.
+
+**The counterparty pass fired on this run's own brief, and it was wrong.** A
+withheld four-letter literal matched inside **"Athens-Clarke County"** — a
+public county name this record must be able to write, and the place DD84
+operates. **Bare substring matching makes any short literal collide with
+ordinary English and place names**, so the rule changed: **a literal of six
+characters or fewer, all letters, now matches only on word boundaries**, while
+everything longer keeps substring matching, because many literals are
+deliberately partial — domain fragments, handle prefixes, masked tails. **Word
+boundaries still catch the standalone forms those short literals exist for**,
+which the regression confirms: nine shapes that must hit all hit, and the
+collisions stayed clean.
+
+**One regression case failed and the test was the thing at fault, not the
+code.** The expectation asserted that a string containing _Clovis_ followed by a
+hyphen should not match. **It should** — the literal is present there as a
+standalone word, and a boundary matcher firing on it is correct behaviour. **The
+code was left alone and the expectation was recorded as wrong**, which is the
+opposite of the usual temptation when a test goes red.
+
+**The pass now has a persistent form**, `cparty.py`, alongside `gate.py`, with
+the matching rule and its reason written into the file rather than retyped from
+memory each run. **Neither file is ever committed here** — the list is a map of
+what DD84 treats as sensitive, and this repository is public. **That is
+precisely what A-38 is asking about and it is still pending.** Of 181 literals,
+**24 now match on boundaries and 157 on substrings.**
+
+---
+
+## Next entry: OL-0157

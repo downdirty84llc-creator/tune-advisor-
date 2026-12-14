@@ -390,33 +390,35 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-354 | Merchant Center reports a drop in active items 12-13; the storefront is losing listings       | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-336**, T-299, T-344      | 2026-12-16   |
 | T-355 | An inbound referral-partner approach from a local trade business, unanswered                  | sales      | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-16   |
 | T-356 | Rental due back today 15:30 local; Savannah parking 12-12 places the trip 250 miles out       | ops        | **High**     | **Awaiting Owner**       | Owner | **T-338**, A-32              | 2026-12-14   |
+| T-357 | Turntable loan has a second gate: minimum credit score 650; two credit signals just arrived   | finance    | **High**     | **Awaiting Owner**       | Owner | **T-191**, T-164, A-19       | 2026-12-21   |
+| T-358 | An SBA drought window closed 2026-12-10 while T-164 sat unanswered; a 2027 date is contested  | finance    | **High**     | **Awaiting Owner**       | Owner | **T-234**, T-164             | 2026-12-18   |
+| T-359 | ACC workforce grant: only round closed Sept 2025 on COVID-harm eligibility; not available     | finance    | Normal       | No Action (accepted)     | A     | A to report                  | 2026-12-14   |
+| T-360 | The Georgia Procurement Registry is the state bid route T-269 recorded as not found           | ops        | Normal       | In Verification          | Agent | **T-269**                    | 2026-12-21   |
+| T-361 | Fetch is dead at DNS, tested live: no primary source can be validated in any scan             | ops        | **High**     | **Awaiting Owner**       | Owner | **A-27**, T-98, T-322        | 2026-12-16   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **10 No Action** · **2 Accepted Risk** · 38 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **207 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **356 tasks.** Recounted mechanically with
+Counts: **30 Done** · **11 No Action** · **2 Accepted Risk** · 39 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **210 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **361 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-14** (**T-350–T-356 added by the
-inbox intake**, after T-337–T-349 across three runs on 12-11). **207 of the 356
-rows are Awaiting Owner**, **281 of the 314 open rows are past due**, and
-**sixty-two rows are Critical and open.** **Fourteen rows fall due today.**
-**Twenty-one approval packets pending**, counted from the board rather than
-carried forward. **By status 231 of the 314 open rows wait on a decision — but
-only 69 name a packet that is still pending, and 212 name none.** **Of the 62
-Critical open rows, 43 name no pending packet and 19 of those read "A to
-report".** **This figure counts pending packets only; counting answered ones too
-overstated it by ten on 2026-11-25 — see T-257.** **Past due: 89%, 89%, 89%,
-89%, 87%, 89% across the last six runs, counts 259, 263, 268, 268, 268, 281 —
-six shares, six counts, checked against each other because they diverge when the
-open total moves. The count held at 268 for three runs and then rose 13 to 281,
-which is the weekend aging rows nobody touched rather than anything this run
-did; the 87% reading in between came from new rows with future dates enlarging
-the denominator, not from work. 281 of 314 is 89.49% and is rounded, not
+and IDs checked for duplicates — last **2026-12-14**, after four runs that day
+(**T-350–T-356** intake, none from the daily brief, **T-357–T-361** opportunity
+scan). **210 of the 361 rows are Awaiting Owner**, **281 of the 318 open rows
+are past due**, and **sixty-two rows are Critical and open.** **Twenty-one
+approval packets pending**, counted from the board rather than carried forward.
+**This figure counts pending packets only; counting answered ones too overstated
+it by ten on 2026-11-25 — see T-257.** **Past due: 89%, 89%, 89%, 87%, 89%, 88%
+across the last six runs, counts 263, 268, 268, 268, 281, 281 — six shares, six
+counts, checked against each other because they diverge when the open total
+moves. The count has now sat at 281 across two runs while the share fell 89% to
+88%, and the same thing happened at 268 earlier in the series: new rows carrying
+future due dates enlarge the denominator, so the share falls without one overdue
+item being resolved. 281 of 318 is 88.36% and the 88% is rounded, not
 asserted.** **A-30 gates sixteen rows, A-21 and A-19 thirteen each, A-25 twelve,
-A-32 eight with two of its rows now past due. Critical and open rose 60 to 62.**
+A-32 eight with two of its rows past due. Critical and open held at 62.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
