@@ -18379,4 +18379,55 @@ name.**
 
 ---
 
-## Next entry: OL-0154
+## OL-0154 — 2026-12-14 · T-30's send Routine fired with a repository attached, at a new time, and sent nothing
+
+**Routine** "Weekly Georgia Opportunity Ledger summary"
+(`trig_01FxDef9B5snYTW42FfcMEbD`), **fired 10:04Z** — the record has it at
+**09:00Z**. **Clock read 10:04:54Z** at the start of this entry (T-116).
+Operator: Claude, running as the Routine itself.
+
+**What the prompt asked for, and what was done:**
+
+- **Scan, verify and rank Georgia opportunities** — **not run.** The DD84
+  opportunity scan (`/dd84-opportunity-scan`) fires at 11:25Z today against the
+  same ground, and its last run was 2026-12-07. A second unrequested scan would
+  cost a brief's worth of tokens to produce a document that has no reader. **No
+  claim is made that nothing material changed; the question was not asked.**
+- **Update session `session_014tKgATr4RfVYDjYToz1Rgi`** — **not done.** No tool
+  in this session can write to another session.
+- **Email the summary to paid subscribers** — **refused, deliberately.** This is
+  a Class C external send with no approval packet behind it. A-12 accepts the
+  Routine's _existence_ and says in terms that it is "not a standing approval to
+  send". No message was composed, drafted or sent.
+
+**Verified in the destination:** `in:sent newer_than:2d` returns **one**
+message: an owner-written message sent 2026-12-13 at 15:49Z, unrelated to the
+Ledger (recipient withheld under A-13 limits). **Nothing was sent in this fire
+window.** A search for Ledger subscription, subscriber or sign-up mail in the
+last 14 days returns **empty**. **A-12's voiding condition, a first real Ledger
+subscriber, shows no sign in the mailbox.** This is only an inbox proxy. The
+Ledger database was not read from here.
+
+### The new finding: the Routine has changed
+
+T-30 and OL-0021 rest on one checkable fact: `updated_at` equal to `created_at`,
+so **nothing had modified this Routine since 2026-07-30**. Two things observed
+from inside this run contradict that:
+
+1. **It fired at 10:04Z, not 09:00Z.**
+2. **This session has a repository attached.** It was cloned on
+   `claude/kind-keller-dq6d00`. The July Routine has never been recorded doing
+   that.
+
+**Not verified:** `get_trigger` is not available in this session, so the new
+`updated_at`, the current `enabled` state and the connector list were **not
+read**. The likely explanation is an owner edit that finally saved. If that is
+right, **disable now works from the UI, and T-30 may finally be closable.** T-30
+stays **Accepted Risk**, not Done, until `get_trigger` or `list_triggers` shows
+`enabled: false` or the Routine is gone.
+
+**Committed:** this entry only. Nothing written to `docs/growth/`.
+
+---
+
+## Next entry: OL-0155
