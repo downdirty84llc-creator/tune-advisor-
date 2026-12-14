@@ -383,47 +383,57 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-347 | The 12-04 decline was the card being OFF, not funds; two debit cards off this period          | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-19**, T-337, T-327       | 2026-12-11   |
 | T-348 | Unattributed inflow since 11-30 is $2,200 not $2,000; the cheque amount read at last          | finance    | **High**     | **Awaiting Owner**       | Owner | **A-19**, T-315, T-333       | 2026-12-15   |
 | T-349 | ventures.md baseline stale: 0 Shopify orders is now 1; three lines unverifiable here          | ops        | Normal       | **Awaiting Owner**       | Owner | **A-13**, T-299              | 2026-12-16   |
+| T-350 | Tune files delivered 12-13 for a vehicle absent from this record; no task, price or invoice   | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-185, T-221       | 2026-12-14   |
+| T-351 | Three declines in ten days, all on the BUSINESS card, all because the card was off            | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-19**, T-347, T-337       | 2026-12-14   |
+| T-352 | About 30 card on/off alerts over the weekend across two cards, one of them the business card  | finance    | **High**     | **Awaiting Owner**       | Owner | **T-347**, T-327             | 2026-12-15   |
+| T-353 | T-206 misread as the Mustang in two briefs; it is the delivered Silverado, Mustang is T-303   | ops        | **High**     | In Verification          | Agent | **T-303**, T-224             | 2026-12-15   |
+| T-354 | Merchant Center reports a drop in active items 12-13; the storefront is losing listings       | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-336**, T-299, T-344      | 2026-12-16   |
+| T-355 | An inbound referral-partner approach from a local trade business, unanswered                  | sales      | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-16   |
+| T-356 | Rental due back today 15:30 local; Savannah parking 12-12 places the trip 250 miles out       | ops        | **High**     | **Awaiting Owner**       | Owner | **T-338**, A-32              | 2026-12-14   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **10 No Action** · **2 Accepted Risk** · 37 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **201 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **349 tasks.** Recounted mechanically with
+Counts: **30 Done** · **10 No Action** · **2 Accepted Risk** · 38 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **207 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **356 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-11**, after three runs the same
-day (**T-337–T-343** intake, **T-344** daily brief, **T-345–T-349** cash
-review). **201 of the 349 rows are Awaiting Owner**, **268 of the 307 open rows
-are past due**, and **sixty rows are Critical and open.** **Twenty-one approval
-packets pending** — **A-39 was raised by the cash review** — counted from the
-board rather than carried forward. **By status 225 of the 307 open rows wait on
-a decision — but only 68 name a packet that is still pending, and 208 name
-none.** **Of the 60 Critical open rows, 41 name no pending packet and 19 of
-those read "A to report".** **This figure counts pending packets only; counting
-answered ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due:
-87%, 89%, 89%, 89%, 89%, 87% across the last six runs, counts 249, 259, 263,
-268, 268, 268 — six shares, six counts, checked against each other because they
-diverge when the open total moves. The count has now held at 268 for three
-consecutive runs while the share read 89%, 89% and then 87%: the same count at
-two different percentages, which is the whole reason both are published. The
-share fell today without one overdue item being resolved — five new rows
-carrying future due dates raised the denominator. 268 of 307 is 87.3% and the
-87% is rounded, not asserted.** **A-30 now gates sixteen rows, up from fourteen,
-because the cash review could not publish its own cost base; A-21, A-19 and A-25
-twelve each; A-32 seven. T-334 records that A-30's protection has already lapsed
-to arithmetic, and the cash review records that the withholding is now producing
-a worse document than either answer would. Critical and open rose 59 to 60.**
+and IDs checked for duplicates — last **2026-12-14** (**T-350–T-356 added by the
+inbox intake**, after T-337–T-349 across three runs on 12-11). **207 of the 356
+rows are Awaiting Owner**, **281 of the 314 open rows are past due**, and
+**sixty-two rows are Critical and open.** **Fourteen rows fall due today.**
+**Twenty-one approval packets pending**, counted from the board rather than
+carried forward. **By status 231 of the 314 open rows wait on a decision — but
+only 69 name a packet that is still pending, and 212 name none.** **Of the 62
+Critical open rows, 43 name no pending packet and 19 of those read "A to
+report".** **This figure counts pending packets only; counting answered ones too
+overstated it by ten on 2026-11-25 — see T-257.** **Past due: 89%, 89%, 89%,
+89%, 87%, 89% across the last six runs, counts 259, 263, 268, 268, 268, 281 —
+six shares, six counts, checked against each other because they diverge when the
+open total moves. The count held at 268 for three runs and then rose 13 to 281,
+which is the weekend aging rows nobody touched rather than anything this run
+did; the 87% reading in between came from new rows with future dates enlarging
+the denominator, not from work. 281 of 314 is 89.49% and is rounded, not
+asserted.** **A-30 gates sixteen rows, A-21 and A-19 thirteen each, A-25 twelve,
+A-32 eight with two of its rows now past due. Critical and open rose 60 to 62.**
 
-**T-206 is the best-qualified enquiry this record has ever carried, and it is
-sitting unread.** A prospect sent **a 2014 Chevrolet Silverado High Country, 5.3
-litre, 6L80 six-speed, a light camshaft with the spec photographed, and the goal
-in his own words** — enough to price without a single scoping question beyond
-which rung applies. **`ventures.md` carries a Core rung for GM custom ECU tuning
-at $350 / $450 / $650, verified 2026-10-29, and no conflict with the catalogue
-was found.** **Which of the three applies is Class E and this record did not
-pick it** — **T-37 is priced at $349 and T-64 at $350 against a rung whose floor
-is $350, and A-21 row 1 has been held since October over exactly that.**
+**T-206 was the best-qualified enquiry this record has ever carried, and it was
+DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
+through 2026-12-14. That clause stayed here after T-206's own row was updated,
+and the contradiction was not harmless: on 2026-12-11 the intake and the daily
+brief both read this paragraph, attributed the Mustang lead to T-206, and the
+brief made "send the Mustang reply" its first revenue priority under the wrong
+task ID — pointing at a job delivered three weeks earlier. See T-353. The
+unanswered Mustang lead is T-303, price-gated on A-21.** A prospect sent **a
+2014 Chevrolet Silverado High Country, 5.3 litre, 6L80 six-speed, a light
+camshaft with the spec photographed, and the goal in his own words** — enough to
+price without a single scoping question beyond which rung applies.
+**`ventures.md` carries a Core rung for GM custom ECU tuning at $350 / $450 /
+$650, verified 2026-10-29, and no conflict with the catalogue was found.**
+**Which of the three applies is Class E and this record did not pick it** —
+**T-37 is priced at $349 and T-64 at $350 against a rung whose floor is $350,
+and A-21 row 1 has been held since October over exactly that.**
 
 **Both of its messages are starred and both are still unread.** **So they were
 flagged from the list and not opened** — **a different state from T-177, which

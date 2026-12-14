@@ -18379,4 +18379,159 @@ name.**
 
 ---
 
-## Next entry: OL-0154
+## OL-0154 — 2026-12-14 inbox and lead intake · a tune delivered for a job this record has never carried
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:49Z** against a 10:20Z
+schedule. **Run 10:21:08Z–10:26:35Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-14-inbox-intake.md`.** **Nothing was sent,
+labelled, filed, trashed or downloaded; no attachment was downloaded and no link
+opened.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `5289f45`, clean, no `src/`, **140 tracked files
+against the prompt's 28 — eighty-ninth run reporting the drift.** The leak gate
+and counterparty list survived the weekend and were confirmed present before any
+read.
+
+**Window: since 2026-12-11T10:21Z — three days, covering the weekend.** **Not a
+24-hour window, and nothing in the brief is stated as a daily rate.**
+
+### The finding
+
+**At 2026-12-13T15:49:59Z two HP Tuners calibration files were sent — the first
+thing out of this account in nine days — and no Durango exists anywhere in this
+record.** `grep -rin 'durango' docs/` returns nothing: not the register, not the
+log, not `ventures.md`. **A job was delivered that the operating record has
+never carried**, so it has no task, no price, no scope, no customer row and no
+invoice.
+
+**The message had no body.** Not a note, not a scope line, not a caveat. **For
+ECU calibration that is the gap worth naming**: this record's standing rules are
+never to guarantee a power figure and to stop and escalate on a safety-critical
+fault, and **a bare file transfer carries no caveats at all.** Whether any were
+given by another channel is not established, and is not assumed either way.
+
+**It compounds the receivable problem rather than relieving it.** Friday's
+review found **$1,049 priced and never invoiced against $0.00 of invoiced
+receivables**; a delivery with no task and no price **cannot even join that
+figure.** T-350.
+
+**Withheld:** both filenames — tune and datalog filenames are withheld as a
+standing matter, and these also name a customer's vehicle and calibration
+strategy — the attachment identifiers, and the recipient. **The vehicle model
+was published because this record publishes vehicle models** (the Silverado, the
+C10, the Ram, the Lexus); the filename is a different category and stayed out.
+
+### The card problem is no longer noise
+
+**Roughly thirty card-control alerts over the weekend**: fifteen "turned off"
+and fifteen "turned on", across **two cards, one of them a Business Platinum.**
+Friday's intake could only say the toggled card's product name read as consumer;
+**the business card's involvement is established now**, from the bank's own
+small-business alerts.
+
+**A method point that changed the answer: Gmail threads by subject, so the "off"
+and "on" alerts sit in separate threads.** The three off-threads hold fifteen
+messages and **not one "turned on"**. **Had this run reported what it first
+read, it would have published fifteen offs and no ons.** A targeted search for
+the "on" subject found the other fifteen. **The reading was completed before it
+was published, not after.**
+
+**Three declines in ten days — 12-04, 12-11 and 12-13 — all on the business
+card, and every one of them says "Your card's turned off" in the body under a
+subject line that says "declined".** **None was a funds problem.** Amounts
+withheld under A-19, which names declined-payment amounts explicitly.
+
+**The third happened in person, 250 miles from home.** The decline landed at
+00:04:17Z on 12-13 and a parking receipt for the same operator and visit arrived
+at 00:09:34Z — **five minutes later, so the card failed and something else
+paid.** Which instrument paid is not established. **The off state has stopped
+being a curiosity in an alert feed and has started declining real payments.**
+T-351, T-352.
+
+### The trip is placed and the car goes back today
+
+**Parking in Savannah on 2026-12-12, 16:06–19:03 local, two hours fifty-seven
+minutes**, and a travel-insurance account verified 2026-12-11. **The rental is
+due back today at 15:30 local, 20:30Z.**
+
+**Business or personal is still not asserted, and the weekend pushed evidence
+both ways**: the **business** card was the one presented and declined at the car
+park, while a Saturday afternoon in Savannah with a seven-seat SUV booked
+through a lodging platform reads personal. **A-32 remains pending and two of its
+rows are now past due.** Withheld: the car park's street address, the
+**registration plate** on the receipt — **whether it is the rental's is not
+established** — the operator's telephone, and **a verification code that appears
+in one of the travel threads and is reproduced nowhere.** T-356.
+
+### A correction, and the register caused it
+
+**T-206 is not the Mustang.** T-206 is the 2014 Silverado lead and was
+**DELIVERED 2026-11-20** (T-224). **The Mustang is T-303**, unread and
+price-gated on A-21.
+
+**Friday's intake and Friday's daily brief both attributed the Mustang to
+T-206**, and the brief made "send the Mustang reply" its first revenue priority
+**under the wrong task ID** — pointing the owner at a job delivered three weeks
+earlier instead of the enquiry actually waiting.
+
+**The register caused it and still said so until this run.** Its counts
+paragraph opened **"T-206 is the best-qualified enquiry this record has ever
+carried, and it is sitting unread"** while T-206's own row, a few lines above,
+was struck through and marked delivered. **A file that contradicts itself will
+be read wrongly, and was — by two consecutive runs.** The clause is now struck
+through in place with the reasoning and a pointer to T-353, rather than deleted,
+because **the wrong claim is the useful part of the record.**
+
+**The day count carried for the Mustang is derived, not re-read** — day eight on
+12-11 makes day eleven today — **and the brief says so** rather than presenting
+a derived figure as a measurement.
+
+### Absence, and what was not read
+
+**`category:primary` filled its first page at 25, so it was paginated: page two
+returned 3 of 25, making the set complete at 28** (T-254, T-44). The sweep ran
+50 then 13, complete at 63. **`list_drafts` for four days returned zero, so
+nothing is newly awaiting a send decision**; the 54 standing drafts are the same
+54, and **Respond still holds 35 threads and 28 unread** — the weekend's one
+send answered nothing that was waiting.
+
+**The single send was corroborated independently**: `SENT` moved 290 → 291
+threads and 532 → 533 messages. **Exactly one message left this account in three
+days and it was a file delivery with no text.**
+
+**Roughly 35 of the 63 swept threads were not opened** — promotional, social and
+newsletter traffic by sender. **Stated in the brief so the gap is visible rather
+than implied**, including that an actionable item among them would have been
+missed. **No bank or card connector exists**, so the current on/off state of
+either card could not be confirmed — only what the last alerts said.
+
+**New customer enquiries: zero, the eleventh consecutive run.** **One inbound
+referral-partner approach from a local trade business**, counted separately
+because a partnership invitation is not a customer enquiry. T-355.
+
+### Register
+
+**356 rows, 314 open, 281 past due (89%), 62 Critical and open, 30 Done.**
+**T-350–T-356 added. Fourteen rows fall due today.**
+
+**Past due: 89%, 89%, 89%, 89%, 87%, 89% on 259, 263, 268, 268, 268, 281.**
+**The count held at 268 for three runs and then rose thirteen, which is the
+weekend ageing rows nobody touched rather than anything this run did.** The 87%
+in between came from new rows with future dates enlarging the denominator, not
+from work. **281 of 314 is 89.49% and the 89% is rounded, not asserted.**
+
+### Process
+
+**No skeleton was committed** — eight queries and four full reads, all surviving
+in context through a single write. **The finish time was read from the clock and
+substituted**, the error caught on 12-11 having been to write the field before
+there was a value for it. **The counterparty list was extended by eighteen
+literals** drawn from this window — a recipient, a referral partner, a studio, a
+registration plate, two card tails, two declined amounts and a store identifier
+— **because a control that is never extended stops matching the material it is
+meant to catch.**
+
+---
+
+## Next entry: OL-0155
