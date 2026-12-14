@@ -18534,4 +18534,92 @@ meant to catch.**
 
 ---
 
-## Next entry: OL-0155
+## OL-0155 — 2026-12-14 daily command brief · fourteen rows fall due today and work left the building on Saturday
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:32Z** against a 10:50Z
+schedule. **Run 10:50:43Z–11:03:22Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-14-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `1a19276`, clean, no `src/`, **141 tracked files
+against the prompt's 28 — ninetieth run reporting the drift.**
+
+**Today's intake ran at 10:21Z (OL-0154) and was cited rather than repeated.
+Gmail was not re-read.** The calendar and Shopify were read fresh at 10:51Z.
+
+### Interrupted again
+
+**The worker restarted and about eleven minutes were lost. The checkout was
+re-verified unchanged at 11:02:05Z.** Both live reads survived in context and
+neither was re-run; both carry their original read time in the brief rather than
+the re-verification time. **This is the second restart in two runs** — the cash
+review lost fifteen minutes the same way on 12-11. **No skeleton was committed
+this time**, because the surviving research was two simple readings that a
+further restart could have reproduced in two calls, which is not what T-259's
+rule is for.
+
+### The day
+
+**Fourteen rows fall due today — the largest single-day load this register has
+carried — and two are Critical**: Saturday's unaccounted delivery (T-350) and
+the business card's three declines (T-351). **Nothing falls due tomorrow**, so
+today is the whole of it. **Tomorrow those fourteen become past due unless
+something closes, taking the count from 281 toward 295 on arithmetic alone.**
+
+**Shopify read zero and the calendar read empty for a seventeenth consecutive
+time**, and the brief says plainly that this is the quiet part and the least
+informative part. **What is not quiet: work was delivered on Saturday that this
+record cannot price, invoice or value**; the vehicle appears nowhere in the
+register, the log or `ventures.md`. **It cannot even join the $1,049 of
+priced-but-uninvoiced work, because it has nothing to join with.** **Work left
+the building and nothing countable came back.**
+
+**The sharpest customer risk is not the obvious one.** The files went out with
+no message body at all — no scope, no instruction, no caveat — against standing
+rules never to guarantee a power figure and to stop on a safety-critical fault.
+**A bare file transfer makes neither statement.** Whether anything was said by
+another channel is **not established and not assumed either way.**
+
+### Owner actions, named as such
+
+**T-11 at +116 days and T-13 at +109 are Blocked on owner actions approved in
+August** — A-05 for Stripe access this session does not have, A-06 for engaging
+counsel, which is spend. **Neither is reported as agent work.** **All three of
+today's priorities are the owner's**, which has been the honest reading of this
+board for several weeks and is stated as continuity rather than news.
+
+**A-32 has gone from pending to overdue, and the trip it would have governed
+ends today.** Once the car is back the receipting question stops being a choice
+and becomes a reconstruction. **A-39, raised Friday, is the only packet on the
+board with slack in it** — its next charge is 2027-01-04.
+
+**T-321 was pulled out for a line of its own**: High, due today, and it records
+that the SBA 504 route has been identified with Georgia CDCs named. **That is
+the financing thread the public revenue figures are meant to serve, and it is
+sitting in the same undifferentiated pile as a review prompt.**
+
+### Register
+
+**No rows were added and no statuses changed.** **356 rows, 314 open, 281 past
+due (89%), 62 Critical and open, 30 Done** — unchanged from OL-0154 three hours
+earlier, because **every finding in this brief mapped to a row the intake had
+already created.** That is the fourth run in a fortnight to add none, and each
+time for the same reason.
+
+**Critical, open and past due rose 56 to 60 over the weekend** — ageing, not new
+work.
+
+### Process
+
+**The T-206 correction from OL-0154 was carried into this brief rather than left
+in the intake**, because the brief it corrects is the same routine's own output
+from 12-11, and a correction that lives only in a sibling file will be missed by
+whoever reads the series. **The brief names T-303 as the Mustang and says T-206
+was delivered 2026-11-20.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0156
