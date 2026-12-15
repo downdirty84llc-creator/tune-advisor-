@@ -18911,4 +18911,106 @@ not.
 
 ---
 
-## Next entry: OL-0158
+## OL-0158 — 2026-12-15 daily command brief · one read closed the first task in a fortnight, and made the position worse
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:25Z** against a 10:50Z
+schedule. **Run 10:50:41Z–11:47:08Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-15-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `1bc1661`, clean, no `src/`, **144 tracked files
+against the prompt's 28 — ninety-second run reporting the drift.**
+
+**Today's intake ran at 10:21Z (OL-0157) and was cited rather than repeated.**
+The calendar, Shopify and one archival mail thread were read fresh.
+
+### Interrupted, the worst of the five
+
+**The worker restarted and about fifty-three minutes were lost — the longest of
+four restarts in five runs.** **The checkout was re-verified unchanged at
+11:44:41Z** and both controls confirmed present. **All three live reads survived
+in context and none was re-run**, so each carries its original read time in the
+brief rather than the re-verification time. **No skeleton was committed**: the
+surviving research was one fact restatable in a sentence and reproducible in one
+call, which is not what T-259's rule is for.
+
+### The finding: a question closed, and the answer is bad news
+
+**This morning's intake recorded that whether the $10,703 ProCharger quote came
+from the same supplier as T-82's reseller application was NOT established, and
+named one read of a four-message thread as the cheapest unanswered question on
+the board. This run read it. The answer is no.**
+
+**T-82's supplier is a different supercharger manufacturer** — its rep writes
+from another company's domain entirely. **Both that manufacturer and its rep are
+already on this record's withhold list, so neither is named**; the finding is
+the distinctness, which needs no name.
+
+**Reading mail is Class A, which is why this run could do it rather than
+recommend it.** The intake could not — the thread is from October, outside a
+24-hour window. **Metadata alone settled it, so the 2.9 MB dealer packet was
+never fetched.** The cheapest sufficient read, not the fullest available one.
+
+**What it changes, and it is not an improvement.** The two are different
+companies, so **yesterday's $10,703 is a retail number from a company DD84 has
+no relationship with, while the company that offered DD84 a dealer price has
+waited fifty-five days for a reply.** **The 12-14 quote does not advance T-82 at
+all.**
+
+**What remains unestablished and was not guessed:** whether the T-82
+manufacturer makes a comparable kit for a 2007 GM 1500 6.2 4WD, and what its
+dealer price would be. **Neither is in this record. The dealer packet would
+answer both and it is sitting in the inbox**, flagged unread for seventy-two
+days. T-367.
+
+### A conflict reported rather than resolved
+
+**The dealer packet is flagged unread, yet T-82's own record says DD84 confirmed
+receipt on 10-05 and enumerated its contents** — dealer request form, dealer
+policy, UPP pricing policy, W-9, buy-in requirements. **Somebody saw inside
+it.** An unread flag can be re-set, or the mail read in another client, and
+**this run cannot distinguish those**, so both facts stand as recorded and
+neither is reconciled away.
+
+### The pattern worth naming
+
+**All six customer-risk rows share one shape, and it is not neglect of inbound
+work.** The reseller line, Saturday's delivery, the unacknowledged revisions and
+the uninvoiced work are **all things DD84 started and then left.** **The only
+two genuinely inbound items — the Mustang and the referral-partner approach —
+are also the only two where waiting costs DD84 nothing it has already spent.**
+
+### Register
+
+**367 rows, 323 open, 295 past due (91%), 63 Critical and open, 31 Done.**
+**T-367 added and T-363 closed.**
+
+**Done rose 30 to 31 — the first row this record has closed in a fortnight.** It
+closed because one read of four message headers settled a question, and
+**T-363's title was rewritten to carry the answer rather than the question**, so
+a later reader sees the finding and not the open item it used to be.
+
+**Past due: 89%, 87%, 89%, 88%, 91%, 91% on 268, 268, 281, 281, 295, 295.**
+**The open total did not move: one row closed and one opened, so 295 of 323 held
+exactly** — which is why the share repeats rather than drifting, and is worth
+saying because an unchanged percentage normally means nothing happened.
+
+**T-155 was pulled out for a line of its own.** It says a payout timing change
+cannot be verified **until there is a sale**, and the store has had one order in
+fifty-three days. **That row cannot close by work; it can only close by
+revenue**, which makes it a different kind of entry from everything around it.
+
+### Process
+
+**T-363 was closed Done rather than left In Verification**, because the evidence
+is unambiguous and is in this entry: a sender domain read directly from the
+thread. **Uncertain completion stays In Verification; this was not uncertain.**
+**The width assertions passed on all four cell edits before anything was
+written**, and the owner column stayed seven wide for a fourth consecutive day.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0159

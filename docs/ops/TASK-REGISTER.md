@@ -396,35 +396,37 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-360 | The Georgia Procurement Registry is the state bid route T-269 recorded as not found           | ops        | Normal       | In Verification          | Agent | **T-269**                    | 2026-12-21   |
 | T-361 | Fetch is dead at DNS, tested live: no primary source can be validated in any scan             | ops        | **High**     | **Awaiting Owner**       | Owner | **A-27**, T-98, T-322        | 2026-12-16   |
 | T-362 | A $10,703 supercharger quote for a 2007 GM 1500 6.2 4WD; 50-state-legal reads NO              | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-82               | 2026-12-16   |
-| T-363 | The quote lands on T-82s open reseller line; same supplier NOT established, 1 read settles it | sales      | **High**     | **Awaiting Owner**       | Owner | **T-82**, A-22, T-105        | 2026-12-17   |
+| T-363 | SETTLED: T-82's supplier is a different maker from the 12-14 quote; read 2026-12-15           | sales      | **High**     | Done                     | Agent | **T-367**, T-82              | 2026-12-17   |
 | T-364 | $10,703 of hardware against a $599 boosted rung; no hardware rung exists in the catalogue     | sales      | **High**     | **Awaiting Owner**       | Owner | **A-21**, T-82               | 2026-12-17   |
 | T-365 | Business card switched off 20:27:34Z, three minutes before the rental was due back            | finance    | **High**     | **Awaiting Owner**       | Owner | **T-351**, T-356             | 2026-12-16   |
 | T-366 | Nothing confirms the rental went back; T-356 cannot be closed on available evidence           | ops        | Normal       | In Verification          | Agent | **T-356**, A-32              | 2026-12-16   |
+| T-367 | The T-82 dealer packet is 72 days unread and the chase 55; it answers the kit and price       | sales      | **High**     | **Awaiting Owner**       | Owner | **T-82**, A-22, T-105        | 2026-12-17   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **30 Done** · **11 No Action** · **2 Accepted Risk** · 40 In
+Counts: **31 Done** · **11 No Action** · **2 Accepted Risk** · 40 In
 Verification · 4 In Progress · **17 Awaiting Approval** · **214 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **366 tasks.** Recounted mechanically with
+· 7 Blocked · 39 Planned · 2 Backlog. **367 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-15** (**T-362–T-366 added by the
-inbox intake**). **214 of the 366 rows are Awaiting Owner**, **295 of the 323
-open rows are past due**, and **sixty-three rows are Critical and open.**
-**Seven rows fall due today.** **Twenty-one approval packets pending**, counted
-from the board rather than carried forward. **This figure counts pending packets
-only; counting answered ones too overstated it by ten on 2026-11-25 — see
-T-257.** **Past due: 89%, 89%, 87%, 89%, 88%, 91% across the last six runs,
-counts 268, 268, 268, 281, 281, 295 — six shares, six counts, checked against
-each other because they diverge when the open total moves. 91% is the highest
-this share has ever read and the first time it has crossed 90%. The 2026-12-14
-daily brief predicted this: it said fourteen rows falling due that day would
-push the count "from 281 toward 295 on arithmetic alone" unless something
-closed. Nothing closed and the count is 295 exactly. 295 of 323 is 91.33% and
-the 91% is rounded, not asserted.** **A-30 gates sixteen rows, A-21 and A-19
-thirteen each, A-25 twelve, A-32 eight with two of its rows past due since
-12-11. Critical and open rose 62 to 63.**
+and IDs checked for duplicates — last **2026-12-15** (**T-367 added and T-363
+closed by the daily brief**, after T-362–T-366 from the intake the same
+morning). **Done rose 30 to 31 — the first row this record has closed in a
+fortnight**, and it closed because one read of four message headers settled a
+question the intake had correctly left open. **214 of the 367 rows are Awaiting
+Owner**, **295 of the 323 open rows are past due**, and **sixty-three rows are
+Critical and open.** **Seven rows fall due today.** **Twenty-one approval
+packets pending**, counted from the board rather than carried forward. **This
+figure counts pending packets only; counting answered ones too overstated it by
+ten on 2026-11-25 — see T-257.** **Past due: 89%, 87%, 89%, 88%, 91%, 91% across
+the last six runs, counts 268, 268, 281, 281, 295, 295 — six shares, six counts,
+checked against each other because they diverge when the open total moves. The
+open total did not move this run: one row closed and one opened, so 295 of 323
+held exactly, which is why the share repeats rather than drifting. 91.33% rounds
+to 91% and the 91% is not asserted as exact.** **A-30 gates sixteen rows, A-21
+and A-19 thirteen each, A-25 twelve, A-32 eight with two of its rows past due
+since 12-11. Critical and open held at 63.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
