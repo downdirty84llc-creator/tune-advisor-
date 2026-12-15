@@ -18768,4 +18768,147 @@ precisely what A-38 is asking about and it is still pending.** Of 181 literals,
 
 ---
 
-## Next entry: OL-0157
+## OL-0157 — 2026-12-15 inbox and lead intake · a $10,703 quote lands on a reseller line nobody answered
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:45Z** against a 10:20Z
+schedule. **Run 10:21:06Z–10:25:03Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-15-inbox-intake.md`.** **Nothing was sent,
+labelled, filed, trashed or downloaded; no attachment was downloaded and no link
+opened.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `16b1537`, clean, no `src/`, **143 tracked files
+against the prompt's 28 — ninety-first run reporting the drift.** **The
+container changed again overnight and all three controls survived** — the leak
+gate, the counterparty pass and its 181 literals, confirmed before any read.
+
+**Window: since 2026-12-14T10:21Z — 24 hours.**
+
+### The finding
+
+**A ProCharger sales quote arrived 2026-12-14T12:28:54Z: $10,703.00 for a Stage
+II tuner kit and an F1X supercharger on a 2007 GM 1500, 6.2, 4WD.** The quote
+records **stock engine NO, stock exhaust NO, a RACE VALVE (OPEN) surge system,
+and 50 State Legal NO.** A sales follow-up came two hours later **and has been
+read**, which almost nothing in this inbox is.
+
+**$10,703 is slightly over three times DD84's all-time revenue** of $3,507.86.
+**It is the largest figure in this record.**
+
+**On how it was read, because the distinction matters:** the quote is a PDF
+attachment and **no attachment was downloaded.** Its text stream arrived
+uncompressed inside the message body the mail tool returned. **Class A forbids
+the download, not the read**, and the brief says so rather than leaving a reader
+to wonder.
+
+**On why the figures are published:** they are **public retail prices from a
+vendor's own configurator**, reproducible by anyone, and **nothing has been
+spent.** A-30 governs vendor **outflow** amounts and a quote is not an outflow.
+**If any of it is bought the figure becomes an outflow and A-30 applies** —
+stated in the brief so the line does not have to be re-derived later. Withheld:
+the support-ticket identifiers.
+
+**The compliance flag was raised and not resolved.** "50 State Legal: NO" is
+ordinary for a competition forced-induction kit and **nothing suggests
+wrongdoing**, but the standing rule is never to market emissions-equipment
+defeat and the routine's own instruction is to flag a catalogue conflict rather
+than settle it. **Flagged; the judgement is the owner's.** T-362.
+
+### What it landed on
+
+**T-82 records an open supercharger-reseller application DD84 started itself on
+2026-09-26.** The supplier sent a full dealer packet, DD84 confirmed receipt on
+10-05 listing a UPP pricing policy, a W-9 and **buy-in requirements**, and **the
+supplier chased on 2026-10-21 and has not been answered since.** T-82 calls it
+**"the only warm supplier relationship in this entire record"**; A-22 is Pending
+with its premise marked false and T-105 sits Critical over the same silence.
+
+**Whether ProCharger is that supplier was NOT established and the two were not
+merged.** T-82's supplier is unnamed in the register entry and its thread sits
+outside this run's window. **One read of four messages would settle it**, and
+that is recorded as the cheapest unanswered question on the board rather than
+guessed at. T-363.
+
+### The ratio nobody had put side by side
+
+**DD84 already prices this work at $599** — the "In-Person Boosted" rung, one of
+six live Shopify variants the log records as read back from the store. **A
+ProCharger F1X on a non-stock 6.2 is that job.**
+
+**$10,703 of hardware against a $599 service — about eighteen to one — and no
+forced-induction hardware rung exists in the catalogue at all.** The ladder runs
+to tuning, diagnostics and PCM work; **selling the kit is not on it.** **If DD84
+means to earn from the hardware rather than the tune, the catalogue does not yet
+describe that business and T-82's buy-in is the price of entry.**
+
+**No recommendation was made.** A reseller line could be the largest commercial
+move in this record or a buy-in DD84 cannot fund — **the account was recorded
+declining a transaction for insufficient funds the day before T-82 was raised**,
+and three cards have declined in the last eleven days. **Both readings were left
+open, because the packet that resolves them already exists.** T-364.
+
+### Adjacency, reported as adjacency
+
+**The business debit card was switched off at 2026-12-14T20:27:34Z. The rental
+was due back at 20:30Z. Three minutes.** **This run cannot establish any
+connection** and the alert says only that the change was made "as requested", so
+the timing is published and no mechanism is claimed. **What it does establish is
+that the pattern did not stop.**
+
+**Nothing in the window confirms the car went back** — no return receipt, no
+closing invoice, no charge notice. **T-356 was left open rather than assumed
+complete**, and T-366 records why. T-365.
+
+### Restraint on the private item
+
+**A family-account notice concerning a minor's device was counted and nothing
+more.** It is the most clearly private item in the window and **no detail of it
+belongs in a public file** — not the child's name, not the device, not the app.
+**A-13 covers DD84's revenue figures and system identifiers; it has never
+reached anything like this.**
+
+### Absence
+
+**`in:sent` returned zero and `SENT` is unchanged at 291 threads and 533
+messages** — **Saturday's tune delivery remains the only message out of this
+account in ten days.** **`list_drafts` for two days returned zero**, and
+**Respond, Pitch and DRAFT have not moved at all**: the 35 threads awaiting a
+reply are the same 35 and the 54 drafts are the same 54.
+
+**Both searches were paginated to completion** — primary 13 on a page of 25, the
+sweep 24 on a page of 50, neither full (T-254). **Eleven of the 24 swept threads
+were not opened** and the brief says so.
+
+**New customer enquiries: zero, the twelfth consecutive run.** **The ProCharger
+quote was explicitly not counted as a lead** — DD84 asked for it, and counting
+an inbound vendor quote against an outbound enquiry would overstate a funnel
+that has produced nothing for twelve runs.
+
+### Register
+
+**366 rows, 323 open, 295 past due (91%), 63 Critical and open, 30 Done.**
+**T-362–T-366 added. Seven rows fall due today.**
+
+**Past due: 89%, 89%, 87%, 89%, 88%, 91% on 268, 268, 268, 281, 281, 295.**
+**91% is the highest this share has ever read and the first crossing of 90%.**
+
+**Yesterday's daily brief predicted this exactly.** It said the fourteen rows
+falling due on 12-14 would take the count **"from 281 toward 295 on arithmetic
+alone"** unless something closed. **Nothing closed. The count is 295.** **A
+prediction this record made yesterday and confirmed today is worth more than the
+share it predicted**, because it shows the arithmetic is understood rather than
+merely reported. **295 of 323 is 91.33% and the 91% is rounded, not asserted.**
+
+### Process
+
+**The counterparty list was extended by five literals** from this window — two
+ticket references, a part number, an app name and a device model. **The part
+number is withheld though the prices are published**, because a configurator SKU
+tied to a specific customer's vehicle is identifying in a way a retail price is
+not.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0158
