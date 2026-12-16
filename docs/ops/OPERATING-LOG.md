@@ -19132,4 +19132,99 @@ to light through material that could not itself be published.**
 
 ---
 
-## Next entry: OL-0160
+## OL-0160 — 2026-12-16 daily command brief · a genuinely quiet day on a backlog of 302, and Google asks what the calendar cannot answer
+
+**Routine** `/dd84-daily-brief`, Class A, **fired 10:50:36Z** against a 10:50Z
+schedule. **Run 10:50:55Z–11:12:57Z, both read from the clock** (T-116).
+
+**Brief: `docs/ops/briefs/2026-12-16-daily-brief.md`.** **Nothing was sent,
+published, charged or changed.** Nothing written into `docs/growth/`.
+
+**Before** `HEAD` = origin = `6d6260c`, clean, no `src/`, **146 tracked files
+against the prompt's 28 — ninety-fourth run.**
+
+**Today's intake ran at 10:21Z (OL-0159) and was cited rather than repeated.**
+The calendar and Shopify were read fresh at 10:51Z.
+
+### Interrupted, the fifth in six runs
+
+**The worker restarted and about twenty minutes were lost. The checkout was
+re-verified unchanged at 11:11:47Z** and both controls confirmed. Both live
+reads survived and neither was re-run.
+
+**The cost is now worth totalling: about 99 minutes across four runs in six
+days** — 15 on the 12-11 cash review, 11 on the 12-14 brief, 53 on the 12-15
+brief and 20 today. **No run has lost its output to one**, because each either
+held its reads in context or committed a skeleton first. **The discipline is
+working; the interruptions are not getting rarer**, and saying so is more useful
+than noting each one in isolation.
+
+### The finding
+
+**The calendar was read over a ten-day window chosen deliberately to cover the
+holiday — 16 to 26 December — and it is empty, including Christmas Eve and
+Christmas Day.** Nineteenth consecutive empty reading.
+
+**This morning's intake found Google Business Profile asking whether DD84 is
+open on Christmas Eve.** **The answer is not in DD84's own calendar**, which
+holds nothing for the whole period: not an opening, not a closure, not a note.
+**So the question cannot be answered from this record and no amount of further
+reading will change that — it can only be answered by the owner deciding.**
+T-369.
+
+**That is worth stating as a shape rather than a gap.** A routine that kept
+re-reading the calendar would keep finding nothing and keep reporting it;
+**naming the question as undecidable from here is the more useful result.**
+
+### A genuinely quiet day, said plainly
+
+**Shopify is identical in every field for a fifth consecutive reading** — one
+lifetime order, EXACT, 103 products, zero since 12-15. **Nothing was sent.
+Nothing arrived needing a decision. No new task was created by this brief.**
+
+**That is a real quiet day and the brief says so without inflating it**, which
+the routine explicitly asks for. **What is not quiet is the backlog
+underneath**: 302 rows past due, three Criticals from last week unanswered, a
+dealer packet at 73 days, and a free close that has now been priority one for
+two consecutive briefs.
+
+### The three Criticals from last week
+
+**T-350 and T-351 are both two days past due and T-362 falls due today.** All
+three concern the same seven days of events, and **all three are the cases where
+the facts are already fully assembled** — the delivery with no job or price, the
+three business-card declines, the $10,703 quote. **Each needs a decision, not
+another read**, and the brief ranks them on that basis rather than by age.
+
+### Owner actions, named as such
+
+**T-11 at +118 days and T-13 at +111 are Blocked on owner actions approved in
+August** and are not reported as agent work. **All three of today's priorities
+are decisions the owner can make in under a minute, and the first is a single
+word** — "ignore" to the GitHub App, which yesterday's intake established
+retains current permissions by GitHub's own text.
+
+**Respond has held at 35 threads and 28 unread for fourteen consecutive days.**
+**The queue is not static because nothing is arriving; it is static because
+nothing is leaving** — and that distinction is the one the brief makes.
+
+### Register
+
+**No rows were added and no statuses changed. 371 rows, 326 open, 302 past due
+(93%), 63 Critical and open, 31 Done** — unchanged from OL-0159 half an hour
+earlier, because **every finding in this brief mapped to a row the intake had
+already created.** **That is the fifth run in a fortnight to add none**, and
+each time for the same reason.
+
+### Process
+
+**The calendar window was widened on purpose this run** — ten days instead of
+the usual two or three — because the intake had just surfaced a holiday-hours
+question and a two-day window would have answered it by accident rather than by
+design. **The read was chosen to test a specific claim, and it did.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0161
