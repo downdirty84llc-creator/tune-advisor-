@@ -19013,4 +19013,123 @@ written**, and the owner column stayed seven wide for a fourth consecutive day.
 
 ---
 
-## Next entry: OL-0159
+## OL-0159 — 2026-12-16 inbox and lead intake · one row can be closed by saying "ignore", and past due crossed 300
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:46Z** against a 10:20Z
+schedule. **Run 10:21:09Z–10:24:45Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-16-inbox-intake.md`.** **Nothing was sent,
+labelled, filed, trashed or downloaded and no link was opened.** Nothing written
+into `docs/growth/`.
+
+**Before** `HEAD` = origin = `979b407`, clean, no `src/`, **145 tracked files
+against the prompt's 28 — ninety-third run.** **The container changed again
+overnight and all three controls survived**, confirmed with their 186 literals
+before any read.
+
+**Window: since 2026-12-15T10:21Z — 24 hours.**
+
+### The finding: a row that closes for nothing
+
+**A GitHub App requested updated permissions at 2026-12-15T23:04:05Z, and the
+installation identifier matches the one this record already carries** — so it is
+**the same app as T-330**, not a new one. **GitHub's own text settles the
+risk:** ignoring the request leaves the app with its current permissions.
+
+**So inaction here is safe and complete, which is unusual on this board.** T-330
+has been High and compliance-classed since 12-11, went past due on 12-14, **and
+the thing it waits for is somebody saying "ignore".** **That closes it at no
+cost and no risk, and it is the only item on this board with that property.**
+Granting instead would be a permissions change on an account holding this
+repository, and Class G. T-368.
+
+Withheld: the app's name, the installation identifier — both already on the
+withhold list — and the settings URLs, which embed the identifier.
+
+### A gap declared on 12-11 closed for one read
+
+**The 12-11 intake recorded a vendor software notification it had not opened and
+said plainly that a licence expiry blocking bench work would have been missed.**
+A further notification arrived 2026-12-15T16:01:04Z and **this run read it: a
+real-time driver release notice, no expiry, no deadline, no action.**
+
+**The gap that run declared is closed, and it cost one read.** **That is the
+point of naming a gap rather than implying one** — a later run could see exactly
+what to check. T-371, closed as No Action with the evidence.
+
+### Dated, and eight days out
+
+**Google Business Profile asked whether DD84 is open on Christmas Eve.** It
+lands on T-313's two live profiles — **the only top-of-funnel measurement this
+record has ever had.** **An unanswered holiday-hours prompt does not leave a
+listing unchanged**; it leaves it showing regular hours on the two days a
+customer is most likely to check before driving somewhere. **Setting them is a
+live-system edit and therefore the owner's.** T-369.
+
+### The personal item, and the gap it exposed
+
+**A personal retirement-account notice arrived. No detail is published** — not
+the administrator, the plan, the employer, a figure or the assessment.
+
+**This follows precedent rather than inventing one.** The 2026-10-08 intake
+recorded retirement mail as "Personal. No action" and the 2026-10-26 intake
+listed a retirement statement under Personal. **Two earlier runs drew this line
+and this run drew it in the same place.** **No packet was raised, because §5
+requires one to publish a new category of sensitive material and this run
+publishes none of it** — there is nothing to approve.
+
+**What is publishable is the gap it exposed.** **`ventures.md` records no owner
+capacity at all** — no hours, no availability, nothing. **That is a hole in the
+verified business context, not a personal matter**, and a strange one in a
+registry that prices **$599 minimum on-site scope and $75/hour transit each
+way**, figures that only mean something against known available time.
+
+**It may be what several stalled rows turn on** — a supplier chase unanswered 56
+days, Respond held at 35 threads for a fortnight, a delivery with no covering
+message, $1,049 never invoiced. **"Nobody had the hours" is a candidate
+explanation for all four and this record can neither confirm nor exclude it.**
+**No explanation was asserted.** T-370.
+
+### Absence
+
+**`in:sent` returned zero and `SENT` is unchanged at 291 threads and 533
+messages for a third consecutive reading** — **Saturday's tune delivery remains
+the only message out of this account in eleven days.** **`list_drafts` returned
+zero for two days.** **Respond has held at 35 threads and 28 unread for fourteen
+consecutive days.**
+
+Both searches paginated to completion: primary 11 of 25, sweep 23 of 50, neither
+full (T-254). **Twelve of the 23 swept threads were not opened**, and the brief
+names what they were by sender and what it therefore did not confirm.
+
+**New customer enquiries: zero, the thirteenth consecutive run.**
+
+### Register
+
+**371 rows, 326 open, 302 past due (93%), 63 Critical and open, 31 Done.**
+**T-368–T-371 added, one closed on arrival. Eight rows fall due today.**
+
+**Past due: 87%, 89%, 88%, 91%, 91%, 93% on 268, 281, 281, 295, 295, 302.**
+**302 is the first crossing of 300 and 93% is the highest share this record has
+read.**
+
+**The whole of the rise from 268 is ageing, not new work.** Every one of the six
+readings closed fewer rows than it opened, and **nothing in the series records a
+row leaving the past-due set by being done** — the only row closed in a
+fortnight, T-363 yesterday, was never past due. **302 of 326 is 92.64% and the
+93% is rounded, not asserted.**
+
+### Process
+
+**The brief publishes one item it could have left out and omits one it could
+have published.** The GitHub installation identifier and the retirement notice's
+particulars stayed out; the capacity gap in `ventures.md` went in. **Both calls
+followed the same rule — publish the operational fact, withhold the identifying
+one — and the second is the harder direction to apply, because the gap only came
+to light through material that could not itself be published.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0160

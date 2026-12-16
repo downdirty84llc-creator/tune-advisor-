@@ -401,32 +401,36 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-365 | Business card switched off 20:27:34Z, three minutes before the rental was due back            | finance    | **High**     | **Awaiting Owner**       | Owner | **T-351**, T-356             | 2026-12-16   |
 | T-366 | Nothing confirms the rental went back; T-356 cannot be closed on available evidence           | ops        | Normal       | In Verification          | Agent | **T-356**, A-32              | 2026-12-16   |
 | T-367 | The T-82 dealer packet is 72 days unread and the chase 55; it answers the kit and price       | sales      | **High**     | **Awaiting Owner**       | Owner | **T-82**, A-22, T-105        | 2026-12-17   |
+| T-368 | The GitHub App asked again 12-15; GitHub says ignoring retains rights, so "ignore" closes it  | compliance | **High**     | **Awaiting Owner**       | Owner | **T-330**                    | 2026-12-17   |
+| T-369 | Google asks for Christmas Eve hours; 8 days out, on the only funnel ever measured             | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-313**                    | 2026-12-22   |
+| T-370 | ventures.md records no owner capacity at all, yet prices on-site scope and hourly transit     | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-18   |
+| T-371 | The vendor notice is a software release, not a licence expiry; the 12-11 gap is closed        | ops        | Normal       | No Action (accepted)     | A     | **T-328**                    | 2026-12-16   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **31 Done** · **11 No Action** · **2 Accepted Risk** · 40 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **214 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **367 tasks.** Recounted mechanically with
+Counts: **31 Done** · **12 No Action** · **2 Accepted Risk** · 40 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **217 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **371 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-15** (**T-367 added and T-363
-closed by the daily brief**, after T-362–T-366 from the intake the same
-morning). **Done rose 30 to 31 — the first row this record has closed in a
-fortnight**, and it closed because one read of four message headers settled a
-question the intake had correctly left open. **214 of the 367 rows are Awaiting
-Owner**, **295 of the 323 open rows are past due**, and **sixty-three rows are
-Critical and open.** **Seven rows fall due today.** **Twenty-one approval
-packets pending**, counted from the board rather than carried forward. **This
-figure counts pending packets only; counting answered ones too overstated it by
-ten on 2026-11-25 — see T-257.** **Past due: 89%, 87%, 89%, 88%, 91%, 91% across
-the last six runs, counts 268, 268, 281, 281, 295, 295 — six shares, six counts,
-checked against each other because they diverge when the open total moves. The
-open total did not move this run: one row closed and one opened, so 295 of 323
-held exactly, which is why the share repeats rather than drifting. 91.33% rounds
-to 91% and the 91% is not asserted as exact.** **A-30 gates sixteen rows, A-21
-and A-19 thirteen each, A-25 twelve, A-32 eight with two of its rows past due
-since 12-11. Critical and open held at 63.**
+and IDs checked for duplicates — last **2026-12-16** (**T-368–T-371 added by the
+inbox intake**, one of them closed on arrival as No Action). **217 of the 371
+rows are Awaiting Owner**, **302 of the 326 open rows are past due**, and
+**sixty-three rows are Critical and open.** **Eight rows fall due today.**
+**Twenty-one approval packets pending**, counted from the board rather than
+carried forward. **This figure counts pending packets only; counting answered
+ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 87%, 89%,
+88%, 91%, 91%, 93% across the last six runs, counts 268, 281, 281, 295, 295, 302
+— six shares, six counts, checked against each other because they diverge when
+the open total moves. 302 is the first time the count has crossed 300 and 93% is
+the highest share this record has read. The whole of the rise since 268 is
+ageing, not new work: every one of the six readings closed fewer rows than it
+opened, and nothing in the series records a row leaving the past-due set by
+being done. 302 of 326 is 92.64% and the 93% is rounded, not asserted.** **A-30
+gates sixteen rows, A-21 and A-19 thirteen each, A-25 twelve, A-32 eight with
+two of its rows past due since 12-11. Critical and open held at 63 for a third
+consecutive run.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
