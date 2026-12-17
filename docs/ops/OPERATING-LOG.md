@@ -19377,4 +19377,104 @@ clean.**
 
 ---
 
-## Next entry: OL-0162
+## OL-0162 — 2026-12-17 daily command brief
+
+**Run:** 2026-12-17, fired 10:50:32Z, started 10:50:55Z, finished
+2026-12-17T10:56:27Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed; no mail state altered; no attachment downloaded. **Checkout:**
+`HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `399db7a`, clean, no `src/`.
+**148 tracked files against the prompt's 28 — ninety-sixth run.** **Output:**
+`docs/ops/briefs/2026-12-17-daily-brief.md`.
+
+### What was read
+
+Calendar 17–22 December: **empty, twentieth consecutive empty reading**. The
+window was chosen to span **2026-12-21**, the date this morning's intake found
+an AI agent is scheduled to publish itself to customers (A-40, T-372).
+
+**Shopify: the full catalogue, both pages — 100 + 3, `hasNextPage` false.**
+**103 products: 94 ACTIVE, 6 DRAFT, 3 ARCHIVED.** Status, `publishedAt` and
+`priceRangeV2` read for every one. `ordersCount` remains **EXACT = 1**, a sixth
+identical reading.
+
+**The catalogue was read because A-40 says a connected product catalogue may be
+added to the agent automatically.** That is the one thing in the packet a Class
+A run could measure without touching a live system, so it was measured.
+
+### What it found
+
+**The live range is $4.65–$777.63. `ventures.md` carries a correction dated
+2026-10-29 that sets the ceiling at $749.** The registry also implies ~50 active
+products and a $19.99 floor. **All three terms are now wrong: 94 active, a
+ceiling $28.63 higher, and a floor more than fourfold lower.** T-378.
+
+**The finding is not that the ladder is stale. It is that the ladder was
+corrected against the live store seven weeks ago and went stale again** — which
+is a different and more useful claim, because it says the error recurs rather
+than that it happened once. An agent answering price questions from the registry
+would be wrong in both directions at once.
+
+**Six DRAFT and three ARCHIVED products carry prices with `publishedAt` null.**
+Whether an automatically-connected feed excludes them **is not established, and
+this run could not establish it**: the agent builder is a live system and Class
+A does not reach it. Raised as a question, not a claim. T-380.
+
+One product is priced at a round **$500.00** in a catalogue of odd-cent figures
+— the signature of a chosen price among automatic markups. Noted, not
+interpreted.
+
+### A correction to this record
+
+**The 2026-12-11 cash review published the acrylic ornament's range as
+"$19.96–$157.44". The real range is $19.96–$746.48.** That run read
+`variants(first: 3)`, saw three prices and presented the highest as the top of
+the range. **Three variants are not a product's price range**, and the brief
+went further by calling $157.44 "an outlier worth checking" — the true ceiling
+is almost five times that and sits just under the catalogue maximum.
+
+**This is T-44's lesson in a new place.** T-44 was about a non-full page being
+evidence of absence while a full page is not evidence of coverage; **the same
+error with `first: 3` on variants produced a published figure that was wrong by
+$589.04.** Today's read takes the range from `priceRangeV2` on the product.
+T-379.
+
+### Register
+
+**380 rows, 334 open, 310 past due (92.81%), 66 Critical and open, 31 Done.**
+**T-378–T-380 added.** Board unchanged at 40 rows, 40 packets, 22 pending.
+
+**Past due: 88%, 91%, 91%, 93%, 94%, 93% on 281, 295, 295, 302, 310, 310.**
+**The share fell for the first time in six runs and nothing was closed to cause
+it.** The count is identical at 310; the denominator grew by three because
+today's rows are not yet due. **Recorded as arithmetic, not progress**, so a
+later run does not read the dip as recovery.
+
+### A correction to OL-0161
+
+**Yesterday's entry recorded the register at "376 rows, 330 open" and computed
+"310 of 330 is 93.94%". The register held 377 rows and 331 open, and 93.66%.**
+The counts paragraph in the log was written before **T-377** was added by the
+same run's counterparty-pass fix, and was not recomputed afterwards. **The
+register's own counts paragraph was correct**; only the log's copy was stale.
+**The figures in this entry were recounted from the file rather than carried
+forward from yesterday**, which is why the discrepancy surfaced at all.
+
+### Process
+
+**The brief leads with a deadline, not with the quiet reads.** Shopify is
+unchanged for a sixth reading and the calendar empty for a twentieth, and the
+brief says so plainly rather than inflating either. **What it does not do is
+call the day quiet**, because the run produced a measurement and a correction
+that were not in the record at 10:50Z.
+
+**Both findings were obtainable without anybody's decision, which is why this
+run obtained them.** Twenty-two packets are pending and the agent publishes in
+four days; the useful thing a Class A run can do in that position is reduce what
+the owner has to work out before answering, not add a twenty-third packet.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0163

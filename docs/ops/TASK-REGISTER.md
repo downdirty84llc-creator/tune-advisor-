@@ -411,31 +411,40 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-375 | A third CI failure on the AI tuning repo, all jobs failed; repo outside this GitHub scope     | ops        | Normal       | **Awaiting Owner**       | Owner | **T-340**, T-329             | 2026-12-21   |
 | T-376 | A second vendor release notice confirms T-371: these are releases, not licence expiries       | ops        | Normal       | No Action (accepted)     | A     | **T-371**                    | 2026-12-17   |
 | T-377 | The withhold list has drifted: two entries were already published 4-5x on this branch         | ops        | Normal       | In Verification          | Agent | **A-38**, T-332              | 2026-12-21   |
+| T-378 | Live catalogue is $4.65-$777.63 across 94 active; registry's corrected ceiling stale again    | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-40**, T-373              | 2026-12-21   |
+| T-379 | Correction: 12-11 ornament ceiling $157.44 came from 3 variants; range tops $746.48           | finance    | Normal       | In Verification          | Agent | **T-344**, T-44              | 2026-12-18   |
+| T-380 | 6 DRAFT and 3 ARCHIVED products; whether a catalogue feed excludes them is unestablished      | sales      | **High**     | **Awaiting Owner**       | Owner | **A-40**, T-373              | 2026-12-21   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 40 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **221 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **377 tasks.** Recounted mechanically with
+Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 42 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **223 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **380 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-17** (**T-372–T-376 added by the
-inbox intake**, one closed on arrival, **T-377 raised by this run's own control
-pass**, **and A-40 raised**). **221 of the 377 rows are Awaiting Owner**, **310
-of the 331 open rows are past due**, and **sixty-five rows are Critical and
-open.** **Three rows fall due today.** **Twenty-two approval packets pending**,
-counted from the board rather than carried forward. **This figure counts pending
-packets only; counting answered ones too overstated it by ten on 2026-11-25 —
-see T-257.** **Past due: 89%, 88%, 91%, 91%, 93%, 94% across the last six runs,
-counts 281, 281, 295, 295, 302, 310 — six shares, six counts, checked against
-each other because they diverge when the open total moves. 310 of 331 is 93.66%
-and the 94% is rounded, not asserted.** **A-21 now gates seventeen rows and has
-overtaken A-30 at sixteen for the first time** — both new Critical rows cite it,
+and IDs checked for duplicates — last **2026-12-17** (**T-372–T-377 added by the
+inbox intake and its control pass**, one closed on arrival, **T-378–T-380 added
+by the daily brief from a full catalogue read**, **and A-40 raised**). **223 of
+the 380 rows are Awaiting Owner**, **310 of the 334 open rows are past due**,
+and **sixty-six rows are Critical and open.** **Three rows fall due today.**
+**Twenty-two approval packets pending**, counted from the board rather than
+carried forward. **This figure counts pending packets only; counting answered
+ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 88%, 91%,
+91%, 93%, 94%, 93% across the last six runs, counts 281, 295, 295, 302, 310, 310
+— six shares, six counts, checked against each other because they diverge when
+the open total moves. 310 of 334 is 92.81%.** **The share fell for the first
+time in six runs and nothing was closed to cause it**: the count is identical at
+310 and the denominator grew by three, because the rows added today are not yet
+due. **A falling past-due share is an arithmetic result here, not progress**,
+and it is recorded that way so a later run does not read it as recovery. **A-21
+gates seventeen rows and leads A-30 at sixteen, both unchanged**: **the three
+rows added today cite A-40 and T-373, not A-21.** They bear on it all the same,
 because **the authorisation A-21 holds is the authorisation to quote a price,
 and the channel scheduled to publish on 2026-12-21 quotes prices to customers
-automatically.** A-19 fourteen, A-25 twelve, A-32 nine, A-31 and A-37 five each.
-**Critical and open rose 63 to 65.**
+automatically from the catalogue these rows measure** — but **bearing on a gate
+is not being gated by it, and the counts above say which.** A-19 fourteen, A-25
+twelve, A-32 nine, A-31 and A-37 five each. **Critical and open rose 65 to 66.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
