@@ -405,32 +405,37 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-369 | Google asks for Christmas Eve hours; 8 days out, on the only funnel ever measured             | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-313**                    | 2026-12-22   |
 | T-370 | ventures.md records no owner capacity at all, yet prices on-site scope and hourly transit     | ops        | **High**     | **Awaiting Owner**       | Owner | A to report                  | 2026-12-18   |
 | T-371 | The vendor notice is a software release, not a licence expiry; the 12-11 gap is closed        | ops        | Normal       | No Action (accepted)     | A     | **T-328**                    | 2026-12-16   |
+| T-372 | An AI agent auto-publishes to customers 2026-12-21T16:07Z; inaction is what publishes it      | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-40**, A-21               | 2026-12-21   |
+| T-373 | The agent answers from a ladder ventures.md records as wrong three ways, six rungs missing    | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-40**, A-21               | 2026-12-21   |
+| T-374 | Agent live 12-21, front door off 12-28: seven days pointing customers at a site going dark    | ops        | **High**     | **Awaiting Owner**       | Owner | **A-40**, A-37               | 2026-12-21   |
+| T-375 | A third CI failure on the AI tuning repo, all jobs failed; repo outside this GitHub scope     | ops        | Normal       | **Awaiting Owner**       | Owner | **T-340**, T-329             | 2026-12-21   |
+| T-376 | A second vendor release notice confirms T-371: these are releases, not licence expiries       | ops        | Normal       | No Action (accepted)     | A     | **T-371**                    | 2026-12-17   |
+| T-377 | The withhold list has drifted: two entries were already published 4-5x on this branch         | ops        | Normal       | In Verification          | Agent | **A-38**, T-332              | 2026-12-21   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **31 Done** · **12 No Action** · **2 Accepted Risk** · 40 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **217 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **371 tasks.** Recounted mechanically with
+Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 40 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **221 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **377 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-16** (**T-368–T-371 added by the
-inbox intake**, one of them closed on arrival as No Action). **217 of the 371
-rows are Awaiting Owner**, **302 of the 326 open rows are past due**, and
-**sixty-three rows are Critical and open.** **Eight rows fall due today.**
-**Twenty-one approval packets pending**, counted from the board rather than
-carried forward. **This figure counts pending packets only; counting answered
-ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 87%, 89%,
-88%, 91%, 91%, 93% across the last six runs, counts 268, 281, 281, 295, 295, 302
-— six shares, six counts, checked against each other because they diverge when
-the open total moves. 302 is the first time the count has crossed 300 and 93% is
-the highest share this record has read. The whole of the rise since 268 is
-ageing, not new work: every one of the six readings closed fewer rows than it
-opened, and nothing in the series records a row leaving the past-due set by
-being done. 302 of 326 is 92.64% and the 93% is rounded, not asserted.** **A-30
-gates sixteen rows, A-21 and A-19 thirteen each, A-25 twelve, A-32 eight with
-two of its rows past due since 12-11. Critical and open held at 63 for a third
-consecutive run.**
+and IDs checked for duplicates — last **2026-12-17** (**T-372–T-376 added by the
+inbox intake**, one closed on arrival, **T-377 raised by this run's own control
+pass**, **and A-40 raised**). **221 of the 377 rows are Awaiting Owner**, **310
+of the 331 open rows are past due**, and **sixty-five rows are Critical and
+open.** **Three rows fall due today.** **Twenty-two approval packets pending**,
+counted from the board rather than carried forward. **This figure counts pending
+packets only; counting answered ones too overstated it by ten on 2026-11-25 —
+see T-257.** **Past due: 89%, 88%, 91%, 91%, 93%, 94% across the last six runs,
+counts 281, 281, 295, 295, 302, 310 — six shares, six counts, checked against
+each other because they diverge when the open total moves. 310 of 331 is 93.66%
+and the 94% is rounded, not asserted.** **A-21 now gates seventeen rows and has
+overtaken A-30 at sixteen for the first time** — both new Critical rows cite it,
+because **the authorisation A-21 holds is the authorisation to quote a price,
+and the channel scheduled to publish on 2026-12-21 quotes prices to customers
+automatically.** A-19 fourteen, A-25 twelve, A-32 nine, A-31 and A-37 five each.
+**Critical and open rose 63 to 65.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck

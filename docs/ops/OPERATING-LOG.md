@@ -19227,4 +19227,154 @@ design. **The read was chosen to test a specific claim, and it did.**
 
 ---
 
-## Next entry: OL-0161
+## OL-0161 — 2026-12-17 inbox and lead intake · the first item here whose approval boundary is crossed by doing nothing
+
+**Routine** `/dd84-inbox-intake`, Class A, **fired 10:20:47Z** against a 10:20Z
+schedule. **Run 10:21:15Z–10:25:03Z, both read from the clock** (T-116).
+
+**Intake: `docs/ops/briefs/2026-12-17-inbox-intake.md`.** **Nothing was sent,
+labelled, filed, trashed or downloaded and no link was opened.** Nothing written
+into `docs/growth/`.
+
+**Before** `HEAD` = origin = `5605f7a`, clean, no `src/`, **147 tracked files
+against the prompt's 28 — ninety-fifth run.** **The container changed again
+overnight and all three controls survived** with their 186 literals, confirmed
+before any read.
+
+**Window: since 2026-12-16T10:21Z — 24 hours.**
+
+### The finding
+
+**A customer-facing AI agent for DD84 publishes itself at 2026-12-21T16:07Z
+unless somebody intervenes.** The message says so exactly, and was read in full:
+_"Your agent will be automatically published in 5 days, on December 21, 2026 at
+16:07 UTC"_; _"It'll respond to customers using your latest business info and
+agent instructions"_; _"If you connect a product catalog before launch, we may
+add it to your agent automatically"_; _"Saving changes to what your agent says
+cancels automatic publishing."_ A companion message confirms **the business
+profile was approved**. **All three messages were read** — none carries an
+unread flag, which almost nothing in this inbox lacks.
+
+**This is the first item in this record where the approval boundary is crossed
+by inaction.** Classes C–G gate _doing_ something — sending, publishing,
+changing live pricing. **Here publication happens unless someone acts, at a
+stated time on a stated date.** **Yesterday's GitHub App item was the exact
+inverse and the brief draws the contrast**: there, GitHub's own text guaranteed
+that ignoring retains current permissions, so inaction was safe and complete.
+**Here inaction is the change.** That is why this is Critical rather than High,
+and A-40 says the same in its own words. T-372.
+
+### Why the content matters, evidenced from the registry itself
+
+**`ventures.md` records its own price ladder as having been wrong in three
+distinct ways** against the live store — an archived product still listed, a
+floor stated $50 high and a ceiling stated $99 low — and in its own words **"six
+active service rungs were missing from this ladder, and they are the ones a
+half-diagnosed job needs."** **An agent answering from "your latest business
+info" answers from that.** T-373.
+
+**And it would do the one thing A-21 exists to prevent.** A-21 is approved
+**with row 1 held, and the held row is the authorisation to quote a price.**
+**An automated agent answering price questions does precisely what that hold
+forbids a human from doing, without a gate and at scale.** **That is not a side
+effect of publication; it is publication's main function.**
+
+**A-21 now gates seventeen open rows and has overtaken A-30 for the first
+time**, because both new Critical rows cite it.
+
+### The collision nobody arranged
+
+**The agent publishes 2026-12-21. The front door switches off 2026-12-28**
+(A-37, still pending). **Seven days of an AI agent directing customers to a
+website with a scheduled end date.** T-374.
+
+### What was refused
+
+**Nothing says the agent would behave badly, and the brief says so.** What it
+says is narrower and checkable: the content has a documented correction history,
+the pricing gate would not apply, and the destination has an end date. **Whether
+any of that produces a wrong answer to a real customer is not established and
+cannot be established from here** — which is the argument for looking before
+16:07Z on the 21st rather than after.
+
+**The agent builder was not opened.** It is a live system and Class A does not
+reach it. **The escape hatch was reported rather than taken**: saving any change
+cancels automatic publication, and the builder allows keeping it unpublished.
+**Both are free, both are reversible, and both are the owner's.**
+
+### Also
+
+**A third CI failure on the AI tuning repository** — "All jobs have failed" on a
+studio preview build — against a database paused since 12-10. **The run could
+not be read: that repository is outside this session's GitHub scope**, which is
+a limit and was reported as one. T-375.
+
+**A second vendor software release notice confirms T-371 rather than merely
+repeating it**: these are release notifications, not licence expiries, so the
+worry the 12-11 intake declared is closed for good and not just once. T-376,
+closed on arrival.
+
+**A fast-food order receipt carrying a name, address and telephone was counted
+and nothing more**, and a card issuer's advisory on "security tips when using AI
+agents" arrived the same day the business approved an agent to speak for it —
+**noted as coincidence and not drawn on.**
+
+### Absence
+
+**`in:sent` returned zero and `SENT` is unchanged at 291 threads and 533
+messages for a fourth consecutive reading** — **12-13's tune delivery remains
+the only message out of this account in twelve days.** **`list_drafts` returned
+zero.** **Respond has held at 35 threads and 28 unread for fifteen consecutive
+days.**
+
+Both searches paginated to completion: primary 16 of 25, sweep 30 of 50, neither
+full (T-254). **Fourteen of the 30 swept threads were not opened.**
+
+**New customer enquiries: zero, the fourteenth consecutive run** — **and the
+business approved an automated system to answer customer questions on the same
+day that count reached fourteen.**
+
+### Register
+
+**376 rows, 330 open, 310 past due (94%), 65 Critical and open, 31 Done.**
+**T-372–T-376 added, one closed on arrival, and A-40 raised, taking the board to
+40 rows and 40 packets with 22 pending.**
+
+**Past due: 89%, 88%, 91%, 91%, 93%, 94% on 281, 281, 295, 295, 302, 310.**
+**310 of 330 is 93.94% and the 94% is rounded, not asserted.**
+
+### Process
+
+**The quotations in the brief are verbatim from one message read in full**, and
+the brief says which message and that the other two were read only to their
+subjects and snippets. **A deadline this consequential is not reported from a
+snippet.**
+
+**The counterparty pass fired twice and both were the control crying wolf, so
+the control was pruned rather than the prose contorted.** It flagged a vendor's
+name and a catalogue price floor. **Both are already published on this branch**
+— the name **five times in this very log**, the price **four times across
+`ventures.md`, `docs/growth/` and an October intake brief** — and both were
+checked against the remote before anything was decided. **Neither is customer
+identity, a payment detail, a credential or an unapproved category**; one is a
+public company and the other a catalogue figure A-13 permits.
+
+**Both entries were swept into the list as sender-domain fragments and payment
+amounts, and are being used here as ordinary business facts.** **The two were
+removed with the evidence recorded, 186 literals to 184**, and the rest of the
+list was left alone: **auditing 184 entries against what the branch already
+publishes is real work and belongs in a task, not in an intake under a four-day
+deadline.** T-377.
+
+**The reason to prune rather than reword is that a control which cries wolf gets
+ignored.** **Two false positives in one run, both on strings the repository
+already carries several times over, is the point at which a future run starts
+overriding the pass by habit** — and that is a worse failure than either
+literal. **The gate and the pass were re-run after the change and both came back
+clean.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0162

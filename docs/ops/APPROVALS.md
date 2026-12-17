@@ -65,6 +65,7 @@ and actual result.
 | A-37 | The front door is scheduled off 2026-12-28 — keep it, and on what card?     | E     | **Pending**                         | T-309, T-310, T-103, A-30          |
 | A-38 | Where should the leak gate live? Publishing it here is a disclosure         | B     | **Pending**                         | T-332, A-13, T-256                 |
 | A-39 | A monthly fulfilment subscription, one lifetime order. Keep it past 01-04?  | E     | **Pending**                         | T-345, A-30, T-299, T-336          |
+| A-40 | An AI agent publishes itself to customers on 2026-12-21. Decide first?      | E     | **Pending**                         | T-372, T-373, T-374, A-21          |
 
 **Ten packets are with the owner: A-07, A-10, A-17, A-22, A-23, A-24, A-25,
 A-26, A-27 and A-28.** **A-27 was raised on 2026-11-10 by the owed Monday
@@ -4140,6 +4141,91 @@ the store in 49 days.
 listings verified intact, or kept with a named person and a date for the
 marketing that justifies it. **Either answer is a result. A fourth default
 renewal is not.**
+
+**Decision:** APPROVE / APPROVE WITH CHANGES / DEFER / REJECT
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
+
+## A-40 — A customer-facing AI agent publishes itself on 2026-12-21. Publish, edit, or keep it unpublished?
+
+**Raised** 2026-12-17 by `/dd84-inbox-intake` · **Class E** · **Pending** ·
+Links: T-372, T-373, T-374, A-21, A-37
+
+**Decision requested** — Whether to let an AI agent that answers customer
+questions about Down Dirty 84 LLC publish itself at **2026-12-21T16:07Z**, to
+edit it first, or to keep it unpublished.
+
+**Business objective** — To make publication a decision rather than a default,
+on a channel that will speak to customers in DD84's name using content this
+record has already corrected.
+
+**Source and context** — Three messages arrived 2026-12-16 and **all three were
+read**. The operative one, read in full at 10:24Z on 2026-12-17, states: _"Your
+agent will be automatically published in 5 days, on December 21, 2026 at 16:07
+UTC"_; _"It'll respond to customers using your latest business info and agent
+instructions"_; _"If you connect a product catalog before launch, we may add it
+to your agent automatically"_; and _"Saving changes to what your agent says
+cancels automatic publishing."_ A second message confirms the **business profile
+was approved**. Thread `1a27f9bfbfc16724`.
+
+**This is the first item in this record where the approval boundary is crossed
+by inaction.** Classes C–G gate doing something. **Here publication happens
+unless somebody intervenes, at a stated time on a stated date.**
+
+**Recommended plan** — **Keep it unpublished, or save one edit to cancel
+automatic publication, before 2026-12-21T16:07Z** — then decide publication
+separately and unhurried. **Both are free and both are reversible**, and the
+message names them. **The recommendation is not against the agent**; it is
+against publishing one by timer while three of its inputs are open questions.
+
+**Alternatives considered**
+
+1. **Let it publish as configured.** Defensible only if someone has read what it
+   will say. **Nobody in this record has**, and the agent builder was not opened
+   by this run because that is a live system.
+2. **Publish after correcting the price ladder.** Sound, but **the ladder's
+   correction is itself unfinished** — `ventures.md` records six rungs that were
+   missing and four more "not yet added" — and the deadline is four days away.
+3. **Publish with the product catalogue connected.** **Not recommended.** The
+   storefront holds 103 products and one lifetime order, at prices whose odd
+   cents read as automatic supplier markup; an agent quoting those quotes a
+   dropship markup as DD84's price.
+
+**Cost and cash impact** — **None stated by the source and none assumed.** No
+fee appears in any of the three messages. **The cost at risk is not money but a
+wrong price quoted in DD84's name**, which this record cannot size.
+
+**Risks and safeguards** — Three, each already documented here rather than
+inferred:
+
+- **The content.** `ventures.md` records its own ladder as wrong in three ways
+  against the live store, and six active rungs as having been missing.
+- **The gate.** **A-21 is approved with row 1 held, and the held row is the
+  authorisation to quote a price.** An automated agent answering price questions
+  does precisely what that hold forbids, without a gate.
+- **The destination.** **The front door switches off 2026-12-28** (A-37, still
+  pending) — **seven days after the agent would start directing customers to
+  it.**
+
+Standing rules that bear on it and are not negotiable: **never fabricate a
+customer, review, dyno figure, result or endorsement; never guarantee a power
+figure or a result; never market emissions-equipment defeat.** **DD84 has three
+paying customers and no testimonial library**, so an agent asked what customers
+say has nothing true to draw on. **T-362 logged a quote reading "50 State Legal:
+NO" two days ago.**
+
+**Systems affected** — A customer-facing channel in DD84's name; potentially the
+Shopify catalogue, if connected.
+
+**Customer/public impact** — **Direct and unsupervised once published.** That is
+the whole of the decision.
+
+**Success test** — Before 2026-12-21T16:07Z, the agent is either **deliberately
+published after someone has read what it says**, or **deliberately held
+unpublished**. **A publication that happens because the date arrived is a
+failure of this packet whichever way the agent then performs.**
 
 **Decision:** APPROVE / APPROVE WITH CHANGES / DEFER / REJECT
 
