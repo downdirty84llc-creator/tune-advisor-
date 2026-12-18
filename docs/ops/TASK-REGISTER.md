@@ -422,37 +422,43 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-386 | A card issuer's AutoPay takes the full statement balance on 2026-12-21, not a minimum         | finance    | **High**     | **Awaiting Owner**       | Owner | **A-19**                     | 2026-12-21   |
 | T-387 | Sender presenting as Shopify Partners from a free mail account; second such angle             | compliance | Normal       | **Awaiting Owner**       | Owner | **T-52**                     | 2026-12-21   |
 | T-388 | Supplier marketing claims an LS/LT price rise 2027-01-01; catalogue is marked-up dropship     | sales      | Normal       | **Awaiting Owner**       | Owner | **T-378**                    | 2026-12-27   |
+| T-389 | Two unattributed-inflow totals for two windows; nothing states how they relate                | finance    | **High**     | In Verification          | Agent | **T-348**, T-113             | 2026-12-21   |
+| T-390 | Five of six registry revenue lines cannot be re-verified at all, not merely stale             | finance    | **High**     | In Verification          | Agent | **T-346**, A-27              | 2026-12-22   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 42 In
+Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 44 In
 Verification · 4 In Progress · **17 Awaiting Approval** · **231 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **388 tasks.** Recounted mechanically with
+· 7 Blocked · 39 Planned · 2 Backlog. **390 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
 and IDs checked for duplicates — last **2026-12-18** (**T-381–T-388 added by the
-inbox intake**, which caught a live remote-tuning job in progress). **231 of the
-388 rows are Awaiting Owner**, **313 of the 342 open rows are past due**, and
-**sixty-nine rows are Critical and open.** **Five rows fall due today.**
-**Twenty-two approval packets pending**, counted from the board rather than
-carried forward. **This figure counts pending packets only; counting answered
-ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 91%, 91%,
-93%, 94%, 93%, 92% across the last six runs, counts 295, 295, 302, 310, 310, 313
-— six shares, six counts, checked against each other because they diverge when
-the open total moves. 313 of 342 is 91.52%.** **The share has now fallen twice
-running while the count rose both times**, from 310 to 313: **eleven rows were
-added in two days and none of them is past due yet, so the denominator outran
-the numerator.** **Nothing was closed on either day.** **A falling past-due
-share is an arithmetic result here, not progress** — recorded twice now, because
-the second consecutive fall is exactly where a later run starts reading it as
-recovery. **A-21 gates nineteen rows**, counted mechanically from the approval
-column rather than carried forward: T-381 and T-383 both cite it, because **the
-authorisation A-21 holds is the authorisation to quote a price, and DD84 has now
-delivered calibration work to two customers in five days without quoting one.**
-**A-19 rose to seventeen and has overtaken A-30 at sixteen for second place.**
-A-25 thirteen, A-32 nine, then A-08, A-13, A-31, A-37 and A-40 at five each.
-**Critical and open rose 66 to 69.**
+inbox intake**, which caught a live remote-tuning job in progress, **and
+T-389–T-390 by the cash review**; **the daily brief between them added none, the
+intake having already raised the same findings**). **231 of the 390 rows are
+Awaiting Owner**, **313 of the 344 open rows are past due**, and **sixty-nine
+rows are Critical and open.** **Five rows fall due today.** **Twenty-two
+approval packets pending**, counted from the board rather than carried forward.
+**This figure counts pending packets only; counting answered ones too overstated
+it by ten on 2026-11-25 — see T-257.** **Past due: 91%, 93%, 94%, 93%, 92%, 91%
+across the last six runs, counts 295, 302, 310, 310, 313, 313 — six shares, six
+counts, checked against each other because they diverge when the open total
+moves. 313 of 344 is 90.99%.** **The share has fallen on three consecutive runs,
+and the count behind it has now stopped moving**: 310, 313, 313 against open
+totals of 334, 342 and 344. **Thirteen rows were added across 12-17 and 12-18,
+not one of them past due yet, and nothing was closed on any of the three runs**
+— so the denominator climbed while the numerator stood still. **A falling
+past-due share is an arithmetic result here, not progress** — recorded on all
+three runs, because a third consecutive fall is where a later run stops checking
+and reads it as recovery. **A-21 gates nineteen rows**, counted mechanically
+from the approval column rather than carried forward: T-381 and T-383 both cite
+it, because **the authorisation A-21 holds is the authorisation to quote a
+price, and DD84 has now delivered calibration work to two customers in five days
+without quoting one.** **A-19 rose to seventeen and has overtaken A-30 at
+sixteen for second place.** A-25 thirteen, A-32 nine, then A-08, A-13, A-31,
+A-37 and A-40 at five each. **Critical and open held at 69 — the cash review's
+two rows are High, not Critical.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck

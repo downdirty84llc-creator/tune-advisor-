@@ -19723,4 +19723,150 @@ customer who has.
 
 ---
 
-## Next entry: OL-0165
+## OL-0165 — 2026-12-18 weekly revenue and cash review
+
+**Run:** 2026-12-18, fired 11:10:49Z, started 11:11:05Z, finished
+2026-12-18T12:42:26Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-cash-review`. **Class A. No money was moved** — nothing
+charged, refunded, transferred, subscribed or accepted; payment systems read
+only. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `2737d38`,
+clean, no `src/`. **150 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-18-cash-review.md`. Week covered: 12-12 to 12-18.
+
+### The week
+
+**DD84 delivered calibration work to two different customers this week and
+closed $0.00 of revenue.** Two deliveries, zero invoices, zero quotes.
+
+**This is a different condition from the one previous reviews have reported.** A
+stalled pipeline has not consumed anything yet. **Delivered work has already
+spent the owner's hours**, and the review says so in those terms rather than
+folding both into "pipeline".
+
+### The baseline could mostly not be re-verified, which is not the same as stale
+
+The prompt says the August baseline is stale by the 30-day rule. **It is — and
+so is the line beneath it**, at 137 days and 49 days respectively.
+
+**Re-verification was attempted on all six registry revenue lines and succeeded
+on one.** The storefront line was confirmed live. **The other five rest on a
+system this session cannot reach at all**, so the review quotes them as the
+registry's figures at the registry's dates and **not as current fact**.
+
+**"Stale" implies a re-read would fix it. For five of the six, no re-read is
+possible from here**, which is a stronger and more useful statement — and it is
+the reason T-390 was raised: the registry should record which lines are
+unverifiable rather than merely old.
+
+**$499.18 retained on order #1001 is still the only revenue figure traced end to
+end, 50 days on.** **Nothing has been added to the traced column since**, and
+the review reports that as the finding rather than repeating the figure
+approvingly.
+
+### Two unattributed totals, no stated relationship
+
+**`ventures.md` carries $1,550.00 of $2,100.00 unattributed for the October
+window (verified 2026-10-30). The 12-11 cash review carries $2,200.00
+unattributed since 2026-11-30 (T-348).** **These are different quantities over
+different windows and neither supersedes the other.**
+
+**A reader could add them to $3,750 or assume the later replaced the earlier,
+and both readings are wrong.** Nothing in the record said which until now.
+T-389.
+
+### Receivables ageing is empty, and that is the defect
+
+**Invoiced receivables are $0.00, so there is nothing to age.** The review
+states plainly that this is not a clean result: **$1,049.00 is priced and never
+invoiced ($699.00 on T-185, $350.00 on T-221), and the two December deliveries
+have no price to be invisible about.**
+
+**T-221 names the largest overdue receivable at $350.00 — the largest the record
+can name, because it is the largest with a number attached.** Either December
+job could exceed it and nobody can say.
+
+**A conditional figure was given and fenced.** If both December jobs were priced
+on the registry's GM Core rung they would be worth **$700 to $1,300** between
+them, **12.5% to 23.3% of derived all-time receipts.** **The range stays a
+range, no midpoint is offered, and two caveats are attached**: which rung
+applies is Class E, **and one of the two vehicles is not a GM**, so that rung
+may not reach it. **It is there to show an order of magnitude, labelled as not a
+receivable.**
+
+### Margin
+
+**Not computed and not estimated.** Both December jobs lack a price and a
+recorded delivery cost. **Order #1001 remains the only traced margin line, and
+the review is explicit that it is a payment-processing margin rather than a job
+margin** — $550.00 charged, $530.31 paid out, $31.13 of it Georgia and county
+sales tax, $499.18 retained — **because the cost of fulfilling it is not
+recorded either.**
+
+### Cash position
+
+**Both withheld and unread, and the review says both.** A-19 withholds the
+figure; **no bank or card connector exists in this session, so the balance was
+not available to withhold in the first place.** Reporting only "withheld" would
+imply a number was read and suppressed. **The shape is given instead:** the
+business debit card deliberately off since 2026-12-14 and still off, and a full
+statement balance due to be withdrawn 2026-12-21.
+
+**Four of the five payment surfaces this business uses cannot be read from
+here.** The $0.00 in the review's first table is **the storefront's** closed
+revenue for the week, confirmed live — **not a claim that no money moved
+anywhere.** Unknown is not zero.
+
+### Register
+
+**390 rows, 344 open, 313 past due (90.99%), 69 Critical and open, 31 Done.**
+**T-389 and T-390 added, both High and both agent-owned** — they are this
+record's work to fix, not the owner's.
+
+**Past due: 91%, 93%, 94%, 93%, 92%, 91% on 295, 302, 310, 310, 313, 313.**
+**The share has fallen on three consecutive runs and the count behind it has now
+stopped moving** — 310, 313, 313 against open totals of 334, 342, 344.
+**Thirteen rows added across two days, none past due yet, nothing closed on any
+of the three runs.** Recorded as arithmetic for the third time, **because a
+third consecutive fall is where a later run stops checking.**
+
+### The pass fired a second time today, on the same revenue line
+
+**It flagged `31.13` — the Georgia and county sales tax on order #1001**, part
+of the one revenue line this record has traced end to end. **Published 22 times
+across `docs/`, three of them in `ventures.md`.** Same category as this
+morning's prune: **a revenue component A-13 permits, not an account-level figure
+A-19 protects.** Pruned: **183 literals to 182.**
+
+**A hypothesis was checked and was wrong, and that is recorded rather than
+quietly dropped.** The expectation on seeing a second hit was that the whole
+order #1001 breakdown had been swept onto the list and would keep firing every
+time a cash review ran. **It had not.** Of the four components, one was pruned
+this morning, this was the second, **and `530.31` and `499.18` were never on the
+list at all** — 41 and 30 publications respectively and no entry. **So there is
+no pattern here, only two strays**, and saying "the list holds the whole
+breakdown" would have been a tidier sentence than the truth.
+
+**The rule recorded in OL-0164 held on first contact**, which is the only reason
+this took one check rather than an argument: a standing decision speaks to the
+literal or it does not. **A-13 permits revenue figures, nothing says to stop
+writing them, so the control gives way.** The institution name this morning went
+the other way on the same test. T-377 still owns the remaining 182.
+
+### Process
+
+**Three routines fired within fifty minutes and all three produced output.** The
+intake at 10:20Z, the daily brief at 10:50Z — interrupted by a worker restart
+and resumed — and this review at 11:10Z. **The brief deliberately added no
+register rows**, the intake having raised the same findings three hours earlier
+from the same evidence; **this review added two that the intake could not have
+found, because they come from comparing the registry against itself rather than
+from the mailbox.**
+
+**The counterparty pass fired on the daily brief's revenue figure and was pruned
+to 183 literals; the reasoning is in OL-0164** and is not repeated here.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0166
