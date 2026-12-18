@@ -19620,4 +19620,107 @@ entry now says "a US-format calendar date" and carries no example.
 
 ---
 
-## Next entry: OL-0164
+## OL-0164 — 2026-12-18 daily command brief
+
+**Run:** 2026-12-18, fired 10:50:39Z, started 10:50:52Z, finished
+2026-12-18T12:38:46Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` =
+`a894ac2`, clean, no `src/`. **150 tracked files against the prompt's 28 —
+ninety-eighth run.** **Output:** `docs/ops/briefs/2026-12-18-daily-brief.md`.
+
+**This run was interrupted by a worker restart**, which cut off the Shopify call
+mid-flight. **The checkout was re-verified after the restart before anything was
+written**, the call was re-issued, and the brief records that it finished around
+12:40Z rather than shortly after 10:50Z. **Nothing was lost and the brief does
+not imply it ran straight through.** This is the sixth restart in this stretch
+of runs; the count is kept because the cumulative cost is real even when each
+run recovers.
+
+### The finding
+
+**The datalog is still unread, and this run checked rather than assumed.** One
+metadata read at 12:40Z confirmed the `UNREAD` label still on the message that
+arrived 2026-12-17T22:09:31Z — **14 hours 31 minutes**, against a customer who
+answered DD84's request in **29 minutes**.
+
+**Re-checking was the right call and would have been the right call either
+way.** Had the owner opened it overnight, the brief's first section and first
+priority would both have been wrong. **Carrying yesterday's state forward into
+today's lead item is exactly the mistake that produced the T-206
+misattribution** on 2026-12-11; one cheap read removes the risk.
+
+**The brief says plainly that this is the first time the record shows DD84
+holding up a job the customer is actively participating in.** Earlier briefs
+have reported stalled quotes and unanswered leads — **a stalled quote is a
+customer who has not replied; this is a customer who did.**
+
+### What else was read
+
+**Calendar 18–24 December: empty. Twenty-first consecutive empty reading**, over
+a window chosen to span 2026-12-21 (the agent **and** the AutoPay) and
+2026-12-24 (Christmas Eve, which T-369 has been asking about since 12-16). **Two
+committed events on the 21st and no calendar entry for either.**
+
+**Shopify: `ordersCount` EXACT = 1, order #1001, $550.00, `PAID`, `FULFILLED`,
+$0.00 refunded — seventh consecutive identical reading.** **Two calibrations
+were delivered yesterday and $0.00 was charged for them.**
+
+### Register
+
+**No rows added and none closed.** 388 rows, 342 open, 313 past due (91.52%), 69
+Critical and open, 31 Done. Board unchanged at 40 rows, 22 pending.
+
+**This is the first run in some time to add nothing**, and deliberately: **the
+intake three hours earlier had already raised T-381–T-388 from the same
+evidence.** A daily brief that re-raised them would have inflated the register
+without adding a fact. **The brief cites OL-0163 instead.**
+
+**Gating recounted from the approval column, not carried forward: A-21 19, A-19
+17, A-30 16, A-25 13, A-32 9, then A-08, A-13, A-31, A-37, A-40 at 5.**
+
+### A priority was dropped on purpose
+
+**T-368 — saying "ignore" to the GitHub App — left the top three after four
+consecutive briefs.** It is still open, still one word, still free. **It was
+displaced by a customer waiting, not resolved**, and the brief says so in those
+terms **so the omission is not later read as closure.** Dropping an item from a
+priority list silently is how a record starts lying by arrangement rather than
+by assertion.
+
+### The counterparty pass fired again, and was pruned again
+
+**It flagged `550.00` — order #1001's charged total, which is DD84's own
+storefront revenue.** Checked against the remote before anything was decided:
+**the literal appears 63 times across ten files on this branch**, seven of them
+in `ventures.md`, where line 94 carries it as a verified registry metric —
+**"order #1001, $550.00 charged / $530.31 paid out / $499.18 retained"**.
+
+**A-13 permits revenue figures explicitly.** The literal was swept onto the list
+as a bare payment amount, **conflating revenue with the account-level figures
+A-19 protects** — a balance, an overdraft, a declined amount. **An order total
+is neither.** Pruned with the evidence recorded: **184 literals to 183.**
+
+**Three control hits in two days now settle the rule, and it is not "already
+public".** Yesterday two literals were pruned; this morning a card issuer's name
+was **obeyed** and the text changed instead; this afternoon a revenue figure was
+pruned. All three were already published many times over. **What separates them
+is whether a standing decision speaks to the literal.** T-256 says of the
+institution names that A-13 reaches them **but to stop adding more** — so that
+one is obeyed, whatever its publication count. **A-13 says revenue figures are
+permitted** — so that one is pruned. **Publication count is the evidence, not
+the reason.** T-377 still owns the audit of the remaining 183.
+
+### Process
+
+**The brief declines to call the day quiet, and explains why rather than just
+asserting it.** The reads were quiet — two long unchanged streaks — but the
+routine's own instruction is that a quiet day is a real result, **and this is
+not one.** The distinction drawn is between a customer who has not replied and a
+customer who has.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0165
