@@ -19477,4 +19477,147 @@ the owner has to work out before answering, not add a twenty-third packet.
 
 ---
 
-## Next entry: OL-0163
+## OL-0163 — 2026-12-18 inbox and lead intake
+
+**Run:** 2026-12-18, fired 10:20:35Z, started 10:20:47Z, finished
+2026-12-18T10:26:10Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `9a979da`, clean, no `src/`. **149
+tracked files against the prompt's 28 — ninety-seventh run.** **Output:**
+`docs/ops/briefs/2026-12-18-inbox-intake.md`.
+
+### The finding
+
+**This record caught a tuning job while it was still running, for the first
+time.** Between 17:23Z and 22:09Z yesterday, a complete remote-calibration
+revision cycle passed through the business mailbox: a customer file and log in,
+an acknowledgement, a revised calibration out with a DD84 scanner channel
+configuration, a datalog back, **a second revision out, and a second datalog
+back.** Seven messages, three threads — the datalogs landed separately because
+**Gmail threads by subject and every message in the exchange had none** (T-341).
+
+**Two calibrations were delivered in one evening and the record holds no task,
+no price, no scope and no invoice for any of it.** T-381.
+
+**The customer is not the party holding it up.** DD84 asked for a datalog at
+21:40Z; **it arrived at 22:09Z, 29 minutes later, and was still unread 12 hours
+14 minutes on.** T-382.
+
+**Not one of the eleven capture fields the spec names is stated anywhere in the
+exchange** — no name in a body, no vehicle statement, no requested service, no
+urgency, no source, no price. The vehicle was read from file naming and is
+reported as a 6.2 litre with a stage-4 camshaft package; **the lead table was
+left unfilled rather than reconstructed from file names**, which is the one
+thing this routine must not do.
+
+### Two is not an anomaly
+
+The 12-13 delivery (T-350) went to **a different recipient on a different mail
+domain** — established this run by one `in:sent` read of 12–14 December, which
+returned exactly one thread. **So two different customers have received
+calibration work inside five days and neither was priced.** T-350 recorded the
+first as an anomaly; **this entry stops treating it as one.** T-383.
+
+### An advertising account nobody here knew about
+
+**OpenAI Ads Platform wrote to the business address as an advertiser**, and
+`grep -rin 'openai ads'` over `docs/` returns nothing. Read in full: Max Bid and
+Max CPC retire the week of **2027-01-04**, active ad groups switch automatically
+to Target CPA with **the current maximum bid used as the new target**, and — the
+platform's own words — **"These targets are averages, not caps on individual
+bids."** **A cap becomes a not-cap.**
+
+**What was not claimed:** that any campaign is active or uses Max Bid. The email
+is conditional, and settling it means signing in to Ads Manager, **a live system
+outside Class A.** Reported as an exposure to check. T-384.
+
+### The bank removed one answer to A-39
+
+The card-off reminder (thread `1a2871deca1deb2d`) confirms the business debit
+card has been off since **2026-12-14**, matching the 12-15 intake's
+2026-12-14T20:27:34Z. **And it states that recurring payments may still be
+approved while the card is off, and that turning the card off will not stop
+transactions presented as recurring.** **So the card being off is not a control
+over A-39's subscription.** It does not answer A-39; **it removes an answer.**
+T-385.
+
+**A card issuer's AutoPay withdraws on 2026-12-21, set to the full statement
+balance.** **The message states no amount**, so the brief says that rather than
+writing "withheld" — **the figure is the statement balance and it lives in the
+account, not in the email.** Saying "withheld, A-19" would have implied this run
+read a number and declined to publish it, which would be false. T-386.
+
+### Impersonation
+
+A sender **displaying as "Shopify Partners" and signing "Shopify Partners Team"
+from a `gmail.com` address.** Claimed: it is not Shopify and presents as
+Shopify. **Not claimed: malware or a credential trap** — there is no link and no
+attachment, only a request to reply. T-387.
+
+**It is the second party on this angle.** A fourteen-message correspondence
+(`19c04c2c034de2f0`) opens with the same Shopify-Partner framing, and **the
+2026-11-11 intake recorded that one as "not a lead and is not recorded as
+one."** That judgement is not reversed here — **it is reported that the thread
+outgrew it**, having since reached fourteen messages with the owner replying.
+
+### Register
+
+**388 rows, 342 open, 313 past due (91.52%), 69 Critical and open, 31 Done.**
+**T-381–T-388 added; nothing closed.** Board unchanged at 40 rows, 22 pending.
+
+**Past due: 91%, 91%, 93%, 94%, 93%, 92% on 295, 295, 302, 310, 310, 313.**
+**The share has fallen twice running while the count rose both times.** Eleven
+rows in two days, none past due yet, nothing closed on either day — **the
+denominator outran the numerator.** Recorded as arithmetic for the second
+consecutive day, deliberately, because **a second fall is where a later run
+starts reading the dip as recovery.**
+
+**Gating recounted mechanically from the approval column, not carried forward:
+A-21 19, A-19 17, A-30 16, A-25 13, A-32 9, then A-08, A-13, A-31, A-37 and A-40
+at 5.** **A-19 has overtaken A-30 for second place.** The previous run's prose
+would have put A-21 at eighteen by adding two to a carried figure of sixteen;
+**counting gave nineteen, and the count is what was published.**
+
+### Process
+
+**No draft was prepared and the brief says why.** The one exchange warranting a
+reply needs a calibration decision rather than a courtesy note, and **the owner
+already sent "I'll review and send it back" at 17:25Z yesterday** — a second one
+would restart the clock without moving the job.
+
+**Drafts still stand at 54 and Respond at 35 threads, 28 unread — sixteen
+consecutive days.** **The owner sent four real messages yesterday and used none
+of the 54 drafts.** That is reported as an observation about whether this
+routine's drafting reaches anyone, under T-332, rather than as a new task.
+
+**Both controls fired, and they were resolved in opposite directions on
+purpose.** The leak gate flagged a US-format calendar date in the bank's own
+wording as a date-of-birth shape. **It was a transaction date, so the pattern
+was wrong about the meaning and right about the shape** — a US-format date
+beside a person's banking record is exactly what that class is for. **The gate
+was left alone and the text was changed**: the verbatim quotation now ends
+before the date and the date is given in ISO outside it, which is this record's
+house style anyway and does not misquote the source.
+
+**The counterparty pass flagged a card issuer's name, and that one was obeyed
+rather than pruned.** Yesterday two literals were removed from the list because
+both were already published several times and **no decision said to stop.** Here
+the opposite holds: the name is already published a dozen times over, **and
+T-256 is a standing decision whose own title says A-13 reaches it but to stop
+adding more.** **A string being already public is not what made yesterday's
+prune correct — the absence of an instruction was.** The name was replaced with
+"a card issuer" and the thread ID still points at the authoritative message.
+**184 literals, unchanged.**
+
+**The gate then caught its own author for a third time**, flagging the sentence
+above because that sentence reproduced the very string it was describing. **The
+rule this keeps teaching is to write the shape, not an instance of it** — the
+entry now says "a US-format calendar date" and carries no example.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0164

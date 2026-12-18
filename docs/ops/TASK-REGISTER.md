@@ -414,37 +414,45 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-378 | Live catalogue is $4.65-$777.63 across 94 active; registry's corrected ceiling stale again    | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-40**, T-373              | 2026-12-21   |
 | T-379 | Correction: 12-11 ornament ceiling $157.44 came from 3 variants; range tops $746.48           | finance    | Normal       | In Verification          | Agent | **T-344**, T-44              | 2026-12-18   |
 | T-380 | 6 DRAFT and 3 ARCHIVED products; whether a catalogue feed excludes them is unestablished      | sales      | **High**     | **Awaiting Owner**       | Owner | **A-40**, T-373              | 2026-12-21   |
+| T-381 | A full remote-tune revision cycle ran 12-17; no task, price, scope or invoice exists for it   | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-350              | 2026-12-18   |
+| T-382 | Datalog DD84 asked for arrived 29 min later and sat unread 12h; job stalled on our side       | service    | **Critical** | **Awaiting Owner**       | Owner | **T-381**                    | 2026-12-18   |
+| T-383 | Two different customers got tune deliveries in five days; neither priced nor invoiced         | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-350, T-185       | 2026-12-21   |
+| T-384 | ChatGPT Ads account absent from this record; bid cap becomes an average w/o 2027-01-04        | marketing  | **High**     | **Awaiting Owner**       | Owner | **A-25**                     | 2027-01-02   |
+| T-385 | Bank says card being off does not stop recurring charges; removes one answer to A-39          | finance    | **High**     | **Awaiting Owner**       | Owner | **A-39**, A-19               | 2026-12-21   |
+| T-386 | A card issuer's AutoPay takes the full statement balance on 2026-12-21, not a minimum         | finance    | **High**     | **Awaiting Owner**       | Owner | **A-19**                     | 2026-12-21   |
+| T-387 | Sender presenting as Shopify Partners from a free mail account; second such angle             | compliance | Normal       | **Awaiting Owner**       | Owner | **T-52**                     | 2026-12-21   |
+| T-388 | Supplier marketing claims an LS/LT price rise 2027-01-01; catalogue is marked-up dropship     | sales      | Normal       | **Awaiting Owner**       | Owner | **T-378**                    | 2026-12-27   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
 Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 42 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **223 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **380 tasks.** Recounted mechanically with
+Verification · 4 In Progress · **17 Awaiting Approval** · **231 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **388 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-17** (**T-372–T-377 added by the
-inbox intake and its control pass**, one closed on arrival, **T-378–T-380 added
-by the daily brief from a full catalogue read**, **and A-40 raised**). **223 of
-the 380 rows are Awaiting Owner**, **310 of the 334 open rows are past due**,
-and **sixty-six rows are Critical and open.** **Three rows fall due today.**
+and IDs checked for duplicates — last **2026-12-18** (**T-381–T-388 added by the
+inbox intake**, which caught a live remote-tuning job in progress). **231 of the
+388 rows are Awaiting Owner**, **313 of the 342 open rows are past due**, and
+**sixty-nine rows are Critical and open.** **Five rows fall due today.**
 **Twenty-two approval packets pending**, counted from the board rather than
 carried forward. **This figure counts pending packets only; counting answered
-ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 88%, 91%,
-91%, 93%, 94%, 93% across the last six runs, counts 281, 295, 295, 302, 310, 310
+ones too overstated it by ten on 2026-11-25 — see T-257.** **Past due: 91%, 91%,
+93%, 94%, 93%, 92% across the last six runs, counts 295, 295, 302, 310, 310, 313
 — six shares, six counts, checked against each other because they diverge when
-the open total moves. 310 of 334 is 92.81%.** **The share fell for the first
-time in six runs and nothing was closed to cause it**: the count is identical at
-310 and the denominator grew by three, because the rows added today are not yet
-due. **A falling past-due share is an arithmetic result here, not progress**,
-and it is recorded that way so a later run does not read it as recovery. **A-21
-gates seventeen rows and leads A-30 at sixteen, both unchanged**: **the three
-rows added today cite A-40 and T-373, not A-21.** They bear on it all the same,
-because **the authorisation A-21 holds is the authorisation to quote a price,
-and the channel scheduled to publish on 2026-12-21 quotes prices to customers
-automatically from the catalogue these rows measure** — but **bearing on a gate
-is not being gated by it, and the counts above say which.** A-19 fourteen, A-25
-twelve, A-32 nine, A-31 and A-37 five each. **Critical and open rose 65 to 66.**
+the open total moves. 313 of 342 is 91.52%.** **The share has now fallen twice
+running while the count rose both times**, from 310 to 313: **eleven rows were
+added in two days and none of them is past due yet, so the denominator outran
+the numerator.** **Nothing was closed on either day.** **A falling past-due
+share is an arithmetic result here, not progress** — recorded twice now, because
+the second consecutive fall is exactly where a later run starts reading it as
+recovery. **A-21 gates nineteen rows**, counted mechanically from the approval
+column rather than carried forward: T-381 and T-383 both cite it, because **the
+authorisation A-21 holds is the authorisation to quote a price, and DD84 has now
+delivered calibration work to two customers in five days without quoting one.**
+**A-19 rose to seventeen and has overtaken A-30 at sixteen for second place.**
+A-25 thirteen, A-32 nine, then A-08, A-13, A-31, A-37 and A-40 at five each.
+**Critical and open rose 66 to 69.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
