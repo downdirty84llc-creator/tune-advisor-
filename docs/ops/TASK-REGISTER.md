@@ -415,7 +415,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-379 | Correction: 12-11 ornament ceiling $157.44 came from 3 variants; range tops $746.48           | finance    | Normal       | In Verification          | Agent | **T-344**, T-44              | 2026-12-18   |
 | T-380 | 6 DRAFT and 3 ARCHIVED products; whether a catalogue feed excludes them is unestablished      | sales      | **High**     | **Awaiting Owner**       | Owner | **A-40**, T-373              | 2026-12-21   |
 | T-381 | A full remote-tune revision cycle ran 12-17; no task, price, scope or invoice exists for it   | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-350              | 2026-12-18   |
-| T-382 | Datalog DD84 asked for arrived 29 min later and sat unread 12h; job stalled on our side       | service    | **Critical** | **Awaiting Owner**       | Owner | **T-381**                    | 2026-12-18   |
+| T-382 | Datalog read and answered 12-18 16:12Z; brief flagged it 12:40Z, no causation claimed         | service    | **Critical** | Done                     | Owner | **T-381**                    | 2026-12-18   |
 | T-383 | Two different customers got tune deliveries in five days; neither priced nor invoiced         | finance    | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-350, T-185       | 2026-12-21   |
 | T-384 | ChatGPT Ads account absent from this record; bid cap becomes an average w/o 2027-01-04        | marketing  | **High**     | **Awaiting Owner**       | Owner | **A-25**                     | 2027-01-02   |
 | T-385 | Bank says card being off does not stop recurring charges; removes one answer to A-39          | finance    | **High**     | **Awaiting Owner**       | Owner | **A-39**, A-19               | 2026-12-21   |
@@ -424,41 +424,45 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-388 | Supplier marketing claims an LS/LT price rise 2027-01-01; catalogue is marked-up dropship     | sales      | Normal       | **Awaiting Owner**       | Owner | **T-378**                    | 2026-12-27   |
 | T-389 | Two unattributed-inflow totals for two windows; nothing states how they relate                | finance    | **High**     | In Verification          | Agent | **T-348**, T-113             | 2026-12-21   |
 | T-390 | Five of six registry revenue lines cannot be re-verified at all, not merely stale             | finance    | **High**     | In Verification          | Agent | **T-346**, A-27              | 2026-12-22   |
+| T-391 | ESCALATION: drivetrain report unanswered since 12-18 on a vehicle given 5 DD84 tunes          | service    | **Critical** | **Awaiting Owner**       | Owner | **T-381**                    | 2026-12-21   |
+| T-392 | The 12-17 job is T-206/T-224 channel returning with a 2nd vehicle, not a new customer         | sales      | **High**     | In Verification          | Agent | **T-381**, T-224             | 2026-12-22   |
+| T-393 | Five calibration files out across 12-17/12-18, not two; still no price or invoice             | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-381, T-383       | 2026-12-21   |
+| T-394 | Store bills $78/mo ($39 apps + $39 platform) via PayPal; card-off is no control on it         | finance    | **High**     | **Awaiting Owner**       | Owner | **A-39**, T-385              | 2026-12-28   |
+| T-395 | Front door platform subscription ends 2026-12-28, vendor-confirmed; A-37 now dated            | marketing  | **Critical** | **Awaiting Owner**       | Owner | **A-37**                     | 2026-12-28   |
+| T-396 | Inbound land enquiry on Highway 72 awaiting a yes or no; unread since 12-20                   | real est.  | **High**     | **Awaiting Owner**       | Owner | **T-234**                    | 2026-12-22   |
+| T-397 | A credit account reached zero 12-19; whether it is the AutoPay account is unknown             | finance    | Normal       | In Verification          | Agent | **T-386**, A-19              | 2026-12-22   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **31 Done** · **13 No Action** · **2 Accepted Risk** · 44 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **231 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **390 tasks.** Recounted mechanically with
+Counts: **32 Done** · **13 No Action** · **2 Accepted Risk** · 46 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **235 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **397 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-18** (**T-381–T-388 added by the
-inbox intake**, which caught a live remote-tuning job in progress, **and
-T-389–T-390 by the cash review**; **the daily brief between them added none, the
-intake having already raised the same findings**). **231 of the 390 rows are
-Awaiting Owner**, **313 of the 344 open rows are past due**, and **sixty-nine
-rows are Critical and open.** **Five rows fall due today.** **Twenty-two
-approval packets pending**, counted from the board rather than carried forward.
-**This figure counts pending packets only; counting answered ones too overstated
-it by ten on 2026-11-25 — see T-257.** **Past due: 91%, 93%, 94%, 93%, 92%, 91%
-across the last six runs, counts 295, 302, 310, 310, 313, 313 — six shares, six
-counts, checked against each other because they diverge when the open total
-moves. 313 of 344 is 90.99%.** **The share has fallen on three consecutive runs,
-and the count behind it has now stopped moving**: 310, 313, 313 against open
-totals of 334, 342 and 344. **Thirteen rows were added across 12-17 and 12-18,
-not one of them past due yet, and nothing was closed on any of the three runs**
-— so the denominator climbed while the numerator stood still. **A falling
-past-due share is an arithmetic result here, not progress** — recorded on all
-three runs, because a third consecutive fall is where a later run stops checking
-and reads it as recovery. **A-21 gates nineteen rows**, counted mechanically
-from the approval column rather than carried forward: T-381 and T-383 both cite
-it, because **the authorisation A-21 holds is the authorisation to quote a
-price, and DD84 has now delivered calibration work to two customers in five days
-without quoting one.** **A-19 rose to seventeen and has overtaken A-30 at
-sixteen for second place.** A-25 thirteen, A-32 nine, then A-08, A-13, A-31,
-A-37 and A-40 at five each. **Critical and open held at 69 — the cash review's
-two rows are High, not Critical.**
+and IDs checked for duplicates — last **2026-12-21** (**T-391–T-397 added by the
+inbox intake**, which found an unanswered drivetrain report, **and T-382 closed
+Done**). **235 of the 397 rows are Awaiting Owner**, **317 of the 350 open rows
+are past due**, and **seventy-one rows are Critical and open.** **Sixteen rows
+fall due today** — last week's runs dated a great many of their findings to
+2026-12-21, the day A-40 expires. **Twenty-two approval packets pending**,
+counted from the board rather than carried forward. **This figure counts pending
+packets only; counting answered ones too overstated it by ten on 2026-11-25 —
+see T-257.** **Past due: 93%, 94%, 93%, 92%, 91%, 91% across the last six runs,
+counts 302, 310, 310, 313, 313, 317 — six shares, six counts, checked against
+each other because they diverge when the open total moves. 317 of 350 is
+90.57%.** **The share has fallen on four consecutive runs while the count rose
+from 310 to 317**, and the reason has not changed: **rows are being added faster
+than they come due, and almost nothing closes.** **A falling past-due share is
+an arithmetic result here, not progress**, and this is the fourth consecutive
+run that has had to say so. **T-382 is the first closure since 2026-12-15** and
+the thirty-second in the register's life. **A-21 gates twenty rows**, counted
+mechanically from the approval column: **the authorisation it holds is the
+authorisation to quote a price, and DD84 has now sent five calibration files to
+one customer across two days without quoting one.** **A-19 eighteen, A-30
+sixteen, A-25 thirteen, A-32 nine, A-37 six** — A-37 grew because the front
+door's platform subscription now has a vendor-confirmed end date. Then A-08 and
+A-13 at five each. **Critical and open rose 69 to 71.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
@@ -476,6 +480,19 @@ $650, verified 2026-10-29, and no conflict with the catalogue was found.**
 **Which of the three applies is Class E and this record did not pick it** —
 **T-37 is priced at $349 and T-64 at $350 against a rung whose floor is $350,
 and A-21 row 1 has been held since October over exactly that.**
+
+**That channel came back. On 2026-12-21 the intake established that the
+correspondent who sent T-206 is the same one running the 12-17/12-18 tuning
+job** — a second vehicle, a 6.2 litre with a stage-4 camshaft, **five
+calibration files in two days.** Established by matching the correspondent
+across threads, one of which carries the Silverado's full specification. **So
+the register's one best-qualified enquiry was not a one-off customer: it is a
+returning channel**, and the 2026-12-18 intake's framing of "two different
+customers in five days" is true of the two deliveries but **understates this
+half of it, which is a repeat engagement rather than a new acquisition.** T-392.
+**It is also the channel that, on 2026-12-18T22:32:48Z, sent a four-word report
+about the transmission that is still unanswered — T-391, and the reason that row
+is an escalation rather than a follow-up.**
 
 **Both of its messages are starred and both are still unread.** **So they were
 flagged from the list and not opened** — **a different state from T-177, which

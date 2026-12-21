@@ -19869,4 +19869,177 @@ to 183 literals; the reasoning is in OL-0164** and is not repeated here.
 
 ---
 
-## Next entry: OL-0166
+## OL-0166 — 2026-12-21 inbox and lead intake
+
+**Run:** 2026-12-21, fired 10:20:25Z, started 10:20:40Z, finished
+2026-12-21T10:25:46Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `4e0d0fe`, clean, no `src/`. **152
+tracked files against the prompt's 28 — ninety-ninth run.** **Output:**
+`docs/ops/briefs/2026-12-21-inbox-intake.md`. Window: since OL-0163.
+
+### The escalation
+
+**The last message in the live tuning exchange is from the customer, reports
+something about the transmission, and has gone unanswered since
+2026-12-18T22:32:48Z — two days, eleven hours, forty-eight minutes.** It has
+been read; the `UNREAD` label is gone. A datalog of about 4.3 MB is attached.
+**The body in full is four words.**
+
+**This run quoted those four words and refused to interpret them**, because they
+could describe a warning indicator illuminating, a control module attempting to
+reprogram, or something else, **and the message does not distinguish those.**
+Diagnosing a drivetrain from four words would be fabrication.
+
+**What makes it an escalation is the combination**: a drivetrain symptom
+reported by a customer on a vehicle that received **five DD84 calibration files
+in the preceding two days**, with a datalog attached and no reply sent. **The
+standing rule is to stop and escalate on a possible safety-critical fault rather
+than publish around it**, so the brief leads with it and prepares no draft: a
+reply here is a technical judgement, **and a holding note would restart the
+clock without answering the question.** T-391.
+
+### T-382 closed, and no credit claimed
+
+**Friday's brief made the unread datalog its first priority at 12:40Z. The owner
+read and answered it at 2026-12-18T16:12:30Z**, three hours thirty-two minutes
+later. **Evidence: the `UNREAD` label is gone and the reply is in the thread.**
+
+**Whether the brief caused that is not established and the entry does not assert
+it.** The temptation to claim a routine's first visible effect on owner
+behaviour is exactly where a record starts flattering itself. **The timestamps
+are recorded; the causal claim is not made.** T-382 is the first closure since
+2026-12-15.
+
+### The job was twice the size Friday knew
+
+**Five calibration files went out across 12-17 and 12-18, not two.** Three more
+were sent after Friday's intake had already read the mailbox at 10:20Z: at
+16:12Z, 18:37Z and 20:12Z, with five returns inbound. **Friday's count was
+correct when made and wrong by the end of the day**, which is the hazard of a
+10:20Z window on a working Friday. T-393.
+
+**And it is not a new customer.** The correspondent is the one who sent
+**T-206** — the Silverado enquiry the register calls its best-qualified,
+delivered 2026-11-20 as T-224 — **now running a second vehicle through the same
+channel.** Established by matching the correspondent across threads. **So "two
+different customers in five days" is true of the two deliveries but understates
+this half: it is a returning channel, not an acquisition** — commercially better
+and factually different. The T-206 paragraph in the register was updated to say
+so. T-392.
+
+### The store's cost, and a control that is not one
+
+**The store bill was charged at 2026-12-21T07:40:09Z: $78.00, itemised $39.00
+apps and $39.00 subscription, taken from PayPal.** Against one lifetime order
+retaining $499.18. **Labelled as derived: that retention is less than seven
+months of running cost at this rate.** **No cumulative total was asserted** —
+one invoice does not establish how many months have been billed.
+
+**The apps line is half the bill, and the invoice does not itemise which app**,
+so it does not prove A-39's fulfilment subscription price; **it puts a ceiling
+on it.** That distinction is kept.
+
+**The important part is the rail. T-385 reported on Friday that the bank says a
+card being off does not stop recurring charges. Three days later a recurring
+charge went through on a rail the card never touched.** **PayPal is also the one
+payment surface this session cannot read.** T-394.
+
+### A-37 now has a vendor's date rather than this record's inference
+
+**Google Play confirms the front door's platform subscription "will end on Dec
+28".** `dd84tuning.com` is that platform's site and the owner's designated front
+door (2026-08-13). **This record has carried 2026-12-28 for weeks; the vendor
+has now said it directly.**
+
+**Two things the brief refuses to extrapolate.** The notice says benefits end —
+**not that the site goes offline, is unpublished, or loses its domain**, which
+are different outcomes and none of them stated. And it says **"will end", not
+"will renew"**: the subscription is already lapsing, **so nothing needs
+cancelling and something needs deciding.** T-395.
+
+### The AutoPay may take nothing
+
+**A credit-monitoring alert dated 2026-12-19 reports one of the owner's credit
+accounts reached a zero balance.** **It does not name the account, it is
+credit-bureau data rather than a statement, and whether it is the AutoPay
+account is not established.** It matters because the AutoPay notice says a $0
+balance means no funds are withdrawn. **Reported as an open question**, because
+a reader would otherwise assume one answer. Settling it needs a sign-in — a live
+system, outside Class A. T-397.
+
+**The zero is written as a state, not a figure.** A-19 keeps account-level
+amounts out of every file; **"reached zero" is the shape, and without it the
+finding cannot be stated at all.** This is the same judgement A-19 was created
+for, applied to its boundary rather than its centre.
+
+### Reported, not tasked
+
+**A consumer debit card was switched on and off four times over the weekend,
+once on and off four minutes apart this morning.** **A different card from the
+business one**, and the pattern reads as deliberate card hygiene rather than a
+fault. **Classified Personal on the 10-08 and 10-26 precedent and deliberately
+not raised as a task** — the register does not need four rows for the owner
+managing his own card.
+
+### Register
+
+**397 rows, 350 open, 317 past due (90.57%), 71 Critical and open, 32 Done.**
+**T-391–T-397 added, T-382 closed.** Board unchanged at 40 rows, 22 pending.
+
+**Sixteen rows fall due today** — last week's runs dated a great many findings
+to 2026-12-21, the day A-40 expires.
+
+**Past due: 93%, 94%, 93%, 92%, 91%, 91% on 302, 310, 310, 313, 313, 317.**
+**Fourth consecutive run where the share fell while the count rose.** The cause
+is unchanged: rows are added faster than they come due and almost nothing
+closes. **Said for the fourth time because it is still arithmetic and still not
+progress.**
+
+**Gating recounted from the approval column: A-21 20, A-19 18, A-30 16, A-25 13,
+A-32 9, A-37 6.** A-37 grew because the front door now has a dated deadline.
+
+### Two control hits, opposite answers, and a gap in the control itself
+
+**The counterparty pass flagged the website platform's name and a credit
+bureau's. The first was pruned, the second obeyed**, on the test recorded in
+OL-0164: does a standing decision speak to the literal?
+
+**The platform name is published 14 times in `ventures.md` alone, and the
+owner's own statement of 2026-08-13 names it** — "`dd84tuning.com` is a Manus
+site, and everything…". **A-13 covers it, the owner put it in the record
+himself, and nothing says to stop.** Pruned: **182 literals to 181.**
+
+**The bureau's name has zero occurrences on this branch.** Writing it would have
+been a first publication of a financial institution's name, **which is precisely
+what T-256 says to stop doing.** The sentence now says "two credit bureaus" and
+names neither, with the reason cited in the brief.
+
+**And here is the part worth keeping: the pass caught one bureau and not the
+other.** The alert names two; **only one is on the withhold list**, so only one
+tripped. **The second was removed because the reason applies to it identically,
+not because a control asked.** **A control's coverage is not the rule** — it is
+a backstop over a rule that exists independently, and treating a clean pass as
+permission is how the rule quietly becomes the list. **Both bureaus also have
+zero prior occurrences**, so the branch is unchanged in that respect and stays
+that way. T-377 owns the remaining 181.
+
+### Process
+
+**No draft was prepared, and the brief says why for each of the three items that
+might have warranted one**: a drivetrain reply is a technical judgement, a
+publication decision is the owner's, and whether DD84 still wants a parcel of
+land is not a fact this record holds. **Drafts stand at 54 for a second
+consecutive run in which the owner corresponded actively and used none of them**
+— three messages sent Friday, Sent up by three, the queue untouched. Reported
+under T-332.
+
+**Respond has held at 35 threads and 28 unread for nineteen consecutive days.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0167
