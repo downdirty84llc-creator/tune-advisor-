@@ -20042,4 +20042,117 @@ under T-332.
 
 ---
 
-## Next entry: OL-0167
+## OL-0167 — 2026-12-21 daily command brief
+
+**Run:** 2026-12-21, fired 10:50:44Z, started 10:50:59Z, finished
+2026-12-21T11:31:29Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` =
+`9e4d90a`, clean, no `src/`. **153 tracked files against the prompt's 28 — one
+hundredth run.** **Output:** `docs/ops/briefs/2026-12-21-daily-brief.md`.
+
+**Interrupted by a worker restart** which cut off the Shopify call. **Checkout
+re-verified after the restart before anything was written**, the call re-issued,
+and the brief records that it completed around 11:30Z rather than shortly after
+10:50Z. Seventh restart in this stretch; nothing was lost.
+
+### The finding the record has been waiting for
+
+**At 2026-12-21T11:07:38Z the owner sent a cold dealer enquiry to a supercharger
+manufacturer, naming three live vehicles** — "Mustang GT and two Silverado
+builds" in the subject, and in the body: _"I have three customers considering
+superchargers."_
+
+**That advances the oldest commercial thread in the register by going around it
+rather than through it.** T-82's supplier replied on 2026-10-21 and the packet
+has been unread 75 days; T-367's chase is unanswered at 58. **The owner did not
+open either. He approached a manufacturer cold this morning.**
+
+**Three things were deliberately not asserted.** Whether this manufacturer is
+T-82's supplier — held open on the record since 2026-12-15 and still open.
+Whether the three vehicles are T-303 and T-206/T-224 — **the subject line is
+consistent with that and does not prove it.** And the pipeline itself: **"three
+customers considering superchargers" is nowhere in this register.** It is the
+owner's statement about his own business and is **very likely better information
+than this record holds**, but a pipeline that exists only in a sent email is not
+tracked. T-398.
+
+**With Friday's datalog answered inside four hours of being flagged, this is the
+most owner activity the record has seen in one working stretch.** The brief says
+so, because a record that only ever reports inaction stops being believed when
+it reports action.
+
+### And the escalation is still open
+
+**Re-verified two ways at 11:26Z, not carried forward.** The thread still holds
+one message, **and a search of all sent mail since 2026-12-19 returns exactly
+one item — the supercharger enquiry.** Gmail threads by subject (T-341), so a
+reply could have left in another thread; **it did not.** **2 days, 12 hours, 53
+minutes.**
+
+**Checking sent mail as well as the thread is the whole reason this is
+trustworthy.** Had the brief checked only the thread, "unanswered" would have
+rested on an assumption about where a reply would land.
+
+**The pairing is the point and the brief states it plainly: the owner was
+composing business mail at 11:07Z.** This is not an unread mailbox — **it is one
+message, with a possible drivetrain fault behind it, unanswered while other mail
+went out.** The four words are still not interpreted.
+
+### What else was read
+
+**Calendar 21–28 December: empty. Twenty-second consecutive empty reading**,
+over a window spanning both live deadlines — A-40 at 16:07Z today and the front
+door's platform ending 2026-12-28. **Two dated commitments inside eight days and
+no entry for either.**
+
+**Shopify: `ordersCount` EXACT = 1, order #1001, `PAID`, `FULFILLED` — eighth
+identical reading, no order in 59 days.** **Money did move today and it moved
+outward**: the store bill of $78.00 at 07:40:09Z. **The only confirmed movement
+of money today is a cost**, and the brief says it that way.
+
+### Register
+
+**398 rows, 351 open, 317 past due (90.31%), 71 Critical and open, 32 Done.**
+**T-398 added; nothing closed.**
+
+**Past due: 94%, 93%, 92%, 91%, 91%, 90% on 310, 310, 313, 313, 317, 317.**
+**Fifth consecutive fall in the share — and the count has now stopped moving
+too**, at 317 for two runs. The denominator keeps growing. **Said for the fifth
+time, and it is still arithmetic rather than progress.**
+
+**Gating: A-21 20, A-19 18, A-30 16, A-25 13, A-32 9, A-37 6.** **A-21 passed
+twenty rows today.**
+
+### The pass caught a personal name inside a verbatim quotation
+
+**It flagged the owner's own name, which opened the quoted dealer enquiry.**
+**Obeyed without hesitation and without a publication check**, because this one
+is not that kind of case: **a personal name is withheld categorically**,
+whatever its count on the branch. The quotation now begins at its second clause
+and says so.
+
+**The instructive part is where it slipped in.** The previous four control hits
+were figures and company names in this record's own prose, where the question
+was which rule governs. **This one arrived inside a faithful quotation** — and
+quoting faithfully is not a licence to publish what the quotation contains.
+**"Verbatim" describes how the words were reproduced, not whether they should
+have been.** The useful content was the pipeline claim and the business
+self-description; **the name carried none of it.**
+
+**The list is unchanged at 181 literals.** Nothing was pruned here and nothing
+should have been.
+
+### Process
+
+**The brief declines to call the day quiet and gives a reason that is new: part
+of the reason is good.** The storefront and calendar streaks continued, **but
+the owner worked the business twice in 72 hours.** Both that and the unanswered
+escalation are reported, **rather than picking whichever one makes a better
+narrative.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0168

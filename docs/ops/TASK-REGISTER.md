@@ -431,38 +431,40 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-395 | Front door platform subscription ends 2026-12-28, vendor-confirmed; A-37 now dated            | marketing  | **Critical** | **Awaiting Owner**       | Owner | **A-37**                     | 2026-12-28   |
 | T-396 | Inbound land enquiry on Highway 72 awaiting a yes or no; unread since 12-20                   | real est.  | **High**     | **Awaiting Owner**       | Owner | **T-234**                    | 2026-12-22   |
 | T-397 | A credit account reached zero 12-19; whether it is the AutoPay account is unknown             | finance    | Normal       | In Verification          | Agent | **T-386**, A-19              | 2026-12-22   |
+| T-398 | Owner cold-mailed a supercharger maker 12-21 naming 3 customers; no such pipeline on record   | sales      | **High**     | In Verification          | Agent | **T-82**, T-303, T-367       | 2026-12-22   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **32 Done** · **13 No Action** · **2 Accepted Risk** · 46 In
+Counts: **32 Done** · **13 No Action** · **2 Accepted Risk** · 47 In
 Verification · 4 In Progress · **17 Awaiting Approval** · **235 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **397 tasks.** Recounted mechanically with
+· 7 Blocked · 39 Planned · 2 Backlog. **398 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
 and IDs checked for duplicates — last **2026-12-21** (**T-391–T-397 added by the
-inbox intake**, which found an unanswered drivetrain report, **and T-382 closed
-Done**). **235 of the 397 rows are Awaiting Owner**, **317 of the 350 open rows
-are past due**, and **seventy-one rows are Critical and open.** **Sixteen rows
-fall due today** — last week's runs dated a great many of their findings to
-2026-12-21, the day A-40 expires. **Twenty-two approval packets pending**,
-counted from the board rather than carried forward. **This figure counts pending
-packets only; counting answered ones too overstated it by ten on 2026-11-25 —
-see T-257.** **Past due: 93%, 94%, 93%, 92%, 91%, 91% across the last six runs,
-counts 302, 310, 310, 313, 313, 317 — six shares, six counts, checked against
-each other because they diverge when the open total moves. 317 of 350 is
-90.57%.** **The share has fallen on four consecutive runs while the count rose
-from 310 to 317**, and the reason has not changed: **rows are being added faster
-than they come due, and almost nothing closes.** **A falling past-due share is
-an arithmetic result here, not progress**, and this is the fourth consecutive
-run that has had to say so. **T-382 is the first closure since 2026-12-15** and
-the thirty-second in the register's life. **A-21 gates twenty rows**, counted
-mechanically from the approval column: **the authorisation it holds is the
-authorisation to quote a price, and DD84 has now sent five calibration files to
-one customer across two days without quoting one.** **A-19 eighteen, A-30
-sixteen, A-25 thirteen, A-32 nine, A-37 six** — A-37 grew because the front
-door's platform subscription now has a vendor-confirmed end date. Then A-08 and
-A-13 at five each. **Critical and open rose 69 to 71.**
+inbox intake**, which found an unanswered drivetrain report, **T-382 closed
+Done**, **and T-398 by the daily brief**). **235 of the 398 rows are Awaiting
+Owner**, **317 of the 351 open rows are past due**, and **seventy-one rows are
+Critical and open.** **Sixteen rows fall due today** — last week's runs dated a
+great many of their findings to 2026-12-21, the day A-40 expires. **Twenty-two
+approval packets pending**, counted from the board rather than carried forward.
+**This figure counts pending packets only; counting answered ones too overstated
+it by ten on 2026-11-25 — see T-257.** **Past due: 94%, 93%, 92%, 91%, 91%, 90%
+across the last six runs, counts 310, 310, 313, 313, 317, 317 — six shares, six
+counts, checked against each other because they diverge when the open total
+moves. 317 of 351 is 90.31%.** **The share has fallen on five consecutive runs;
+the count rose from 310 to 317 and has now stopped**, and the reason has not
+changed: **rows are being added faster than they come due, and almost nothing
+closes.** **A falling past-due share is an arithmetic result here, not
+progress**, and this is the fourth consecutive run that has had to say so.
+**T-382 is the first closure since 2026-12-15** and the thirty-second in the
+register's life. **A-21 gates twenty rows**, counted mechanically from the
+approval column: **the authorisation it holds is the authorisation to quote a
+price, and DD84 has now sent five calibration files to one customer across two
+days without quoting one.** **A-19 eighteen, A-30 sixteen, A-25 thirteen, A-32
+nine, A-37 six** — A-37 grew because the front door's platform subscription now
+has a vendor-confirmed end date. Then A-08 and A-13 at five each. **Critical and
+open rose 69 to 71.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
