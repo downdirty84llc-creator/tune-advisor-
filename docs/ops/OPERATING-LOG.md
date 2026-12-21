@@ -19869,4 +19869,32 @@ to 183 literals; the reasoning is in OL-0164** and is not repeated here.
 
 ---
 
-## Next entry: OL-0166
+## OL-0166 — 2026-12-21 · The unremovable send Routine fired; nothing was sent
+
+- **Task** T-30 · **Approval** A-12 (accepted risk) — **not** an approval to
+  send
+- **Routine** "Weekly Georgia Opportunity Ledger summary"
+  (`trig_01FxDef9B5snYTW42FfcMEbD`), fired 2026-12-21T10:04Z, this time with the
+  repository attached on `claude/kind-keller-9q8exe`.
+- **Action** Read the prompt against the record before acting on it. Its step 6,
+  "email the summary to paid subscribers", is an unattended external send —
+  Class C — and A-12 says in terms that it is not a standing approval to send.
+  **The send was not performed, and no subscriber summary was drafted.** The
+  "update the session" step names another session and was not attempted.
+- **A-12's trigger condition re-checked, not assumed:**
+  - Gmail `in:sent newer_than:8d` — five threads, all owner-written customer
+    correspondence. No Ledger summary, nothing from a routine.
+  - Gmail, Ledger subscription, payment or welcome mail in 60 days — none. The
+    newest owner statement on the question is the 2026-11-20 SBDC follow-up
+    (`1a1c61ee10b27656`): "still trying to find the first subscriber".
+  - The Ledger's own weekly source digest still arrives in the owner's inbox
+    (latest `1a2845fda9a4a33e`, 2026-12-17). Known since 12-01; not touched.
+  - **Not checked:** Stripe, which needs re-authorisation this run. So "no
+    subscriber" rests on mail evidence, not the payment system.
+- **Result** No subscriber evidence; A-12 stands; T-30 stays Accepted Risk. The
+  Georgia opportunity scan itself is DD84's `/dd84-opportunity-scan`, scheduled
+  for 11:25Z today; it was not duplicated here.
+
+---
+
+## Next entry: OL-0167
