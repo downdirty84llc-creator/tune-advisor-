@@ -440,7 +440,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-404 | Dealer purchasing needs a resale certificate; whether DD84 holds one is unrecorded            | compliance | **High**     | **Awaiting Owner**       | Owner | **T-402**, T-164             | 2026-12-23   |
 | T-405 | Fourth decline on the off business card in 18 days, and the order shipped regardless          | finance    | **High**     | **Awaiting Owner**       | Owner | **T-385**, A-19              | 2026-12-23   |
 | T-406 | Tuning credits bought 12-21: a cost now exists for work that still has no price               | finance    | **High**     | **Awaiting Owner**       | Owner | **A-21**, T-393              | 2026-12-23   |
-| T-407 | Three dropship suppliers connected 12-21; catalogue grows while the price ladder is stale     | sales      | **High**     | **Awaiting Owner**       | Owner | **T-378**, T-380             | 2026-12-28   |
+| T-407 | Catalogue grew 103 to 108 products in 5 days while the registry ceiling stays at $749         | sales      | **High**     | **Awaiting Owner**       | Owner | **T-378**, T-380             | 2026-12-28   |
 | T-408 | Owner signature cites downdirty84llc.com; the designated front door is dd84tuning.com         | marketing  | Normal       | **Awaiting Owner**       | Owner | **A-37**, T-395              | 2026-12-28   |
 | T-409 | Marketplace login from another state and support mail undeliverable; reported not judged      | compliance | Normal       | **Awaiting Owner**       | Owner | **T-52**                     | 2026-12-23   |
 

@@ -20484,4 +20484,99 @@ threads directly this run; **no count is asserted that was not read.**
 
 ---
 
-## Next entry: OL-0170
+## OL-0170 — 2026-12-22 daily command brief
+
+**Run:** 2026-12-22, fired 10:50:33Z, started 10:50:53Z, finished
+2026-12-22T10:55:04Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` =
+`aec4a0f`, clean, no `src/`. **156 tracked files against the prompt's 28 — one
+hundred and first run.** **Output:**
+`docs/ops/briefs/2026-12-22-daily-brief.md`.
+
+### A new kind of gap, not another unavailable connector
+
+**Since 2026-12-21T16:07:45Z customers can talk to a DD84 agent, and this record
+cannot observe it at all.** The brief draws the distinction explicitly: **the
+payment surfaces are unreadable for want of a credential or a server, and each
+has a named remedy. The agent is unreadable because nothing in this session
+reaches it** — not what it says, not how often, not to whom, not whether anyone
+has used it once.
+
+**So a customer-facing channel is now operating entirely outside the operating
+record**, and no future daily brief can report a single thing it does unless
+that changes. **Written down so that its silence is never read as quiet**, which
+is the specific failure mode: an unobservable channel produces no findings, and
+a record that only reports findings will stop mentioning it.
+
+### A prediction measured the next day
+
+**`productsCount` read live: EXACT = 108, against 103 from the full two-page
+read on 2026-12-17.** **Five products in five days**, after three dropship
+suppliers were connected yesterday between 11:11Z and 11:41Z.
+
+**Yesterday's intake said importing supplier products would widen the gap T-378
+measured. Today measured it widening** — and the registry's corrected ceiling of
+$749 is now stale against a _larger_ set than the one that produced $777.63.
+
+**Not claimed: that the five new products changed the price range.** They were
+not read individually. **The claim is that the set grew and the registry did
+not** — which is the claim the evidence supports. T-407 retitled to carry the
+measurement rather than a tenth row being added for it.
+
+### Nothing was sent today, and two items turn on it
+
+**`in:sent after:2026/12/22` returns zero threads.** So the drivetrain report
+stands at **3 days 12 hours 19 minutes** unanswered, and the dealer application
+at **10 hours 3 minutes** unread — **both re-verified in their threads this run
+rather than carried forward from the 10:20Z intake.**
+
+**The brief names which of the two will decay quietly.** The dealer application
+**carries no deadline at all**, which is exactly how T-82's reply reached 77
+days unread. **An item with no deadline is not an item with no cost**, and the
+comparison is on the same board rather than in the abstract.
+
+### The board was deliberately not edited
+
+**A-40 is still Pending and its subject has already resolved itself.** The brief
+says the board was left alone on purpose: **marking it answered would be false,
+because the owner never answered it, and marking it closed would hide that an
+approval expired into an outcome.** It stays Pending with the outcome recorded
+against T-401.
+
+**This is the first packet in this record to be overtaken by its own deadline**,
+and the shape of how it is recorded matters more than the row does.
+
+### Register
+
+**409 rows, 362 open, 333 past due (91.99%), 73 Critical and open, 32 Done.**
+**No rows added; T-407 retitled.** Board unchanged at 40 rows, 22 pending.
+
+**The brief adds no task.** The intake thirty minutes earlier raised T-401–T-409
+from the same morning's evidence, **and the catalogue measurement belonged in an
+existing row rather than a new one.** A daily brief that re-raises the intake's
+findings inflates the register without adding a fact.
+
+**Gating: A-21 21, A-19 19, A-30 16, A-25 13, A-32 9, A-27 and A-37 at 7.**
+
+### Process
+
+**The brief declines to call the day quiet and locates the quiet precisely: in
+the instruments, not the business.** Nothing came in — no order for a sixtieth
+day, no calendar entry for a twenty-third reading, no mail sent at all — **while
+the catalogue gained five products overnight, a dealer application sat unread, a
+customer passed three and a half days waiting, and an unobservable channel began
+answering customers.**
+
+**Its closing line is the one worth keeping: the single most consequential thing
+happening at DD84 today is the one thing this brief has no way to measure.**
+
+**Respond held at 35 threads and 28 unread for a twentieth consecutive day;
+drafts remained 54 while sent rose by three — a third consecutive observation
+that the owner corresponds without using the queue.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0171
