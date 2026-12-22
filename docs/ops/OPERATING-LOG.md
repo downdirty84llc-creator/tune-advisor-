@@ -20324,4 +20324,164 @@ daily brief at 10:50Z after a worker restart, and this scan at 11:25Z.
 
 ---
 
-## Next entry: OL-0169
+## OL-0169 — 2026-12-22 inbox and lead intake
+
+**Run:** 2026-12-22, fired 10:20:32Z, started 10:20:50Z, finished
+2026-12-22T10:24:48Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `91fbc51`, clean, no `src/`. **155
+tracked files against the prompt's 28 — hundredth run.** **Output:**
+`docs/ops/briefs/2026-12-22-inbox-intake.md`. Window: since OL-0166.
+
+### The deadline executed itself
+
+**The agent went live at 2026-12-21T16:07:45Z — the exact minute this record had
+carried for five days.** Verbatim: _"Your agent for Down Dirty 84 LLC went live
+as scheduled. Customers can now chat with it in ChatGPT. You can test your
+agent, update how it responds, or turn it off in agent builder."_ **Still
+unread.**
+
+**Five consecutive briefs said inaction would publish it. Inaction published
+it.**
+
+**A-40 is now moot as written and the entry says so rather than leaving a dead
+packet on the board.** It asked whether to permit publication; publication
+happened. **The live question is smaller and different: leave it, retune it, or
+switch it off** — all three of which the notice says remain possible. T-401.
+
+**The consequence is that T-378 and T-380 stopped being hypothetical.** This
+record established on 12-17 that the live catalogue runs $4.65–$777.63 while the
+registry's corrected ceiling says $749, and that nine products carry prices with
+`publishedAt` null. **If the agent answers price questions from stale data it is
+doing so now, to customers.** **Whether it reads the catalogue at all is still
+not established and still cannot be** — the agent builder is a live system
+outside Class A, and the brief says that rather than inferring.
+
+### The cold approach worked in under fourteen hours
+
+**A dealer application arrived at 2026-12-22T00:48:07Z**, thirteen hours and
+forty minutes after the owner's cold enquiry, with two PDFs. **It asks for
+completed application pages, a stated dealer level, and resale certificates for
+every state DD84 does business in, for tax-exempt dealer purchases.**
+
+**Set against T-82, whose supplier reply has been unread for 76 days and whose
+chase is unanswered at 59.** T-402.
+
+**And the new reply is already unread, nine and a half hours on.** **T-367
+exists because precisely this happened in October**, and the brief names the
+pattern rather than only the item.
+
+**A blocker the record cannot answer: whether DD84 holds a Georgia resale
+certificate is nowhere in it.** Not asserted either way. **It sits beside T-164,
+"no location on record", which yesterday's scan found gates every local funding
+programme — so the same missing registration facts now gate a supply
+relationship too.** T-404.
+
+### A correction that strengthens rather than softens
+
+**Yesterday's brief said the enquiry's subject line was "consistent with" a
+mapping onto T-303 and T-206/T-224 and did not prove it. Reading the body today
+disproves it.** The three vehicles are a **2020 Mustang GT 5.0L**, a **2017
+Silverado 1500** and a **2008 Silverado 1500**; the register holds a **2003
+Mustang with a 5.3 swap** and a **2014 Silverado High Country 5.3**. **None of
+the three matches.**
+
+**So the pipeline is wholly unrecorded, not partially matched** — a stronger
+claim than yesterday's, and it makes T-398 more urgent rather than less.
+**Hedging yesterday was correct on the evidence then available; leaving the
+hedge standing today would not be.** T-403.
+
+### A control demonstrated by a failure
+
+**A fourth decline on the business debit card, off since 2026-12-14** — and
+**the order completed anyway**, confirmed eight seconds before the decline and
+shipped five hours later. **Amount withheld under A-19**, which names
+declined-payment amounts explicitly.
+
+**T-385 reported on 12-18 that the bank's own notice undercuts the card as a
+spending control. This is that demonstrated:** the card being off did not stop
+the purchase, **it changed which rail paid.** **What did pay is not established
+and the brief does not guess.** T-405.
+
+### A cost without a price
+
+**Tuning credits were bought on 2026-12-21** — the per-vehicle consumable this
+work spends. **Five calibration files went out on 12-17 and 12-18 with no price
+and no invoice; now there is a stock purchase behind them and no job to attach
+it to.**
+
+**The 12-18 cash review said margin was not computable because neither a price
+nor a delivery cost was recorded. Half of that has changed and it is the wrong
+half.** T-406.
+
+### The catalogue widens as its ladder stays stale
+
+**Three dropship suppliers were connected on 2026-12-21 between 11:11Z and
+11:41Z, all three sharing products to import, with a network welcome at 12:11Z**
+— four and a half hours before the agent went live. **Importing more supplier
+products widens exactly the gap T-378 measured.** T-407.
+
+**PayPal Point of Sale was also enabled, at 21:56:40Z, and was folded into T-394
+rather than raised separately** — the same rail that carried the store's $78.00
+bill and the one payment surface this session cannot read.
+
+### Reported, not judged
+
+**A marketplace account login from another state**, and **support mail to that
+marketplace undeliverable with 67 hours of retries left.** **Recorded together
+because they concern one account on one morning, explicitly not because one
+explains the other**, and **the login is not called a compromise** — the owner
+may have travelled or used a VPN and this record cannot tell. T-409.
+
+**Two verification codes withheld.** **A security alert for a different account,
+for which this address is the recovery address, classified Personal** on the
+10-08 and 10-26 precedent and not tasked.
+
+**A conflict flagged rather than resolved:** the owner's own signature cites one
+domain while the owner's standing decision of 2026-08-13 designates another as
+the front door, **and that front door's platform ends in six days.** The
+routine's instruction is to flag a conflict with the approved record, not settle
+it. T-408.
+
+### Register
+
+**409 rows, 362 open, 333 past due (91.99%), 73 Critical and open, 32 Done.**
+**T-401–T-409 added; nothing closed.**
+
+**Past due: 92%, 91%, 91%, 90%, 90%, 92% on 313, 317, 317, 317, 317, 333.**
+
+**The share rose today after six consecutive falls, and for the same reason it
+fell.** **Sixteen rows came due on 2026-12-21 and nobody closed them**, so the
+count jumped 317 to 333 in a day. **For six runs this register insisted a
+falling share was arithmetic rather than progress. The rise is arithmetic too.**
+**The metric has now moved both ways without the business changing in either
+direction** — which is the clearest available demonstration that it partly
+measures this register's own dating habits, **and it is written down so that
+neither direction is ever read as a verdict.**
+
+**Gating: A-21 21, A-19 19, A-30 16, A-25 13, A-32 9, then A-27 and A-37 at 7.**
+**A-27 grew because yesterday's scan established no deadline can be validated
+while three official hosts are refused.**
+
+### Process
+
+**No draft was prepared and the brief says why for each candidate**: a
+drivetrain reply is a technical judgement, a dealer level is a commercial one, a
+tax-registration status is a fact the record lacks, and what a live
+customer-facing agent should say is the owner's call. **Four items that each
+look draftable, none of which this routine can draft honestly.**
+
+**The drivetrain report was re-verified two ways rather than carried forward** —
+the thread holds one message and all sent mail since 2026-12-21 is three
+threads, none to the customer. **3 days, 11 hours, 48 minutes.**
+
+**Mailbox label counts were deliberately not restated**, since the intake read
+threads directly this run; **no count is asserted that was not read.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0170
