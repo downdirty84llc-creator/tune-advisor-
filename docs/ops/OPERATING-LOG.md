@@ -20697,4 +20697,91 @@ equivalent at 77 days. **It is named as the item that compounds.**
 
 ---
 
-## Next entry: OL-0172
+## OL-0172 — 2026-12-23 daily command brief
+
+**Run:** 2026-12-23, fired 10:50:33Z, started 10:50:51Z, finished
+2026-12-23T11:34:16Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` =
+`26b351e`, clean, no `src/`. **158 tracked files against the prompt's 28 — one
+hundred and third run.** **Output:**
+`docs/ops/briefs/2026-12-23-daily-brief.md`.
+
+**Interrupted by a worker restart** partway through the connector reads, costing
+about forty minutes. **The checkout was re-verified afterwards before anything
+was written**, and the brief records that it finished around 11:35Z. Eighth
+restart in this stretch; nothing was lost.
+
+### The finding is an absence with a date on it
+
+**On the last ordinary working day before the holiday, this record cannot say
+whether DD84 is open tomorrow, on Christmas Day, or at any point before the new
+year.** T-369 has asked since 2026-12-16 — seven days — and **the calendar is
+empty for 23–30 December, a twenty-fourth consecutive empty reading.**
+
+**The brief states the distinction that matters: the calendar does not show
+closed, it shows nothing, and nothing is not closed.** Three dated commitments
+sit inside that unknown, **the front door's 2026-12-28 lapse being the one that
+acts on its own.**
+
+### A good outcome created a new exposure
+
+**The reply that closed T-391 ended with an offer of transmission tuning by
+telephone.** `ventures.md` carries a transmission rung at **$149 / $299 /
+$349**, so the service is priced in principle — **but which rung applies was not
+quoted, and whether the catalogue's stated capability reaches this vehicle is
+unknown, because the reply does not state its transmission and this record did
+not infer one from a model year and an engine.**
+
+**A-21 gates quoting a price and now gates twenty-two rows.** **The offer is in
+front of the authorisation**: if the customer telephones today the owner is the
+only person who can answer, and the record cannot tell him what the answer
+should be. T-411.
+
+### A slope corrected before it became a claim
+
+**`productsCount` is EXACT = 108, unchanged from yesterday.** Three suppliers
+were connected on 12-21 and five products appeared by 12-22; **nothing has
+appeared since.**
+
+**So it was a one-off import, not a continuing flow**, and the brief says so
+explicitly — **"the catalogue is growing" would have been carrying yesterday's
+slope past its evidence.** Two readings make a line only if a third agrees, and
+the third disagreed. **T-407 was left alone**: its title records the growth that
+happened, and appending "then held" would be noise rather than correction.
+
+**`ordersCount` EXACT = 1, tenth consecutive identical reading, no order in 61
+days.**
+
+### Register
+
+**414 rows, 366 open, 340 past due (92.90%), 73 Critical and open, 33 Done.**
+**No rows added and none closed** — the intake forty minutes earlier raised
+T-411–T-415 and closed T-391 from the same morning's evidence, **and nothing
+this brief found belonged in a new row.**
+
+**Gating: A-21 22, A-19 19, A-30 16, A-25 13, A-32 9, A-27 and A-37 at 7.**
+
+**A-40 remains Pending with no live subject and the board was again left
+unedited**, for the reason given on 12-22: marking it answered would be false,
+marking it closed would hide that an approval expired into an outcome.
+
+### Process
+
+**The brief calls the day quiet and says in which sense.** Quiet in the
+instruments — no order, no calendar entry, no catalogue movement — **and
+genuinely lighter in the work, because yesterday's escalation closed properly,
+answered by the person who could answer it.**
+
+**Its closing observation is the useful one: what remains is three sentences the
+owner has not written** — whether the shop is open tomorrow, what a transmission
+tune costs, and whether to open an application that arrived two days ago. **None
+needs research, a connector, or a judgement this record could make for him.**
+**That is a better position than this brief has reported in some weeks, and the
+brief says so without calling it resolved.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0173
