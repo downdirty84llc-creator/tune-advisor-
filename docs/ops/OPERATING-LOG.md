@@ -20579,4 +20579,122 @@ that the owner corresponds without using the queue.**
 
 ---
 
-## Next entry: OL-0171
+## OL-0171 — 2026-12-23 inbox and lead intake
+
+**Run:** 2026-12-23, fired 10:20:39Z, started 10:20:56Z, finished
+2026-12-23T10:24:13Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `e8c962e`, clean, no `src/`. **157
+tracked files against the prompt's 28 — one hundred and second run.**
+**Output:** `docs/ops/briefs/2026-12-23-inbox-intake.md`. Window: since OL-0169.
+
+### The escalation closed, and the lesson is sharper than the rule
+
+**T-391 is Done.** The owner answered at **2026-12-22T14:01:54Z** with a new
+calibration and, verbatim: _"If you are interested in transmission tuning as
+well, give me a call to discuss the process."_
+
+**The four words were "trans trying to flash".** This record enumerated two
+readings — a warning indicator illuminating, or a control module attempting to
+reprogram — and refused to choose. **The owner read it as neither: as the
+customer expressing interest in having the transmission tuned, and answered with
+an offer.**
+
+**So refusing to guess was not merely cautious, it was load-bearing.** **The
+correct reading was not on the list this record would have chosen from.** Had
+the routine picked the likelier-sounding of its two candidates it would have
+escalated a fault that does not appear to exist and missed a sale. **An
+enumeration of possibilities is not knowledge of the answer**, and this is the
+plainest demonstration of that in the record. **T-391 is the first escalation
+ever to close here, and it closed because a human read four words in their
+domain.**
+
+**Three facts the reply establishes, none previously in the record:** the
+vehicle is a **2012 Escalade 6.2**, consistent with the 6.2 read from file
+naming on 12-18 and **not** the Silverado this record had speculated about; the
+fault being chased is **fuel knock**, with the previous datalog showing **no
+knock retard**; and the owner closes "Thanks for your business", **so he treats
+this as a paying customer.**
+
+### The answer created a pricing exposure
+
+**"Give me a call to discuss the process" is an open offer with no price.**
+`ventures.md` **does** carry a transmission rung at **$149 / $299 / $349**, so
+the service is not unpriced in general — **but which rung applies was not
+quoted, and the catalogue's stated transmission capability names 4L60E and 4L80E
+calibration while the reply does not state this vehicle's transmission at all.**
+
+**This run did not infer a transmission family from a model year and an
+engine.** **So whether the named capability reaches this vehicle is unknown
+rather than absent**, and the brief flags the conflict instead of resolving it,
+as the routine requires. **A-21 gates quoting a price and the offer is now in
+front of it:** a customer has been invited to telephone about a service nobody
+here is authorised to price. T-411.
+
+### Six, not five
+
+**Revision #6 went out on 12-22; #5 had gone on 12-18 at 20:12Z.** **The 12-21
+intake counted five and the true figure is six** — file naming carries the
+numbers. **Five was right when counted and is wrong now**, the same hazard as
+12-18, when three more left after that run had read the mailbox. T-412.
+
+### A channel refused, with the reason withheld by the refuser
+
+**The marketplace seller application was not approved** (12-22T14:01:28Z, read
+in full). **It says "please review the reason below" and then states no reason**
+— offering review-and-resubmit, an appeal, or a manual-review intake form, with
+**the reason behind a link into the seller console, which this routine does not
+follow.** **The refusal is established; its reason is not; no deadline is stated
+for any of the three routes.** T-413.
+
+**And the chase was bouncing while the refusal arrived.** The owner's 12-21
+follow-up to that same seller-support address **has never been delivered** — a
+delay notice on 12-21 and another at 2026-12-23T06:01:41Z with 30 hours left.
+**Mail from them arrives; mail to them does not.** **Not claimed: that the
+bounce caused the refusal or relates to it at all** — the chase concerned an
+older ticket. T-414.
+
+### Two logins, two states, no conclusion
+
+**North Carolina on 12-21, Georgia on 12-22.** **Still not called a
+compromise**, and the brief notes that Georgia is where DD84 operates, **so the
+newer login is the less surprising of the two.** **What changed is only that
+there are now two**, recorded so a third has somewhere to land. T-415.
+
+### A receipt that settles nothing
+
+**A card-issuer payment receipt arrived 12-22 and states no amount.** T-397
+asked whether the 12-21 AutoPay would take anything, given an alert that an
+unnamed credit account had reached zero. **A receipt is not an amount**, so the
+question stands, **and the brief says so rather than reading "payment received"
+as proof of a non-zero charge.**
+
+### Register
+
+**414 rows, 366 open, 340 past due (92.90%), 73 Critical and open, 33 Done.**
+**T-411–T-415 added, T-391 closed.**
+
+**Past due: 91%, 91%, 90%, 90%, 92%, 93% on 317, 317, 317, 317, 333, 340.**
+**Second consecutive rise, same cause as the six falls before it: rows coming
+due, not work going undone.** **Eighth consecutive run to record that the metric
+tracks this register's dating habits as much as the work.**
+
+**Gating: A-21 22, A-19 19, A-30 16, A-25 13, A-32 9, A-27 and A-37 at 7.**
+
+### Process
+
+**No draft was prepared, and the brief closes on why that mattered this week:**
+the one exchange that resolved resolved without one. **The owner answered it
+himself, in a sense this routine had not enumerated** — which is both the reason
+the escalation was right and the reason a drafted reply would have been wrong.
+
+**The dealer application remains unread at 33 hours 33 minutes**, against T-82's
+equivalent at 77 days. **It is named as the item that compounds.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0172
