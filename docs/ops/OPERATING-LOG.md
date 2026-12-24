@@ -20784,4 +20784,124 @@ brief says so without calling it resolved.**
 
 ---
 
-## Next entry: OL-0173
+## OL-0173 — 2026-12-24 inbox and lead intake
+
+**Run:** 2026-12-24, fired 10:20:32Z, started 10:20:49Z, finished
+2026-12-24T10:24:19Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `09b2cd6`, clean, no `src/`. **159
+tracked files against the prompt's 28 — one hundred and fourth run.**
+**Output:** `docs/ops/briefs/2026-12-24-inbox-intake.md`. Window: since OL-0171.
+
+### A correction to yesterday's own framing
+
+**Yesterday's brief said a customer-facing channel is operating "entirely
+outside the operating record" and that this record "cannot report a single thing
+it has done." One qualification was due and this run made it.**
+
+**A sign-in notice arrived and was read in full**: App ChatGPT, **Sites "DD84
+Shop Operations"**, 2026-12-23 at 11:31 EST, **approximate location Gainesville,
+US**, device Chrome on Linux.
+
+**So the channel is not traceless. Account-level events reach this mailbox; what
+the agent says to customers does not.** **Yesterday's claim was right about
+conversations and too broad about the account**, and the brief says so in those
+terms rather than letting a sweeping sentence stand because it read well.
+
+**Three things were deliberately not asserted**: that the sign-in was the owner
+— the notice itself says "if this was you"; **which Gainesville**, since there
+is one in Georgia about forty miles from Athens and others elsewhere, **and an
+approximate geolocation is not a place**; and that it relates to the live agent
+at all, **since it names a site, not the agent.** **"DD84 Shop Operations" is
+recorded as a name, not as an explanation.** T-417.
+
+**Three location-bearing sign-in notices in four days were grouped** — a
+marketplace on 12-21 and 12-22, the agent platform on 12-23 — **because they are
+the same kind of event, and explicitly not called a breach.** **This record has
+three notices and no way to attribute any of them.**
+
+### The dated question was overtaken by its date
+
+**T-369 asked what DD84's Christmas Eve trading hours are. Christmas Eve is
+today.** **The question can no longer be answered in advance.**
+
+**It is deliberately not closed.** The gap it names — **that nothing in this
+record establishes when the business is open** — outlives the date, **and
+Christmas Day and the days to the new year sit in exactly the same position.**
+Closing it because its date passed would retire the finding along with the
+deadline.
+
+### A second refusal that cannot be interpreted
+
+**A second marketplace refusal arrived 05:01:32Z, in a separate thread, with the
+same subject and the same opening sentence as 12-22's.** **Whether a
+resubmission was refused again or the same notice was re-sent cannot be
+distinguished from here**, and **neither notice states a reason** — both say
+"please review the reason below" and then give none, **putting it behind a
+console link this routine does not follow.** **Two refusals established; the
+reason for either, not.** T-416.
+
+**The undeliverable chase has now been retrying three days**, with 30 hours
+left. **Mail from that address has arrived twice and mail to it has never
+arrived at all.**
+
+### A notice that belongs to the other business
+
+**Five misconfigured domains were reported — on the `georgia-opportunity-ledger`
+project.** **`CLAUDE.md` is explicit that the two businesses are separate, so
+the remediation is the Ledger's work, in the Ledger's repository, and this
+routine does not take it up.**
+
+**One fact in it is DD84's and is why it appears at all: one of the five is a
+subdomain of a DD84-branded domain pointed at the other business's project.**
+**So the two share a domain tree**, which bears on T-408 — the conflict between
+the domain in the owner's signature and the front door his own decision
+designates. **Recorded as an observation about DD84's domains; the fix is not
+raised as DD84 work.** T-418.
+
+### A cost learned from marketing
+
+**A product email states a feature "is now included with your ChatGPT Business
+Premium seat", so a business seat exists.** Its price is not in the message and
+not in this record. **It is the second subscription in a week the record learned
+about from a marketing email rather than from a bill.** T-419.
+
+### Reconciling a count that looked wrong
+
+**Sent moved 543 to 544 while `in:sent after:2026/12/23` returned zero
+threads.** **That is not a contradiction and the brief shows why**: the one
+message is 12-22's reply at 14:01:54Z, **whose send postdated that day's 10:52Z
+reading.** **An unexplained +1 against an empty search is exactly the shape of a
+figure nobody should trust**, so it was reconciled rather than reported twice.
+
+**Respond held at 35 threads and 28 unread for a twenty-first consecutive day;
+drafts remained 54 for a fourth consecutive untouched run.**
+
+### Register
+
+**418 rows, 370 open, 346 past due (93.51%), 73 Critical and open, 33 Done.**
+**T-416–T-419 added; nothing closed.**
+
+**Past due: 91%, 90%, 90%, 92%, 93%, 94% on 317, 317, 317, 333, 340, 346.**
+**Third consecutive rise; the count has moved 317 to 346 in four days.** **Ninth
+consecutive run to record that the metric moves with this register's dating
+habits.**
+
+**Gating: A-21 22, A-19 19, A-30 16, A-25 13, A-32 9, A-27 and A-37 at 7.**
+**A-37 has four days and two of them are Christmas.**
+
+### Process
+
+**No draft was prepared, and the brief says why it would not have helped:** the
+open questions are a dealer level, a platform decision and a price, **none of
+which a drafted message advances.** **The dealer application is named as the one
+item that is pure upside and entirely in the owner's hands** — unread at 57
+hours 33 minutes, against 79 days for T-82's equivalent on the same board.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0174

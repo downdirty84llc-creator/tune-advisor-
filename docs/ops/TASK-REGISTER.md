@@ -448,44 +448,49 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-413 | Marketplace seller application refused 12-22; the reason is not in the mail, only a link      | sales      | **High**     | **Awaiting Owner**       | Owner | **T-339**                    | 2026-12-28   |
 | T-414 | Owner chase undeliverable 2 days to the same support address that sent the refusal            | ops        | Normal       | **Awaiting Owner**       | Owner | **T-413**                    | 2026-12-24   |
 | T-415 | Second marketplace login from a second state in two days; reported, not called a breach       | compliance | Normal       | **Awaiting Owner**       | Owner | **T-409**                    | 2026-12-24   |
+| T-416 | Second marketplace refusal, same wording, separate thread; resubmission vs re-send unknown    | sales      | **High**     | **Awaiting Owner**       | Owner | **T-413**                    | 2026-12-28   |
+| T-417 | Sign-in named a site absent from this record; account events reach us, conversations do not   | ops        | **High**     | In Verification          | Agent | **T-401**, T-409             | 2026-12-28   |
+| T-418 | Five misconfigured domains on the Ledger project, one a DD84-branded subdomain; not our fix   | ops        | Normal       | In Verification          | Agent | **T-408**                    | 2026-12-28   |
+| T-419 | A business seat exists on the agent platform; its recurring cost is not in this record        | finance    | Normal       | **Awaiting Owner**       | Owner | **A-39**, T-394              | 2026-12-28   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **33 Done** · **13 No Action** · **2 Accepted Risk** · 51 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **246 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **414 tasks.** Recounted mechanically with
+Counts: **33 Done** · **13 No Action** · **2 Accepted Risk** · 53 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **248 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **418 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-23** (**T-411–T-415 added by the
-inbox intake and T-391 closed Done**). **246 of the 414 rows are Awaiting
-Owner**, **340 of the 366 open rows are past due**, and **seventy-three rows are
-Critical and open.** **Six rows fall due today.** **Twenty-two approval packets
-pending**, counted from the board rather than carried forward. **This figure
-counts pending packets only; counting answered ones too overstated it by ten on
-2026-11-25 — see T-257.**
+and IDs checked for duplicates — last **2026-12-24** (**T-416–T-419 added by the
+inbox intake**). **248 of the 418 rows are Awaiting Owner**, **346 of the 370
+open rows are past due**, and **seventy-three rows are Critical and open.**
+**Three rows fall due today.** **Twenty-two approval packets pending**, counted
+from the board rather than carried forward. **This figure counts pending packets
+only; counting answered ones too overstated it by ten on 2026-11-25 — see
+T-257.**
 
-**Past due: 91%, 91%, 90%, 90%, 92%, 93% across the last six runs, counts 317,
-317, 317, 317, 333, 340 — six shares, six counts, checked against each other
-because they diverge when the open total moves. 340 of 366 is 92.90%.**
+**Past due: 91%, 90%, 90%, 92%, 93%, 94% across the last six runs, counts 317,
+317, 317, 333, 340, 346 — six shares, six counts, checked against each other
+because they diverge when the open total moves. 346 of 370 is 93.51%.**
 
-**Second consecutive rise, and the same cause as the six falls before it: rows
-coming due, not work going undone.** **The count has moved 317 to 340 in two
-days** while thirteen rows were added and one closed. **This register spent six
-runs saying a falling share was arithmetic rather than progress, and two runs
-saying the rise is arithmetic too.** **The metric tracks this register's dating
-habits as much as the work** — recorded for the eighth consecutive run so that
-no later run reads either direction as a verdict.
+**Third consecutive rise, and the cause has not changed through nine runs of
+saying so: rows reach their due dates and nothing closes.** **The count has
+moved 317 to 346 in four days.** **This register spent six runs explaining that
+a falling share was arithmetic and has spent three explaining that the rise is
+arithmetic too** — **the metric moves with this register's dating habits, and it
+is recorded for the ninth consecutive run so that no later run reads either
+direction as a verdict.**
 
-**T-391 is the thirty-third closure and the first escalation ever to close.** It
-closed because the owner answered it, **in a sense this routine had explicitly
-refused to guess at and had not enumerated** — see the 12-23 intake.
+**T-369 fell due and was overtaken by its own subject.** It asked what DD84's
+Christmas Eve hours are, and **Christmas Eve is today.** **It is deliberately
+not closed**: the gap it names — that nothing establishes when the business is
+open — **outlives the date, and Christmas Day and the days to the new year sit
+in exactly the same position.**
 
-**A-21 gates twenty-two rows**, counted mechanically from the approval column:
-**the authorisation it holds is the authorisation to quote a price, and a
-customer has now been invited to telephone about a service nobody is authorised
-to price.** **A-19 nineteen, A-30 sixteen, A-25 thirteen, A-32 nine, then A-27
-and A-37 at seven each.** **Critical and open held at 73.**
+**A-21 gates twenty-two rows**, counted mechanically from the approval column.
+**A-19 nineteen, A-30 sixteen, A-25 thirteen, A-32 nine, then A-27 and A-37 at
+seven each.** **A-37 has four days and two of them are Christmas.** **Critical
+and open held at 73.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
 DELIVERED on 2026-11-20 (T-224).** ~~and it is sitting unread~~ — **struck
