@@ -20904,4 +20904,85 @@ hours 33 minutes, against 79 days for T-82's equivalent on the same board.
 
 ---
 
-## Next entry: OL-0174
+## OL-0174 — 2026-12-24 daily command brief
+
+**Run:** 2026-12-24, fired 10:50:43Z, started 10:50:58Z, finished
+2026-12-24T11:02:48Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A.** Nothing sent, published, charged
+or changed. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` =
+`e38ad4c`, clean, no `src/`. **160 tracked files against the prompt's 28 — one
+hundred and fifth run.** **Output:**
+`docs/ops/briefs/2026-12-24-daily-brief.md`.
+
+**Interrupted by a worker restart** during the connector reads. **The checkout
+was re-verified afterwards before anything was written.** Ninth restart in this
+stretch; nothing lost.
+
+### The brief is deliberately short
+
+**The routine's instruction is that a quiet day is a real result and should be
+said plainly rather than inflated. Today is one, and the brief is the shortest
+in this stretch.**
+
+**Nothing arrived that this record had to chase, and nothing it was watching got
+worse.** Writing a long brief on that would have meant manufacturing
+significance, **which is the specific failure the instruction guards against** —
+and after several days of dense findings, the temptation to keep the same volume
+is real.
+
+### The one finding with a clock
+
+**A-37's front door ends 2026-12-28 — four calendar days, and not four working
+days.** The brief sets them out: **today is Thursday and Christmas Eve, the 25th
+is Christmas Day, the 26th a Saturday, the 27th a Sunday, and the 28th is the
+day it ends.**
+
+**So the decision window is today or the day of expiry, with nothing usable in
+between**, and A-37 has been pending throughout. **That is a real narrowing and
+it is not visible from the date alone**, which is why the brief spells out the
+calendar rather than repeating "four days".
+
+**What the vendor notice says is unchanged and so is what it does not say:**
+benefits end; **it does not say the site goes offline, is unpublished, or loses
+its domain.** Still not asserted.
+
+### What was read
+
+**Calendar 24–31 December: empty. Twenty-fifth consecutive empty reading**, over
+a window covering Christmas, Boxing Day, the front-door date and the days to the
+new year.
+
+**`ordersCount` EXACT = 1, eleventh identical reading, no order in 62 days.
+`productsCount` EXACT = 108, a second consecutive hold.** **A supplier shared
+more products yesterday and the catalogue did not move** — shared is still not
+imported.
+
+**Nothing has been sent since 2026-12-22T14:01:54Z.** **The dealer application
+was re-verified unread at 11:02Z: 58 hours 14 minutes.**
+
+### Register
+
+**418 rows, 370 open, 346 past due (93.51%), 73 Critical and open, 33 Done.**
+**No rows added and none closed** — the intake thirty minutes earlier raised
+T-416–T-419, and **nothing this brief read belonged in a new row.**
+
+**The past-due arithmetic was stated once and not restated**, on the ground that
+nine consecutive runs of the same paragraph is itself a kind of inflation. **The
+figure is published; the explanation is now a cross-reference.**
+
+### Process
+
+**The brief answers its own closing question without qualification for the first
+time in some weeks: yes, it is a quiet day.** Earlier briefs this month answered
+"no, and here is why", or "quiet in the instruments, not the business". **Today
+neither hedge is true, and the brief says so.**
+
+**Three things are waiting, all the owner's and none new**: a platform decision
+with a Monday deadline, an unread application at 58 hours, and a price. **The
+brief ends by naming that as the whole of it, and that it is Christmas Eve.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0175
