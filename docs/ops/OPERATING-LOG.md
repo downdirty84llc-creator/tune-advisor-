@@ -20985,4 +20985,157 @@ brief ends by naming that as the whole of it, and that it is Christmas Eve.**
 
 ---
 
-## Next entry: OL-0175
+## OL-0175 — 2026-12-25 inbox and lead intake
+
+**Run:** 2026-12-25, fired 10:20:44Z, started 10:21:01Z, finished
+2026-12-25T10:24:32Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only.** Nothing sent,
+forwarded or replied to; no label applied; no mail state changed; no attachment
+downloaded; no link followed. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `697aaf4`, clean, no `src/`. **161
+tracked files against the prompt's 28 — one hundred and sixth run.** **Output:**
+`docs/ops/briefs/2026-12-25-inbox-intake.md`. Window: since OL-0173.
+
+### Two corrections, both from reading mail this record had not read
+
+**First: the refusal reason was never unavailable.** On 12-23 and again on 12-24
+this record stated it "is not stated anywhere" and sat behind a console link.
+**It is in the owner's own outbound message of 2026-12-21T12:34:40Z**, quoting
+the console: **the primary representative's proof of address could not be
+verified as authentic, and the same notice first arrived on 2026-11-30.**
+
+**How the error happened, stated plainly in the brief: this record searched the
+inbound refusal for a reason and never looked in sent mail.** The owner had
+already read the console and written down what it said. **Two consecutive briefs
+reported an unknown that was one folder away in the same mailbox.** T-413
+retitled.
+
+**It also makes the sequence a month old rather than three days**, so T-413 and
+T-416 imply a first-and-second refusal that were actually the third and fourth.
+**And it settles one of T-416's two alternatives**: a resubmission did occur.
+
+**Second: the undelivered message was not "an older ticket".** On 12-23 this
+record said so and explicitly declined to connect it to the refusal. **There
+were two messages on 12-21 and they were conflated**: an 11:49Z support-ticket
+follow-up, which delivered, and the **12:34:40Z request for manual review of the
+refused application, which did not.** **The undelivered one is the appeal.**
+
+### The appeal failed for good, and the address accepts no mail
+
+**Delivery failed permanently at 2026-12-24T15:15:48Z** after three days.
+**Status 4.4.1 on every attempt, with nine connection timeouts per notice across
+three different address ranges** — **the recipient's servers refusing
+connections outright, not rejecting a message.**
+
+**So the refusal notices arrive from an address that cannot be written to**, and
+**DD84's appeal sat undelivered while two further refusals came in.** **T-414 is
+closed because its question is settled — it did not deliver — not because the
+outcome was good.** The live consequence, that the appeal needs a route that
+works, became T-420.
+
+### Google has been answering T-369 from the other side
+
+**T-369 asked what DD84's trading hours are; this record never found them. The
+Business Profile has been publishing them.** Read in full: **New Year's Day and
+Martin Luther King Jr. Day both show 9:00 AM – 5:30 PM to customers now.**
+
+**So DD84's listed hours are 9:00 AM – 5:30 PM** — a verified operating fact the
+record did not hold until today.
+
+**The structural point is larger than the two dates: the listing publishes hours
+whether or not anybody maintains them.** **T-369's gap was never that DD84 has
+no published hours — it is that nobody has confirmed the published ones are
+true**, and a customer looking DD84 up today is being told something. **Not
+asserted: what the listing showed for Christmas Eve or Christmas Day**, since
+the notice concerns January. T-421.
+
+**A second Business Profile exists on the account** — the notice offers to
+update hours "for your 1 other business". **Recorded as a fact and deliberately
+not identified.** T-423.
+
+### Two cards, one minute
+
+**A card issuer's card was declined at 11:32:10Z and the business debit card at
+11:32:17Z — seven seconds apart, the same merchant, both because they are locked
+or off.** Amounts withheld under A-19.
+
+**Fifth business-card decline in twenty days, and the first time two rails
+closed on one attempt.** T-385 said the card being off is not a spending
+control; T-405 showed a purchase completing anyway elsewhere; **today both
+routes were shut.** T-422.
+
+**And a correction to how this record describes that card:** the bank now dates
+it off to **2026-12-21**, not 12-14. **Consistent with the toggle the 12-21
+intake recorded**, so it has not been continuously off for eleven days.
+
+### Reported, not taken up
+
+**The other business's own product sent a weekly digest here** — four published
+opportunities verified within 30 days. **Recorded as having arrived; not taken
+up as DD84 work and not turned into a record on either side.** Personal items —
+a consumer card toggled 49 seconds apart, a trade confirmation, a bank statement
+with its figure withheld — **reported and not tasked.**
+
+### Register
+
+**422 rows, 373 open, 348 past due (93.30%), 73 Critical and open, 34 Done.**
+**T-420–T-423 added, T-414 closed, T-413 retitled.**
+
+**No row falls due today, the first time in this stretch** — nothing was dated
+to Christmas Day. **The past-due arithmetic is now a cross-reference rather than
+a paragraph**, after nine consecutive runs of explaining it.
+
+### Three control hits, and one of them was a conflict between two rules
+
+**Two were the settled US-date case**: the gate flags a US-format calendar date
+as a date-of-birth shape. **Right about the shape, wrong about the meaning, and
+the text changes rather than the gate** — the quotation now ends before the date
+and the date is given in ISO outside it. **Same resolution as 2026-12-18,
+applied without re-deciding it.**
+
+**The third was new and more interesting: the bare-account-number class fired on
+a digit run inside a Gmail thread ID.** `(?<!\d)\d{10,17}(?!\d)` excluded digits
+on either side but not letters, **so a twelve-digit run inside a
+sixteen-character hex identifier matched.**
+
+**That is a direct conflict between two standing rules.** **A-19 requires thread
+IDs to be published** — they are how a withheld figure stays one click from its
+source — **and the record says explicitly that no thread-ID pattern belongs in
+this gate.** **A control that fires on every thread ID in a record built on
+publishing them would be overridden by habit within two runs**, which is the
+same failure the URL-citation class had on 2026-12-21.
+
+**The guard was tightened to exclude alphanumerics on both sides**, matching the
+form the routing-number class already uses: a bare account number is a
+standalone digit run, not a fragment of a longer token. **22 pattern classes,
+unchanged in count.**
+
+**Regression-tested both ways, and one case went red.** A thirteen-digit
+`internalDate` epoch value was flagged. **The test expectation was wrong, not
+the code**: a thirteen-digit standalone run **is** an account-number shape,
+**this record never publishes epoch values**, and a gate that cannot tell one
+from the other should err toward flagging. **The expectation was corrected and
+moved to the must-fail set with the reason recorded** — the same call as the
+hyphenated-place-name case on 2026-12-14, where the test was at fault and the
+code was left alone. **The pass then flagged this very sentence**, because
+naming that case means writing the literal it was about — **so it is referred to
+by its shape instead.**
+
+### Process
+
+**Zero leads, and the brief says why without dressing it up: it is Christmas
+Day.** No customer message, no cold pitch, no vendor approach — **the only
+business-relevant mail in the window was automated.**
+
+**The brief's closing section says plainly that nothing needs doing today** and
+names the three items only because the routine requires it, **"not because any
+of them should interrupt the holiday."**
+
+**And on drafting: the one thing this run would have drafted is the appeal — and
+the owner already wrote it on 12-21, and it could not be delivered.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0176

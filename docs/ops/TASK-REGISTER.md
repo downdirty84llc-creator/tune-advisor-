@@ -445,51 +445,57 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-409 | Marketplace login from another state and support mail undeliverable; reported not judged      | compliance | Normal       | **Awaiting Owner**       | Owner | **T-52**                     | 2026-12-23   |
 | T-411 | Transmission-tuning upsell offered 12-22 with no quoted price; rung exists at 149/299/349     | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21** row 1               | 2026-12-23   |
 | T-412 | Six revisions delivered not five; vehicle is a 2012 Escalade 6.2, chasing fuel knock          | service    | **High**     | In Verification          | Agent | **T-393**, T-383             | 2026-12-24   |
-| T-413 | Marketplace seller application refused 12-22; the reason is not in the mail, only a link      | sales      | **High**     | **Awaiting Owner**       | Owner | **T-339**                    | 2026-12-28   |
-| T-414 | Owner chase undeliverable 2 days to the same support address that sent the refusal            | ops        | Normal       | **Awaiting Owner**       | Owner | **T-413**                    | 2026-12-24   |
+| T-413 | Refusal reason IS known: proof of address unverified, same notice since 2026-11-30            | sales      | **High**     | **Awaiting Owner**       | Owner | **T-339**                    | 2026-12-28   |
+| T-414 | Settled: the 12-21 appeal permanently failed 12-24; 27 connection timeouts, status 4.4.1      | ops        | Normal       | Done                     | Owner | **T-413**                    | 2026-12-24   |
 | T-415 | Second marketplace login from a second state in two days; reported, not called a breach       | compliance | Normal       | **Awaiting Owner**       | Owner | **T-409**                    | 2026-12-24   |
 | T-416 | Second marketplace refusal, same wording, separate thread; resubmission vs re-send unknown    | sales      | **High**     | **Awaiting Owner**       | Owner | **T-413**                    | 2026-12-28   |
 | T-417 | Sign-in named a site absent from this record; account events reach us, conversations do not   | ops        | **High**     | In Verification          | Agent | **T-401**, T-409             | 2026-12-28   |
 | T-418 | Five misconfigured domains on the Ledger project, one a DD84-branded subdomain; not our fix   | ops        | Normal       | In Verification          | Agent | **T-408**                    | 2026-12-28   |
 | T-419 | A business seat exists on the agent platform; its recurring cost is not in this record        | finance    | Normal       | **Awaiting Owner**       | Owner | **A-39**, T-394              | 2026-12-28   |
+| T-420 | Appeal of 12-21 never delivered; that support address refuses all mail; need another route    | sales      | **High**     | **Awaiting Owner**       | Owner | **T-413**, T-416             | 2026-12-28   |
+| T-421 | Business Profile publishes 9:00-5:30 and asks re New Year hours; nobody has confirmed them    | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-369**                    | 2026-12-28   |
+| T-422 | Fifth business-card decline, and a second card declined in the same minute, both locked       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-385**, T-405             | 2026-12-28   |
+| T-423 | A second Google Business Profile exists on the account; not identified by this run            | ops        | Normal       | In Verification          | Agent | **T-421**                    | 2026-12-29   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **33 Done** · **13 No Action** · **2 Accepted Risk** · 53 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **248 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **418 tasks.** Recounted mechanically with
+Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 54 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **250 Awaiting Owner**
+· 7 Blocked · 39 Planned · 2 Backlog. **422 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-24** (**T-416–T-419 added by the
-inbox intake**). **248 of the 418 rows are Awaiting Owner**, **346 of the 370
-open rows are past due**, and **seventy-three rows are Critical and open.**
-**Three rows fall due today.** **Twenty-two approval packets pending**, counted
-from the board rather than carried forward. **This figure counts pending packets
-only; counting answered ones too overstated it by ten on 2026-11-25 — see
-T-257.**
+and IDs checked for duplicates — last **2026-12-25** (**T-420–T-423 added by the
+inbox intake, T-414 closed Done, and T-413 retitled to carry the refusal
+reason**). **250 of the 422 rows are Awaiting Owner**, **348 of the 373 open
+rows are past due**, and **seventy-three rows are Critical and open.** **No row
+falls due today, which is the first time in this stretch** — it is Christmas Day
+and nothing was dated to it. **Twenty-two approval packets pending**, counted
+from the board rather than carried forward; **the figure counts pending packets
+only (T-257).**
 
-**Past due: 91%, 90%, 90%, 92%, 93%, 94% across the last six runs, counts 317,
-317, 317, 333, 340, 346 — six shares, six counts, checked against each other
-because they diverge when the open total moves. 346 of 370 is 93.51%.**
+**Past due: 90%, 90%, 92%, 93%, 94%, 93% across the last six runs, counts 317,
+317, 333, 340, 346, 348. 348 of 373 is 93.30%.** The arithmetic behind this
+figure was explained on nine consecutive runs and **is now a cross-reference
+rather than a paragraph**: it moves with when rows were dated, not with the
+work.
 
-**Third consecutive rise, and the cause has not changed through nine runs of
-saying so: rows reach their due dates and nothing closes.** **The count has
-moved 317 to 346 in four days.** **This register spent six runs explaining that
-a falling share was arithmetic and has spent three explaining that the rise is
-arithmetic too** — **the metric moves with this register's dating habits, and it
-is recorded for the ninth consecutive run so that no later run reads either
-direction as a verdict.**
+**T-413 was retitled because this record had the refusal reason wrong twice.**
+Two consecutive briefs said the marketplace refusal reason "is not stated
+anywhere" and sat behind a console link. **It was in the owner's own outbound
+message of 2026-12-21, which this record had not read: the primary
+representative's proof of address could not be verified as authentic, and the
+same notice first arrived on 2026-11-30.** **This record searched the inbound
+refusal for a reason and never looked in sent mail.**
 
-**T-369 fell due and was overtaken by its own subject.** It asked what DD84's
-Christmas Eve hours are, and **Christmas Eve is today.** **It is deliberately
-not closed**: the gap it names — that nothing establishes when the business is
-open — **outlives the date, and Christmas Day and the days to the new year sit
-in exactly the same position.**
+**T-414 is closed because its question is settled, not because it went well.**
+The owner's request for manual review, sent 2026-12-21T12:34:40Z, **permanently
+failed on 2026-12-24 after twenty-seven connection timeouts across three days**
+— status 4.4.1, the recipient's servers refusing to accept connections at all.
+**The live consequence became T-420.**
 
-**A-21 gates twenty-two rows**, counted mechanically from the approval column.
-**A-19 nineteen, A-30 sixteen, A-25 thirteen, A-32 nine, then A-27 and A-37 at
-seven each.** **A-37 has four days and two of them are Christmas.** **Critical
+**A-21 gates twenty-two rows. A-19 nineteen, A-30 sixteen, A-25 thirteen, A-32
+nine, then A-27 and A-37 at seven each.** **A-37 has three days.** **Critical
 and open held at 73.**
 
 **T-206 was the best-qualified enquiry this record has ever carried, and it was
