@@ -456,29 +456,44 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-421 | Business Profile publishes 9:00-5:30 and asks re New Year hours; nobody has confirmed them    | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-369**                    | 2026-12-28   |
 | T-422 | Fifth business-card decline, and a second card declined in the same minute, both locked       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-385**, T-405             | 2026-12-28   |
 | T-423 | A second Google Business Profile exists on the account; not identified by this run            | ops        | Normal       | In Verification          | Agent | **T-421**                    | 2026-12-29   |
-| T-424 | Tuning-credit purchase total never read; the cost side of December margin is unknown          | finance    | Normal       | Planned                  | Agent | **T-406**, T-393             | 2026-12-29   |
+| T-424 | 12-21 credit total still unread; 12-27 order gives $49.99/credit for the first time           | finance    | Normal       | Planned                  | Agent | **T-406**, T-393             | 2026-12-29   |
+| T-425 | Revenue line sourced from storefront only; Zelle receipts never joined; $0.00 published       | finance    | **Critical** | **Awaiting Owner**       | Owner | **T-88**, T-92, T-113        | 2026-12-28   |
+| T-426 | Unrecorded $10.89/mo software subscription, 59 cycles from 02-27, two cycles outstanding      | finance    | **High**     | **Awaiting Owner**       | Owner | **T-394**, T-385             | 2026-12-29   |
+| T-427 | Two further marketplaces refused or suspended 12-26; neither states a reason in the mail      | sales      | **High**     | **Awaiting Owner**       | Owner | **T-413**, T-416             | 2026-12-29   |
+| T-428 | Print supplier cites existing orders; whether DD84 has open orders there is unestablished     | ops        | Normal       | Planned                  | Agent | **T-394**                    | 2026-12-29   |
+| T-429 | Hosting platform approaching free usage limit; a cost that does not exist yet                 | finance    | Normal       | Planned                  | Agent | **T-426**                    | 2026-12-30   |
+| T-430 | $150.00 owed on a job paid $300.00 on 12-27; no reply sent and no rung authorised             | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-425              | 2026-12-28   |
+| T-431 | T-422 wording wrong: second card is a consumer card toggled by hand, not locked               | finance    | Normal       | In Verification          | Agent | **T-422**, T-385             | 2026-12-29   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 54 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **250 Awaiting Owner**
-· 7 Blocked · 40 Planned · 2 Backlog. **423 tasks.** Recounted mechanically with
+Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 55 In
+Verification · 4 In Progress · **17 Awaiting Approval** · **254 Awaiting Owner**
+· 7 Blocked · 42 Planned · 2 Backlog. **430 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
 and IDs checked for duplicates — last **2026-12-28** (**T-424 added by the cash
-review**). **250 of the 423 rows are Awaiting Owner**, **349 of the 374 open
-rows are past due**, and **seventy-three rows are Critical and open.**
-**Fourteen rows fall due today** — the Christmas-Day run found none, and this
-one finds the backlog that the holiday deferred. **Twenty-two approval packets
-pending**, counted from the board rather than carried forward; **the figure
-counts pending packets only (T-257).**
+review; T-425–T-431 by the inbox intake; T-424 retitled once a credit unit price
+existed**). **254 of the 430 rows are Awaiting Owner**, **349 of the 381 open
+rows are past due**, and **seventy-five rows are Critical and open.** **Sixteen
+rows fall due today.** **Twenty-two approval packets pending**, counted from the
+board rather than carried forward; **the figure counts pending packets only
+(T-257).**
 
-**Past due: 90%, 92%, 93%, 94%, 93%, 93% across the last six runs, counts 317,
-333, 340, 346, 348, 349. 349 of 374 is 93.32%.** The arithmetic behind this
+**Past due: 92%, 93%, 94%, 93%, 93%, 92% across the last six runs, counts 333,
+340, 346, 348, 349, 349. 349 of 381 is 91.60%.** The arithmetic behind this
 figure was explained on nine consecutive runs and **is now a cross-reference
 rather than a paragraph**: it moves with when rows were dated, not with the
-work.
+work. **It fell this run because eight rows were added and dated forward, not
+because anything was finished** — the past-due count itself did not move at all.
+
+**`Superseded` was written into T-422's status cell this run and reverted within
+the minute.** The register has ten status values and that is not one of them;
+adding an eleventh would have broken the closed-row test every count in this
+file depends on. **T-422 stays Awaiting Owner because its underlying question —
+what the cards are doing — is still the owner's; T-431 carries the correction to
+its wording instead.**
 
 **T-413 was retitled because this record had the refusal reason wrong twice.**
 Two consecutive briefs said the marketplace refusal reason "is not stated

@@ -37,14 +37,25 @@ review's content spans a window while a daily brief is a snapshot of a morning.
 
 ---
 
+> **CORRECTED 2026-12-28T10:30:27Z, after the inbox intake of the same
+> morning.** This review was wrong about the week's central fact. **A customer
+> paid $300.00 on 2026-12-27 by Zelle**, inside the window below, and this file
+> reported the week as closing nothing. The claim is struck through where it
+> appears rather than deleted. **The cause is named in §2 and tracked as
+> T-425.** See `2026-12-28-inbox-intake.md` §1.
+
 ## 1. The week in one line
 
-**DD84 closed $0.00 of revenue, delivered a sixth calibration revision, bought
-the consumable for it, and offered a service it cannot quote.**
+~~**DD84 closed $0.00 of revenue**, delivered a sixth calibration revision,
+bought the consumable for it, and offered a service it cannot quote.~~
+
+**DD84 was paid $300.00, delivered a sixth calibration revision, bought the
+consumable for it, offered a service it cannot quote — and still owes the
+customer who paid both a reply and $150.00 of work.**
 
 |                                 |                                        |
 | ------------------------------- | -------------------------------------- |
-| Revenue closed, 12-19 to 12-28  | **$0.00**                              |
+| Revenue closed, 12-19 to 12-28  | ~~**$0.00**~~ → **$300.00** (12-27)    |
 | Calibration revisions delivered | **1** (revision #6, 2026-12-22)        |
 | Invoices raised                 | **0**                                  |
 | Quotes issued                   | **0**                                  |
@@ -53,20 +64,49 @@ the consumable for it, and offered a service it cannot quote.**
 
 ---
 
-## 2. Revenue closed
+## 2. Revenue closed — and the defect that got it wrong
+
+**Revenue closed this window: $300.00**, received 2026-12-27T22:14:42Z by Zelle,
+memo "Tune owe 150 for final tune" (thread `1a2b992012644a7c`).
 
 **Storefront, read live this run:** `ordersCount` is **EXACT = 1** for the
 store's lifetime. Order **#1001**, 2026-10-23T11:56:43Z, **$550.00**, `PAID`,
-`FULFILLED`.
-
-**No order has been placed in 66 days.**
+`FULFILLED`. **No order has been placed in 66 days** — which remains true, and
+was never the same statement as "no revenue".
 
 **`productsCount` is EXACT = 108** — unchanged since 2026-12-22, **a third
 consecutive hold.** The 12-23 brief corrected the implied growth slope; **three
 readings now confirm that correction.**
 
-**Nothing else is readable.** Stripe, PayPal, Shopify Balance and the bank could
-not be reached. **No revenue total here spans them and none is estimated.**
+### What went wrong, stated plainly
+
+~~**Nothing else is readable.** Stripe, PayPal, Shopify Balance and the bank
+could not be reached. **No revenue total here spans them and none is
+estimated.**~~
+
+**Every clause of that was true and the conclusion drawn from it was still
+wrong.** Stripe, PayPal, Shopify Balance and the bank genuinely have no
+connector. **But the bank's own alert mail is in the mailbox this platform reads
+every weekday, and it names the payment, the date and the amount.** The review
+treated "no payment-system connector" as "no way to see money arriving", and
+there was a way.
+
+**So the rule it was obeying needs sharpening.** "A connector that cannot be
+reached makes that section not available this run, never an estimate" is sound.
+**It does not license reporting $0.00** — $0.00 is not "not available", it is a
+figure, and it was the wrong one. **Where a system is unreachable but its
+notifications are not, the notifications are evidence and must be read.**
+
+**This is not a one-week slip.** The 12-18 review reported `$0.00` for a window
+containing **$1,250.00** of the same kind of receipt. **December's Zelle
+receipts total $2,970.00** — against a registry all-time revenue figure of
+$3,507.86 that is 147 days stale.
+
+**T-425 (Critical)** carries the fix: the revenue line must be sourced from the
+bank alerts as well as the storefront, and the long-running "unattributed
+inflows" total (T-88, T-92, T-113, T-315) must be reconciled against it. **Until
+that is done, every revenue figure this record has published understates the
+business.**
 
 ---
 
@@ -187,11 +227,23 @@ still not recorded.
 
 ## 9. Cash position, largest receivable, decision needed
 
-**Cash position: both withheld and unread.** A-19 withholds the figure; **no
-bank or card connector exists in this session, so no balance was available to
-withhold.** **The shape, from alert mail across the window:** a business debit
-card off since 2026-12-21, a second card locked, **two declines on one purchase
-attempt**, and a monthly statement whose figure was not read.
+**Cash position: both withheld and unread, and this part stands.** A-19
+withholds the figure; **no bank or card connector exists in this session, so no
+balance was available to withhold.** An alert names a transaction, not a
+balance, so the correction in §2 does not reach this line.
+
+**The shape, from alert mail across the window:** a business debit card off
+since 2026-12-21, **six declines**, and a monthly statement whose figure was not
+read. ~~a second card locked, two declines on one purchase attempt~~ — **the
+second card is a consumer card being switched on and off by hand, five times in
+four days, not a locked one** (intake §4, T-431).
+
+> **The sharpest version of §2's defect sits in this very paragraph.** It says
+> "the shape, from alert mail across the window" — **so the review did read the
+> bank's alert mail. It read it for card status and not for deposits.** The
+> $300.00 notice was in the same sender's mail, in the same window, four
+> messages away. **This was not a missing connector. It was reading the right
+> inbox for the wrong thing.**
 
 **Largest overdue receivable: $350.00 on T-64.**
 
@@ -205,6 +257,12 @@ attempt**, and a monthly statement whose figure was not read.
 3. **A-39, before 2027-01-04** — on its merits, since the card being off does
    not stop it.
 
-**The week in summary: nothing came in, three costs went out, a seventh
+~~**The week in summary: nothing came in**, three costs went out, a seventh
 calibration-related obligation was created, and the one dated decision on the
-board arrived at its deadline undecided.**
+board arrived at its deadline undecided.~~
+
+**Corrected:** **$300.00 came in on 12-27 and this review did not see it.**
+Three costs went out, a seventh calibration-related obligation was created, the
+one dated decision on the board arrived at its deadline undecided — **and the
+customer who paid is owed a reply and $150.00 of work that nobody is authorised
+to price.**

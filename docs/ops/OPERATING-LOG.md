@@ -21258,4 +21258,162 @@ that were loosened to let them through.**
 
 ---
 
-## Next entry: OL-0177
+## OL-0177 — 2026-12-28 inbox and lead intake
+
+**Run:** 2026-12-28, fired 10:20:29Z, started 10:20:16Z, finished
+2026-12-28T10:33:00Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only. Nothing was sent,
+forwarded or replied to; no label applied, no mail state changed, no link
+followed, no attachment downloaded.** **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `ae0eeb1`, clean, no `src/`. **163
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-28-inbox-intake.md`, plus **a correction applied to
+`2026-12-28-cash-review.md`, committed 58 minutes earlier in this same
+session.** Window: 2026-12-25T10:20Z → 2026-12-28T10:25Z.
+
+### The intake contradicted the cash review, and the cash review was wrong
+
+**A customer paid $300.00 on 2026-12-27T22:14:42Z by Zelle, memo "Tune owe 150
+for final tune"** (`1a2b992012644a7c`). **The cash review committed at 10:24Z
+today reported the same window as closing $0.00 of revenue.**
+
+**December's receipts on that rail total $2,970.00 across seven payments** —
+$300, $1,000, $250, $500, $20, $550, $350. **Against the registry's all-time
+revenue figure of $3,507.86, verified 2026-08-03 and 147 days stale, one month
+on one rail comes to 85% of it.**
+
+**The honest framing took a correction of its own mid-run.** The first reading
+here was that an entire revenue channel had never been counted. **That is
+false**, and a grep settled it before anything was written: this record has
+tracked Zelle since October — T-88, T-92, T-113, T-315, and an "unattributed
+inflows" total that reached $2,200 on 12-14. **The rail is thoroughly
+documented.**
+
+**What is broken is narrower and worse: the join.** The cash review's revenue
+line is sourced from the storefront alone. So it prints **$0.00** while the same
+repository, in the same week, carries a four-figure inflow total. **Two numbers
+about the same money, in one record, never reconciled.** The 12-18 review did it
+too, over a window holding $1,250.
+
+**The sharpest version of the defect was found inside the review's own cash
+paragraph.** That paragraph opens "the shape, from alert mail across the
+window", and lists card states read from the bank's alerts. **So the run did
+read the bank's mail. It read it for card status and not for deposits** — the
+$300.00 notice was from the same sender, in the same window, four messages away.
+**This was never a missing connector. It was reading the right inbox for the
+wrong thing**, and the brief says so in those words.
+
+**The rule it was obeying needed sharpening, not overriding.** "A connector that
+cannot be reached makes that section not available this run, never an estimate"
+is sound and stays. **It does not license $0.00**, because $0.00 is not "not
+available" — it is a figure, and it was the wrong one. **Where a system is
+unreachable but its notifications are not, the notifications are evidence.**
+T-425, Critical.
+
+### The correction was applied in place, not left to stand
+
+`2026-12-28-cash-review.md` was committed at `ae0eeb1` less than an hour before
+this run read the mailbox. **Leaving a known-false revenue figure in the record
+to be corrected by a later file was rejected**: the claim is the week's
+headline, and a reader who stops at the review gets the opposite of the truth.
+
+**Struck through, not deleted**, per CLAUDE.md: the `$0.00` line, the "closed
+$0.00 of revenue" headline, the "nothing else is readable" conclusion, the
+"nothing came in" summary, and the "second card locked" clause. **Each strike
+sits beside its replacement and a banner at the top names the cause and the
+time.** What was _not_ changed is also recorded: **cash position stays withheld
+under A-19 and unread in fact, because an alert names a transaction and not a
+balance**, so the correction does not reach that line.
+
+**The $300.00 was not used to clear anything.** No evidence connects it to
+T-64's $350.00 or T-185's $699.00, and the memo names **$150.00 still owed**.
+**It created an obligation rather than settling one** — T-430, Critical, and
+DD84 has sent no reply.
+
+### Costs that were in no record at all
+
+**A monthly software subscription: $10.89, billing since 2026-02-27, for 59
+cycles, next charge 2027-01-27, two cycles in arrears at $21.78**
+(`1a2b71a6bf71a413`). **A $642.51 commitment running to about January 2031,
+roughly eleven cycles in, in no register row, no cash review and not in
+`ventures.md`.** T-426.
+
+**The HP Tuners order of 12-27: 2 Universal Credits, $99.98.** **A unit price
+for the consumable exists for the first time — $49.99.** T-424 was retitled
+rather than closed: **this is the 12-27 order, and the 12-21 total is still
+unread.** Two orders, two totals; carrying one across would be an estimate.
+
+### Three marketplaces, and two that state no reason
+
+A short-video marketplace refused the seller application on 12-26
+(`1a2b0bb09056a5e3`); an image-discovery marketplace suspended verified merchant
+status the same day (`1a2b1808ef35f6ba`). **Neither states a reason.** The first
+says "review the reason below" and then gives none; the second is link-only.
+**No link was followed.** T-427.
+
+**Named as a pattern rather than three incidents:** T-413's reason only became
+known because the owner had written it in his own sent mail. **A refusal whose
+reason lives behind a console sign-in is, from this record's position, a refusal
+with no reason.**
+
+### A correction to this record's account of the cards
+
+**Five on-off cycles in four days, each under a minute**, on a **consumer**
+card, alongside a **business** card off since 12-21 that has now declined six
+times. **T-422 called them "both locked" and that is wrong**: one is off, the
+other is under active manual control. T-431.
+
+### Process
+
+**Sent mail was checked and is empty for the window (T-341)** — so nothing went
+out over the holiday, and the 12-27 payment is unacknowledged.
+
+**Both search pages were read.** The first came back full at 50 with a
+continuation token, so the window was not covered by it (T-254); the second
+closed it. **98 threads, 14 business-relevant.**
+
+**`Superseded` was written into T-422's status and reverted within the minute.**
+The register has ten status values, that is not one of them, and an eleventh
+would have broken the closed-row test every count in the file depends on.
+
+**Past due fell to 91.60% and the count did not move.** Eight rows were added
+and dated forward; **nothing was finished.** Recorded because the direction
+would otherwise read as progress.
+
+**No draft was prepared, and that is a judgement.** The one message owed is an
+acknowledgement of the $300.00 and a statement of what the remaining $150.00
+buys. **It cannot be written without knowing which job it belongs to**, and
+guessing would put an unauthorised figure in front of a paying customer. A-21
+has been pending since before the payment arrived.
+
+**Both gates fired on the first submission, and both were right to.**
+
+The leak gate fired twice under its cash-position class, on a sentence that
+paired the word for an account's standing figure with a dollar amount. **The
+amount is a vendor's arrears, not an account figure**, and vendor costs are
+published here freely — so this was a true positive for the pattern and a false
+positive for A-19. **The gate was not loosened.** A class that is blunt about
+that word is worth more than the two sentences it cost: softening it would be
+the exact hole a real account figure slips out of. **The sentences were reworded
+to name the arrears instead**, which is what the receipt means anyway.
+
+**The gate then caught its own author a fourth time**, because this very
+paragraph first quoted the offending string in order to describe it. **That is
+the failure recorded on 2026-12-18, whose lesson was to write the shape and
+never an instance** — forgotten one paragraph after being written about. It is a
+shape now, and the tally of times this control has flagged the run documenting
+it stands at four.
+
+The counterparty pass caught **the vendor's order number**, which this run had
+added to the withhold list itself, minutes before writing the brief that
+published it. **The standing list has covered order and invoice references since
+October and the run broke its own rule in the same hour it extended it.** The
+order is now referred to by date. **Thirty-seven literals were added to the list
+this run** — the December senders, the confirmation codes, two device and
+profile identifiers, and a payment handle.
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0178
