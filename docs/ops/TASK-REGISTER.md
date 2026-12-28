@@ -197,7 +197,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-161 | HELD: which county? ventures.md records none — see T-164                                      | sales      | Normal       | Blocked                  | Agent | A to diagnose                | 2026-11-16   |
 | T-162 | The owner answered the new enquirer 8 min before A-26 asked to                                | ops        | Normal       | In Verification          | Agent | A to diagnose                | 2026-11-13   |
 | T-163 | DONE: on-site travel rate set 2026-11-13 on owner instruction                                 | sales      | **High**     | Done                     | Owner | Owner instruction            | 2026-11-11   |
-| T-164 | No location on record — now gates a $25k loan (T-191)                                         | ops        | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-11-12   |
+| T-164 | County now derivable from the mailbox; owner confirmation and A-41 granularity pending        | ops        | **Critical** | **Awaiting Owner**       | Owner | A to report                  | 2026-11-12   |
 | T-165 | 32 owner partnership approaches on 11-10, not the 6 first reported                            | sales      | **High**     | In Verification          | Agent | A to confirm                 | 2026-11-12   |
 | T-166 | The outbound offers 4 more capabilities the catalogue does not price                          | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21** family              | 2026-11-12   |
 | T-167 | NEVER TRUE: the owner resent it 2026-11-10T17:53, before the row                              | sales      | **High**     | No Action (accepted)     | Owner | A to report                  | 2026-11-12   |
@@ -464,36 +464,48 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-429 | Hosting platform approaching free usage limit; a cost that does not exist yet                 | finance    | Normal       | Planned                  | Agent | **T-426**                    | 2026-12-30   |
 | T-430 | $150.00 owed on a job paid $300.00 on 12-27; no reply sent and no rung authorised             | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-425              | 2026-12-28   |
 | T-431 | T-422 wording wrong: second card is a consumer card toggled by hand, not locked               | finance    | Normal       | In Verification          | Agent | **T-422**, T-385             | 2026-12-29   |
+| T-432 | Operating county derivable from a vendor receipt; street withheld; granularity needs A-41     | ops        | **Critical** | **Awaiting Approval**    | Owner | **A-41**, T-164, T-191       | 2026-12-29   |
+| T-433 | Rural Zone city list reachable here is 2023 and truncated before J; eligibility unverified    | ops        | Normal       | **Blocked**              | Agent | **T-400**, A-27              | 2026-12-30   |
+| T-434 | SBCG award cap conflicts across three sources ($400k/$1M); range kept, no midpoint taken      | finance    | Normal       | In Verification          | Agent | **T-400**                    | 2026-12-30   |
+| T-435 | Loan Participation floor is $100k; T-191 records $25k, so DD84 is below the minimum           | finance    | Normal       | In Verification          | Agent | **T-191**                    | 2026-12-30   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 55 In
-Verification · 4 In Progress · **17 Awaiting Approval** · **254 Awaiting Owner**
-· 7 Blocked · 42 Planned · 2 Backlog. **430 tasks.** Recounted mechanically with
+Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 57 In
+Verification · 4 In Progress · **18 Awaiting Approval** · **254 Awaiting Owner**
+· 8 Blocked · 42 Planned · 2 Backlog. **434 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-28** (**T-424 added by the cash
-review; T-425–T-431 by the inbox intake; T-424 retitled once a credit unit price
-existed**). **254 of the 430 rows are Awaiting Owner**, **349 of the 381 open
-rows are past due**, and **seventy-five rows are Critical and open.** **Sixteen
-rows fall due today.** **Twenty-two approval packets pending**, counted from the
-board rather than carried forward; **the figure counts pending packets only
+and IDs checked for duplicates — last **2026-12-28**, after four runs in one day
+(**T-424 from the cash review; T-425–T-431 from the intake; none from the daily
+brief, deliberately; T-432–T-435 from the opportunity scan; T-164 and T-424
+retitled**). **254 of the 434 rows are Awaiting Owner**, **349 of the 385 open
+rows are past due**, and **seventy-six rows are Critical and open.** **Sixteen
+rows fall due today.** **Twenty-three approval packets pending**, counted from
+the board rather than carried forward; **the figure counts pending packets only
 (T-257).**
 
-**Past due: 92%, 93%, 94%, 93%, 93%, 92% across the last six runs, counts 333,
-340, 346, 348, 349, 349. 349 of 381 is 91.60%.** The arithmetic behind this
+**Past due: 93%, 94%, 93%, 93%, 92%, 91% across the last six runs, counts 340,
+346, 348, 349, 349, 349. 349 of 385 is 90.65%.** The arithmetic behind this
 figure was explained on nine consecutive runs and **is now a cross-reference
 rather than a paragraph**: it moves with when rows were dated, not with the
-work. **It fell this run because eight rows were added and dated forward, not
-because anything was finished** — the past-due count itself did not move at all.
+work. **The past-due count has not moved once across the last three runs — 349
+each time — while the percentage fell twice.** Twelve rows were added and dated
+forward today and **nothing was finished**; the denominator grew and that is the
+whole of the movement.
 
-**`Superseded` was written into T-422's status cell this run and reverted within
-the minute.** The register has ten status values and that is not one of them;
-adding an eleventh would have broken the closed-row test every count in this
-file depends on. **T-422 stays Awaiting Owner because its underlying question —
-what the cards are doing — is still the owner's; T-431 carries the correction to
-its wording instead.**
+**`Superseded` was written into T-422's status cell this morning and reverted
+within the minute.** The register has ten status values and that is not one of
+them; adding an eleventh would have broken the closed-row test every count in
+this file depends on. **T-422 stays Awaiting Owner because its underlying
+question — what the cards are doing — is still the owner's; T-431 carries the
+correction to its wording instead.**
+
+**The daily brief added no rows on purpose** and said so: every finding it made
+mapped to a row that already existed. **A routine that mints a duplicate for
+each observation makes this register worse, not more complete**, and at 385 open
+rows that is the more expensive failure.
 
 **T-413 was retitled because this record had the refusal reason wrong twice.**
 Two consecutive briefs said the marketplace refusal reason "is not stated

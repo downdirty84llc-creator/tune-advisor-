@@ -21511,4 +21511,152 @@ than tidied away.
 
 ---
 
-## Next entry: OL-0179
+## OL-0179 — 2026-12-28 Georgia opportunity scan
+
+**Run:** 2026-12-28, fired 11:25:28Z, started 11:25:33Z, finished
+2026-12-28T11:30:22Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-opportunity-scan`. **Class A. Nobody was contacted, nothing
+applied for, nothing committed.** **No `mcp__Supabase__*` tool was called** —
+the flat prohibition held. **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `0eda989`, clean, no `src/`. **165
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-28-opportunity-scan.md`. **Fourth run of the day.**
+
+### The scan's own prompt called out the previous five, and it was right to
+
+**"An empty scan is a finding about the scan, not about Georgia."** Five
+consecutive scans reported nothing new, each gated on T-164. **This one is not
+empty: three programmes scored, four candidates excluded with stated reasons,
+and the gate itself is now answerable.**
+
+**The gate came down from an unexpected direction.** T-164 — "No location on
+record", **Critical and 46 days past due** — has blocked every local candidate
+since November and gates **T-191, a 2% $25,000 local loan whose eligibility
+turns on the county.** **The answer was in the mailbox**, in a vendor order
+confirmation this morning's intake had already read for a different reason.
+
+**The scan separates what it read from what it inferred, because the prompt
+demands it:** source data is a city, state and ZIP from the receipt; **the
+county is a derivation by this run and is labelled one.** **The street address
+is withheld** and went onto the counterparty list this morning.
+
+**It does not close T-164.** A county derived from a ZIP code on a parts receipt
+is evidence, not a confirmed business fact, and T-191's lender will ask the
+owner rather than this record.
+
+### A-41, raised rather than decided
+
+**A street address is a category this record has never published.** A-13 made
+the repository public and accepted revenue figures and system identifiers; **it
+covers what was exposed on 2026-10-08, not whatever is added afterwards**, and
+the address in question is a rural road that is plausibly the owner's residence.
+**That is materially different from publishing a storefront.**
+
+**So the A-19 pattern was followed exactly**: publish the finding, withhold the
+particular, raise the packet. A-41 offers four granularities and **recommends
+county only — then argues against its own recommendation**, because Rural Zone
+eligibility is published by city, so under the recommended option that programme
+stays unverifiable and its score cannot improve. **The owner should know the
+recommended option is the one that leaves work undone.**
+
+### Scoring, and what the exclusions cost
+
+**Georgia Small Business Credit Guaranty — 50/100, Limited.** A 50% guaranty to
+the lender, not a grant. **The award cap conflicts across three sources** — a
+DCA flyer at $1,000,000/$500,000, a state resource at $400,000/$200,000, a
+February 2026 legislative briefing at "up to $400,000". **The range is kept and
+no midpoint was taken**, because a midpoint would be a figure with no source.
+T-434.
+
+**Georgia DCA Rural Zone — 42/100, Limited.** Credits are real and large —
+$2,000 per new FTE, 25% of purchase price to $125,000, 30% of rehabilitation to
+$150,000 — **behind two hard gates**: the designated-city list reachable from
+here is **dated 2023 and truncated alphabetically before the letter J**, so
+DD84's city is **unverified rather than excluded** (T-433); and the credits
+require **two new full-time-equivalent jobs** from a business with no employees
+on record.
+
+**Georgia Loan Participation Program — 35/100, Information Only.** **Ruled out
+on a floor, not on judgement**: eligible loans start at $100,000 and T-191
+records a $25,000 need. T-435.
+
+**The exclusions section is the part worth keeping.** A metro-Atlanta
+municipality's commercial grants carry a genuine window of 2027-01-11 to
+2027-02-01 — **and DD84 is sixty miles and one county away from being able to
+apply.** It is listed precisely because **it is the result that looks like a hit
+and is not.** Three aggregator listings were left unscored because the method
+forbids scoring an unverifiable listing: the funders are unnamed, the dates are
+marked projected, and the aggregators are documented as carrying stale ones. A
+loan guarantee sourced to a 2014 page was left unscored at twelve years stale.
+
+**The county's own economic development bodies publish no small-business
+programme that this search could find. They are a contact route, and listing a
+contact route as an opportunity would be inventing one.**
+
+### Why every source score is 7 or 8
+
+**Three official hosts remain refused at the network proxy** (T-400, A-27, now 7
+days pending). **Every score was derived from search results rather than
+programme pages**, and one unfetchable page would have resolved the SBCG caps,
+the Rural Zone city list **and** a contradiction inside DCA's own stacking rule,
+where one line says the credits layer and another says the programme cannot be
+combined with any other state tax credit. **The sources are authoritative; this
+session's access to them is not**, and the brief says so rather than scoring
+reliability as though the pages had been read.
+
+**A-27 is worth more to this routine than any opportunity ranked in it**, and
+the brief says that too.
+
+### Process
+
+**Nothing scored 55 or above, so the method required no due-diligence tasks and
+none was invented to fill the gap.** The four rows added are findings about
+sources and eligibility, not diligence on an opportunity cleared for it.
+
+**Past due fell to 90.65% and the count has now not moved for three consecutive
+runs — 349, 349, 349 — while the percentage fell twice.** Twelve rows were added
+and dated forward today and nothing was finished. **The denominator grew; that
+is the whole of the movement**, and it is recorded for the eleventh time.
+
+**The honest summary of the day is that nothing cleared Worth Investigating**,
+and that is a result rather than a failure to look: the statewide instruments
+are credit enhancements for a business whose credit position is unread, and the
+one high-value credit programme needs two employees DD84 does not have. **The
+highest-value action available is not an application — it is answering a
+46-day-old question about where the business is.**
+
+**The leak gate fired seven times and all seven were pattern defects, not
+leaks.** Three classes were narrowed and the brief was not touched.
+
+**One class matched the word "confirmation" followed by any long word**, so
+"order confirmation carrying a complete billing block" tripped it. The class
+existed to catch confirmation _codes_; **it had no requirement that the thing
+after the word look like one.** It now requires a digit in the token, which
+every real code in this record carries and prose does not.
+
+**Two classes fired on the source URLs the routine is required to cite** —
+government and municipal pages whose slugs are long because they are
+descriptive. **The distinction the gate was missing is entropy, not length**: a
+descriptive slug is short words joined by hyphens or underscores; a tracking
+token is one long unbroken run. One class now requires a 24-character unbroken
+alphanumeric run, and the other stops treating underscores as part of a run.
+
+**This is the 2026-12-21 lesson applying a second time**, and the reasoning
+recorded then is why the brief kept its citations: **a control that fires on
+every source URL, in a routine whose prompt says to cite the source URL for
+each, gets overridden by habit within two runs.** Narrowing it is the cheaper
+correction.
+
+**Regression-tested both ways before the gate was trusted again: 17 cases, 7
+that must flag and 10 that must not, all passing, 23 classes unchanged in
+count.** The must-flag set uses synthetic values of the right shape, never a
+real withheld one.
+
+**The finish time was read from the clock and substituted.** This entry was
+written with an explicit placeholder token rather than a plausible-looking time,
+**after this morning's brief was drafted with an invented time three minutes
+ahead of the clock** — a token cannot be mistaken for a reading.
+
+---
+
+## Next entry: OL-0180

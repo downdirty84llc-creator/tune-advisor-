@@ -4232,3 +4232,88 @@ failure of this packet whichever way the agent then performs.**
 **Response:** _awaiting owner_
 
 **Actual result:** _not executed_
+
+---
+
+## A-41 — DD84's operating location is now determinable from the mailbox. May it enter this public record, and at what granularity?
+
+**Raised** 2026-12-28 by `/dd84-opportunity-scan` · **Class G** · **Pending** ·
+Links: T-164, T-191, A-13, A-19, T-400
+
+**Decision requested** — Whether DD84's operating location may be written into
+this repository, and if so whether at **county**, **city** or **full street**
+granularity. **The county is used in the 2026-12-28 scan; the street address is
+withheld pending this answer.**
+
+**Business objective** — To unblock **T-164**, Critical and 46 days past due,
+which has gated every local candidate across six consecutive opportunity scans
+and gates **T-191: a 2% $25,000 local loan whose eligibility turns on the
+county.** No ranked programme in this scan outvalues that loan.
+
+**Source and context** — The 2026-12-28 inbox intake read a vendor order
+confirmation carrying a complete billing block: business name, a street address,
+city, state, ZIP and a telephone number. **The address was added to the
+counterparty withhold list the same hour and appears in no committed file.** The
+county was then **derived** from the city and ZIP by this run, and is labelled a
+derivation rather than a reading in the scan.
+
+**This is the A-19 pattern, not a new one.** On 2026-10-29 an intake met a bank
+balance, recognised that A-13 did not reach it, **published the finding without
+the figure and raised a packet.** This is the same shape: the finding is
+published, the sensitive particular is withheld, and the owner decides.
+
+**Why it is a packet and not a judgement call** — **A-13 made this repository
+public and accepted DD84's revenue figures and system identifiers. It covers
+what was exposed on 2026-10-08, not whatever is added later**, and CLAUDE.md
+states that a new category of sensitive material needs its own decision. **A
+street address is a category this record has never published.** The address in
+question is a rural road and **is plausibly the owner's residence**, which is
+materially different from publishing a storefront.
+
+**Recommended plan** — **Option B: county only.**
+
+| Option              | What enters the record       | Assessment                                                                                                                                                                                |
+| ------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **A**               | Nothing; T-164 stays blocked | **Rejected.** It has cost six scans and holds a $25,000 facility at 2%                                                                                                                    |
+| **B — recommended** | **County only**              | Grant and loan eligibility turns on county or city; **county is the smallest unit that unblocks the work.** A Georgia county holds tens of thousands of people                            |
+| **C**               | County and city              | **City is the unit Rural Zone designation uses**, so this unblocks more — but the city is small and, with a home-based business, narrows a residence considerably                         |
+| **D**               | Full street address          | **Rejected.** It is already in the withhold list, it unblocks nothing that C does not, and a registered LLC's address is already public at the Secretary of State for anyone who needs it |
+
+**Note against the recommendation:** **Option B may not be enough.** Rural Zone
+eligibility is published by city, so under B that programme stays unverifiable
+and its 42/100 score cannot improve. **If the owner wants Rural Zone settled,
+the answer is C.**
+
+**Alternatives considered** — Leaving the location in the mailbox and quoting it
+nowhere, with each scan re-deriving it privately. **Rejected**: six scans have
+now reported the same block, which is a cost paid repeatedly for a question
+never asked.
+
+**Cost and cash impact** — **None.** No spend either way. **The upside is
+T-191's $25,000 at 2%**, whose terms this record has not verified and which is
+not treated as secured.
+
+**Risks and safeguards** — **The risk of publishing is permanent**: this
+repository is public and world-readable, and a removal from a file does not
+remove it from history. **The risk of not publishing is recurring**: a Critical
+row stays blocked and a financing route stays shut. **Safeguard either way:**
+the street address stays on the counterparty withhold list, which fails the
+pre-commit pass if it ever appears in an added line.
+
+**Systems affected** — `docs/ops/TASK-REGISTER.md` (T-164, T-191),
+`docs/agents/ventures.md` (which today carries no location), and every future
+opportunity scan.
+
+**Customer and public impact** — **Public, by definition.** No customer impact.
+**No customer identity is involved**; the address is the business's own.
+
+**Success test** — T-164 moves off Critical with the owner's own confirmation of
+the operating location at the approved granularity; the next scan scores at
+least one local programme without reporting a location block; **and the
+counterparty pass still fails on the street address.**
+
+**APPROVE / APPROVE WITH CHANGES / DEFER / REJECT**
+
+**Response:** _awaiting owner_
+
+**Actual result:** _not executed_
