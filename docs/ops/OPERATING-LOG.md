@@ -21416,4 +21416,99 @@ profile identifiers, and a payment handle.
 
 ---
 
-## Next entry: OL-0178
+## OL-0178 — 2026-12-28 daily command brief
+
+**Run:** 2026-12-28, fired 10:50:34Z, started 10:50:51Z, finished
+2026-12-28T10:52:45Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-daily-brief`. **Class A. Nothing was sent, published,
+charged or changed.** **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `12219a9`, clean, no `src/`. **164
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-28-daily-brief.md`.
+
+**Third run of the day**, after the delayed cash review (10:24Z) and the inbox
+intake (10:39Z). **Their finding is referenced once and not re-reported as new**
+— a daily brief that restated the morning's discovery would inflate a board that
+already has 381 open rows.
+
+### What the live systems said
+
+**Calendar: zero events, 2026-12-28 through 2027-01-05.** The page came back
+well short of its limit, **so this is evidence of absence and is recorded as
+such** (T-254), not as a truncated read. **Eight days clear, New Year's Day
+included.**
+
+**That sharpens T-421 rather than settling it.** The public listing advertises
+9:00–5:30 and the platform has asked about New Year's Day. **The calendar says
+nobody is expected; the listing says the shop is open.** Nothing in the record
+reconciles them, and the public one is what a customer sees.
+
+**Shopify: `ordersCount` EXACT = 1 — a twelfth consecutive identical reading.
+`productsCount` EXACT = 108 — a fourth consecutive hold.**
+
+### The day's money, and a net that needed bounding
+
+**Three movements on 12-27, the busiest money day in this record since
+October:** **$300.00 in** (a tune, memo naming **$150.00 still owed**), **$99.98
+out** (2 credits at **$49.99 each**), **$10.89 out** (a software licence, 11th
+of 59 cycles).
+
+**They net to +$189.13 and the brief says exactly what that figure covers.** All
+three were read directly, so a total across them is legitimate — **but it is
+bounded in the same sentence as "these three movements only", explicitly not a
+cash position, and explicitly not spanning the four payment systems with no
+connector.** The routine's prohibition is on a total that spans a system which
+could not be read; **this one spans only systems that were.** Stating the bound
+matters more than the arithmetic: an unbounded "+$189.13" would read as a day's
+cash movement, which it is not.
+
+**The line the brief closes §2 with is the whole of T-425 compressed:** the
+storefront has not moved in 66 days and the business was paid yesterday.
+
+### Past due fell again, and again nothing was finished
+
+**91.60%, down from 93.32% at 10:24Z this morning. The past-due count did not
+move at all — 349 before, 349 after.** Eight rows were added and dated forward.
+**Recorded for the tenth time, because the direction reads as progress and is
+not** (T-44).
+
+### On not re-reporting owner work as agent work
+
+The routine's prompt asks for this explicitly and the brief answers it with ages
+rather than adjectives: **254 rows Awaiting Owner, the oldest 80 days past due;
+75 Critical and open, the oldest 130 days.** Five packets are named with what
+each stands on and how long it has waited — **6 to 80 days** — and the brief
+states plainly that none is agent work.
+
+**A-40 is deliberately absent from that list and the reason is given.** It
+expired into an outcome: the agent went live 2026-12-21 at its scheduled minute
+while the packet was still pending. **It stays Pending with no live subject —
+not answered, which would be false, and not closed, which would hide that an
+approval ran out of time.**
+
+### The one judgement in the brief
+
+**A second, smaller decision was surfaced alongside A-37**: whether an
+acknowledgement of the $300.00 may go out **without** naming what the remaining
+$150.00 covers. **This is not a workaround for A-21 and is not framed as one.**
+It separates two things the morning's intake had bundled: **acknowledging
+receipt needs no price; stating what the final tune includes does.** If the
+answer is yes, a draft can be prepared within the hour under Class A; if no, the
+silence continues and that is on the record as a choice rather than an
+oversight.
+
+**No task rows were added or changed by this run.** Every finding mapped to a
+row that already exists — T-421, T-425, T-430, T-395, T-402, T-404, T-411,
+T-393, T-412 — and **a daily brief that minted duplicates would be making the
+register worse, not more complete.**
+
+**The finish time was read from the clock and substituted — after being written
+as a placeholder first, which is the error T-116 exists to prevent.** This entry
+was drafted with an invented finish time in it, three minutes ahead of the
+clock, and the substitution caught it. **A placeholder is a fabricated figure
+until it is replaced**, and the window in which it was one is recorded rather
+than tidied away.
+
+---
+
+## Next entry: OL-0179
