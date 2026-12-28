@@ -21138,4 +21138,124 @@ the owner already wrote it on 12-21, and it could not be delivered.**
 
 ---
 
-## Next entry: OL-0176
+## OL-0176 — 2026-12-28 weekly revenue and cash review
+
+**Run:** fired **2026-12-25T11:10:54Z**, written **2026-12-28**, started
+10:20:16Z, finished 2026-12-28T10:24:14Z. Both run timestamps read from the
+clock (T-116). **Routine:** `/dd84-cash-review`. **Class A. No money was moved**
+— nothing charged, refunded, transferred, subscribed or accepted; payment
+systems read only. **Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6`
+= `ecdd399`, clean, no `src/`. **162 tracked files against the prompt's 28.**
+**Output:** `docs/ops/briefs/2026-12-28-cash-review.md`. Week covered: **12-19
+to 12-28 — ten days, not seven.**
+
+### The 71-hour gap, and the brief that will never exist
+
+**This run fired on 12-25 and was cut off before it wrote anything.** The
+session was interrupted for **71 hours**, from 2026-12-25T11:11Z to
+2026-12-28T10:20Z. Two runs were in flight and **both produced nothing at the
+time**:
+
+| Routine             | Fired                | Outcome                                 |
+| ------------------- | -------------------- | --------------------------------------- |
+| Daily command brief | 2026-12-25T10:50:51Z | **No output, and none will be written** |
+| This cash review    | 2026-12-25T11:10:54Z | **Completed today, dated today**        |
+
+**The brief is dated 2026-12-28 and was not backdated to 12-25.** The whole
+reason to write it at all is that a weekly review's content spans a window,
+which survives a delay; **a daily brief is a snapshot of one morning, and that
+morning cannot be reconstructed from connectors read three days later.** Writing
+a file named `2026-12-25-daily-brief.md` today would be a fabricated record of a
+day nobody observed — **exactly the thing CLAUDE.md names as disqualifying.**
+**`docs/ops/briefs/` will show no daily brief for 2026-12-25, and the gap is the
+honest entry.**
+
+**Checked before writing:** `ls docs/ops/briefs/` confirmed that neither
+`2026-12-25-daily-brief.md` nor `2026-12-25-cash-review.md` exists, so nothing
+was overwritten and nothing was duplicated.
+
+### What was read
+
+**Shopify, live this run:** `ordersCount` **EXACT = 1** — order #1001,
+2026-10-23, $550.00, `PAID`, `FULFILLED`. **No order in 66 days.**
+`productsCount` **EXACT = 108**, unchanged since 12-22 — **a third consecutive
+hold, which confirms the 12-23 brief's correction of the implied growth slope.**
+
+**Not reachable, and reported as such rather than estimated:** Stripe (no MCP
+server), PayPal (authorisation required), Shopify Balance (the token lacks
+`read_shopify_payments`, T-346), and any bank or card system (no connector
+exists).
+
+**Re-verification under the 30-day rule was attempted on all six registry
+figures and succeeded on one** — the Shopify order count. The all-time revenue
+baseline is **147 days old** and the payments-since figures **59 days old**;
+both are quoted at their verification dates and not as current fact. **This is
+the same result as 12-18: one of six, and the other five rest on systems this
+session cannot reach.**
+
+### What the week held
+
+**Revenue closed: $0.00.** No invoice raised, no quote issued.
+
+**Three costs went out** against it: the **$78.00** store platform and apps bill
+on 12-21, charged from PayPal; a **tuning-credit purchase** on 12-21; and a
+parts order that completed after the business card was declined.
+
+**The cost side acquired a figure this week and the revenue side did not.** Six
+calibration revisions have now been delivered to one vehicle with **no price
+recorded**, and as of 12-21 there is a **consumable cost sitting behind them.**
+Margin stays **not computable** — but the reason moved from "no cost recorded"
+to "a cost exists and has not been read."
+
+**That distinction is the run's one new task.** T-424: **the tuning-credit total
+is "not read", not "withheld under A-19".** A-19 withholds figures this record
+has looked at and declined to publish; **this one it never opened.** Saying
+"withheld" would overstate what the run knows, and **CLAUDE.md is explicit that
+"not available" would be a lie where the figure was available** — the same
+distinction, pointed the other way. **It needs one message body and belongs in
+the next intake, not in an estimate here.**
+
+### What the review concluded
+
+**Receivables ageing is still empty, and still a defect rather than a clean
+result.** **$1,049.00 is priced and never invoiced** — $699.00 on T-185 and
+$350.00 on T-64 (T-221). **The December work has no price to be invisible
+about**, and this week it gained both a cost and an onward offer while still
+having none: **a transmission-tuning upsell was made by telephone on 12-22 with
+no rung quoted** (T-411).
+
+**Largest overdue receivable: $350.00 on T-64** — still the largest the record
+can name, and still only because it is the largest with a number attached.
+
+**A-37's front door subscription ends today.** The 12-24 brief established there
+was no working day between then and the deadline; **there is now none left at
+all.** The packet has been pending throughout and the review puts it first.
+
+**T-385 held for a third time: the card is not the control.** On 12-21 a charge
+went through on PayPal with the business card off; on 12-24 two cards were
+refused seven seconds apart on one attempt. **Turning a card off does not stop a
+recurring charge**, which is the point A-39 turns on before 2027-01-04.
+
+### Process
+
+**Cash position is both withheld and unread, and the brief says both.** A-19
+withholds the figure; **no bank or card connector exists in this session, so
+there was no balance available to withhold.** The shape went in — card off since
+12-21, a second card locked, two declines on one attempt, a monthly statement
+whose figure was not read — **and no figure did.**
+
+**No total spans a system that could not be read.** The revenue section reports
+Shopify's live count and names the four systems it could not reach, rather than
+presenting one number as the week's revenue.
+
+**The leak gate and the counterparty pass both ran clean on the first
+submission, which has not happened in this stretch.** The gate's thread-ID guard
+widened on 12-25 held: the brief publishes no thread ID this week, so the change
+was not exercised, **but neither did any citation or identifier trip the classes
+that were loosened to let them through.**
+
+**The finish time was read from the clock and substituted.**
+
+---
+
+## Next entry: OL-0177

@@ -456,6 +456,7 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-421 | Business Profile publishes 9:00-5:30 and asks re New Year hours; nobody has confirmed them    | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-369**                    | 2026-12-28   |
 | T-422 | Fifth business-card decline, and a second card declined in the same minute, both locked       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-385**, T-405             | 2026-12-28   |
 | T-423 | A second Google Business Profile exists on the account; not identified by this run            | ops        | Normal       | In Verification          | Agent | **T-421**                    | 2026-12-29   |
+| T-424 | Tuning-credit purchase total never read; the cost side of December margin is unknown          | finance    | Normal       | Planned                  | Agent | **T-406**, T-393             | 2026-12-29   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
@@ -463,19 +464,18 @@ and **none existed in this register an hour earlier.**
 
 Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 54 In
 Verification · 4 In Progress · **17 Awaiting Approval** · **250 Awaiting Owner**
-· 7 Blocked · 39 Planned · 2 Backlog. **422 tasks.** Recounted mechanically with
+· 7 Blocked · 40 Planned · 2 Backlog. **423 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-25** (**T-420–T-423 added by the
-inbox intake, T-414 closed Done, and T-413 retitled to carry the refusal
-reason**). **250 of the 422 rows are Awaiting Owner**, **348 of the 373 open
-rows are past due**, and **seventy-three rows are Critical and open.** **No row
-falls due today, which is the first time in this stretch** — it is Christmas Day
-and nothing was dated to it. **Twenty-two approval packets pending**, counted
-from the board rather than carried forward; **the figure counts pending packets
-only (T-257).**
+and IDs checked for duplicates — last **2026-12-28** (**T-424 added by the cash
+review**). **250 of the 423 rows are Awaiting Owner**, **349 of the 374 open
+rows are past due**, and **seventy-three rows are Critical and open.**
+**Fourteen rows fall due today** — the Christmas-Day run found none, and this
+one finds the backlog that the holiday deferred. **Twenty-two approval packets
+pending**, counted from the board rather than carried forward; **the figure
+counts pending packets only (T-257).**
 
-**Past due: 90%, 90%, 92%, 93%, 94%, 93% across the last six runs, counts 317,
-317, 333, 340, 346, 348. 348 of 373 is 93.30%.** The arithmetic behind this
+**Past due: 90%, 92%, 93%, 94%, 93%, 93% across the last six runs, counts 317,
+333, 340, 346, 348, 349. 349 of 374 is 93.32%.** The arithmetic behind this
 figure was explained on nine consecutive runs and **is now a cross-reference
 rather than a paragraph**: it moves with when rows were dated, not with the
 work.
