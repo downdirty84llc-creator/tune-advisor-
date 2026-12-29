@@ -21778,4 +21778,105 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0181
+## OL-0181 — 2026-12-29 daily command brief
+
+**Run:** fired 2026-12-29T10:50:38Z, started 10:50:53Z, **interrupted by a
+worker restart**, resumed and finished 2026-12-29T13:29:14Z. All timestamps read
+from the clock (T-116). **Routine:** `/dd84-daily-brief`. **Class A. Nothing was
+sent, published, charged or changed.** **Checkout re-verified after the
+restart:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `038bc83`, clean, no
+`src/`. **167 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-29-daily-brief.md`. **Second run today.**
+
+### Written rather than abandoned, and the test is explicit
+
+**The restart cost 2h36m and the brief was written anyway, dated 2026-12-29.**
+**That is not inconsistent with refusing to write the 2026-12-25 daily brief** —
+it is the same test applied to a different case, and the brief states the test
+rather than leaving it implicit.
+
+**There the gap was 71 hours across three days, so no morning could be
+reconstructed and a file dated 12-25 would have been a fabricated record of an
+unobserved day. Here the run started and finished on the day it covers.** A late
+brief is late; a backdated one is false. **Nothing was backdated.**
+
+### The connector that had never failed
+
+**The storefront stopped answering.** It was called twice — once before the
+restart and once after — and both returned a request to sign in again. **Shopify
+has answered every run for months: twelve consecutive `ordersCount` readings of
+EXACT = 1.** This is the first failure.
+
+**Its section reads "not available this run" and carries no figure at all** —
+not even the twelve-times-confirmed `1`. **Unknown is not zero**, and a figure
+confirmed twelve times is still not a figure read today.
+
+**The coincidence was noted and deliberately not attributed.** The connector
+stopped the day after the store was scheduled to close. **But the closure notice
+says full access runs to 2027-01-20, so closure should not have revoked
+anything, and a worker restart is at least as likely a cause.** Nothing ties
+them, so the brief does not join them. T-443.
+
+**The cost is specific rather than cosmetic, and the brief says which check was
+lost:** T-439 turns on whether the supplier-imported products are still live —
+the thing that can break a customer's checkout for 22 more days — **and a
+`productsCount` reading is exactly what would have answered it.** The one
+reading that mattered most today is the one that is missing.
+
+### A status that is no longer accurate, and was not guessed
+
+**A-37's deadline passed yesterday undecided.** No vendor mail in this morning's
+window says whether the subscription lapsed or auto-renewed.
+
+**"Pending" is no longer the accurate state, and this run did not pick a
+replacement.** Marking it answered would be false; marking it closed would hide
+that a dated approval ran out of time. **T-444 records that the outcome is
+unrecorded and that only the owner can supply it** — the same treatment A-40
+received when it expired into an outcome on 12-21, and for the same reason.
+
+### What the board actually looks like
+
+**Five Critical rows fall inside 48 hours and four of them did not exist
+yesterday**: T-432 and T-441 today, T-436, T-437 and T-439 tomorrow. **Three of
+those are the wind-down's irreversible or recurring consequences** — a domain
+transfer window that cannot be reopened, two apps that keep charging until
+cancelled with their providers, and a storefront that can still take an order
+that fails.
+
+**Two live customers, neither priced, one unanswered for two days after
+paying.** Seven calibration obligations now carry no price. A-21 gates all of
+them.
+
+**Owner-blocked work is reported with ages, not adjectives: 261 Awaiting Owner,
+oldest 81 days past due; 80 Critical and open, oldest 131 days.** Six packets
+are named with what each stands on and how long it has waited — **1 to 82 days**
+— and none is presented as agent work.
+
+### Process
+
+**Two rows were added, where yesterday's brief added none.** Yesterday every
+finding mapped to an existing row and the brief said so; **today two did not.**
+The register's counts paragraph now states the test plainly: **whether a row
+already covers the finding, not whether the routine is the kind that usually
+adds rows.**
+
+**Past due fell to 92.64% while the count held at 365.** **Both directions of
+this figure have now been recorded, and they are indistinguishable in a single
+percentage**: three runs where the count held and the percentage fell (the
+denominator growing), one where the count jumped 349 to 365 (the numerator
+growing, as sixteen due-today rows crossed midnight), and this run, where the
+count held and two forward-dated rows moved the percentage again. **A falling
+percentage has meant progress on none of these occasions**, and the paragraph
+now says that rather than leaving it to be re-derived a twelfth time.
+
+**The brief closes by refusing the "quiet day" framing the prompt offers**, and
+names why: no appointments and no storefront reading, but five Critical rows
+inside 48 hours, two customers waiting, **and the single check that would have
+shown whether a customer can complete a purchase is the one that failed today.**
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0182
