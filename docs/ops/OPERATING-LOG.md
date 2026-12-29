@@ -21659,4 +21659,123 @@ ahead of the clock** — a token cannot be mistaken for a reading.
 
 ---
 
-## Next entry: OL-0180
+## OL-0180 — 2026-12-29 inbox and lead intake
+
+**Run:** 2026-12-29, fired 10:20:33Z, started 10:20:54Z, finished
+2026-12-29T10:23:39Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only. Nothing was sent,
+forwarded or replied to; no label applied, no mail state changed, no link
+followed, no attachment downloaded.** **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `ded47b7`, clean, no `src/`. **166
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-29-inbox-intake.md`. Window: 2026-12-28T10:25Z →
+2026-12-29T10:20Z.
+
+### The storefront is closing
+
+**Four coordinated changes were made to DD84's e-commerce stack between 13:49Z
+and 15:12Z yesterday**, with a sign-in verification code issued at 14:05:58Z,
+two minutes before the central one: print-on-demand Premium cancelled, **the
+Shopify store scheduled to close 2027-01-20**, the supplier-import app
+uninstalled, and the reviews app uninstalled.
+
+**Recorded as the owner's decision, not as an anomaly, and nothing in the brief
+proposes reversing it.** It was deliberate, sequenced and authenticated. **The
+brief reports only what the closure notice itself says happens next**, which is
+the line between respecting a decision and ignoring its consequences.
+
+**Three deadlines come from the notice's own text.** **Domain auto-renew is
+already off and domains bought through the storefront must be transferred before
+2027-01-20 or lost — 23 days, and the only irreversible item in the intake**
+(T-436). **Three apps are billed outside Shopify and closing the store does not
+stop them**; the notice names them and asks for cancellation with each provider.
+**One of the three has no cancellation anywhere in this record, and a second was
+uninstalled rather than cancelled** — the brief says plainly that those are
+different actions, because the notice is explicit about it (T-437). **A final
+invoice auto-charges on 2027-01-20** for usage fees, amount unknowable in
+advance (T-438).
+
+**And one consequence lands today rather than in January.** The store keeps full
+access until 2027-01-20, **so it is still taking orders**, and the uninstall
+notice says supplier-imported products remain live and should be deleted "to
+avoid customers experiencing errors at checkout." **For 23 days the storefront
+can accept an order that then fails.** T-439, Critical — **the only item in
+today's intake that can damage a customer relationship rather than just cost
+money**, and the brief ranks it on that basis.
+
+**What it settles:** T-394's $78/month ends 2027-01-20; T-407's catalogue-growth
+question is moot if the catalogue is closing; **the three dropship suppliers
+connected on 12-21 were reversed seven days later.**
+
+**What it does not settle, and is not asserted:** A-39's 2027-01-04 charge and
+the print-on-demand benefits expiring 2027-01-04 **fall on the same date and are
+plausibly the same subscription. Nothing in this record ties them**, so T-440
+records the coincidence as a coincidence.
+
+**The reframing matters more than any single task.** The storefront produced
+**one order in its lifetime** and is closing; **Zelle produced $2,970.00 in
+December alone.** **The rail being closed is the only one the cash review has
+ever counted** — which makes T-425 more urgent rather than less. T-442.
+
+### The T-425 correction was applied, and it is already paying
+
+**Deposits were searched directly this run rather than inferred from other
+mail.** **The result was zero, and a zero from a direct search is an answer
+rather than an absence of checking** — which is exactly the distinction that was
+missing on 12-28, when $0.00 was published for a window containing $300.00.
+
+### A live customer job, and the seventh unpriced obligation
+
+A calibration thread ran through yesterday evening with large attachments, an
+owner reply at 20:28Z, and **a further customer message at 02:11:55Z today.**
+**The vehicle is identifiable from the thread subject; engine, transmission and
+modifications are not, because no body was opened and no attachment was
+downloaded.** T-441.
+
+**"Last file" is the customer's wording and is recorded as such, not as a
+completion this record can assert.** **It is the seventh calibration obligation
+with no price attached.**
+
+**Sent mail was checked (T-341) and holds no reply to the customer who paid
+$300.00 on 12-27.** T-430 stands at two days.
+
+### Process
+
+**Only one page of search results was read, and the brief explains why that is
+enough rather than leaving it implied.** Results come newest-first and the page
+reaches back to 2026-12-28T00:39Z, **earlier than the window's 10:25Z start**,
+so the window is covered end to end. **This is the inverse of the T-254 case**:
+there a full page stopped inside the window; here it runs past the far edge.
+**Fifty threads, thirteen business-relevant.**
+
+**Four identifiers were added to the withhold list**: a customer's name and
+address, and the storefront's platform handle, which appears in the closure
+notice.
+
+**The counterparty pass then caught a vendor name this brief had withheld in six
+places and used in one.** The wind-down table named the print-on-demand provider
+outright while every other mention of it was generic. **The inconsistency, not
+the name, was the defect**: a withheld literal referred to generically six times
+and literally once is withheld nowhere. Generalised, and the pass ran clean on
+the second submission.
+
+**Past due rose to 93.11% and the count moved for the first time in four runs,
+349 to 365.** **This is the numerator growing, not the denominator** —
+yesterday's sixteen due-today rows crossed midnight unanswered, four of them
+Critical. **The three preceding runs, where the percentage fell while the count
+held at 349, meant the opposite thing**, and the register's counts paragraph now
+says so explicitly, because the two movements look identical in a single figure.
+
+**No draft was prepared.** Two messages are owed: the $300.00 acknowledgement,
+which still needs A-21 or a decision that receipt may be acknowledged without
+naming the remaining $150.00; and a cancellation with a dropshipping provider,
+which is **an outbound account action, Class F, not a draft** — and is the
+owner's to take, so the brief does not dress it as something a routine could
+prepare.
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0181

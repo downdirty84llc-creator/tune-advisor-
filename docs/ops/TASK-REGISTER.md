@@ -468,44 +468,51 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-433 | Rural Zone city list reachable here is 2023 and truncated before J; eligibility unverified    | ops        | Normal       | **Blocked**              | Agent | **T-400**, A-27              | 2026-12-30   |
 | T-434 | SBCG award cap conflicts across three sources ($400k/$1M); range kept, no midpoint taken      | finance    | Normal       | In Verification          | Agent | **T-400**                    | 2026-12-30   |
 | T-435 | Loan Participation floor is $100k; T-191 records $25k, so DD84 is below the minimum           | finance    | Normal       | In Verification          | Agent | **T-191**                    | 2026-12-30   |
+| T-436 | Shopify domain auto-renew OFF; transfer before 2027-01-20 or lose them; which ones unknown    | ops        | **Critical** | **Awaiting Owner**       | Owner | **T-418**, T-408             | 2026-12-30   |
+| T-437 | Three apps billed outside Shopify; uninstall is not cancellation; dropshipper not cancelled   | finance    | **Critical** | **Awaiting Owner**       | Owner | **T-394**, A-39              | 2026-12-30   |
+| T-438 | A final Shopify invoice auto-charges 2027-01-20; amount unknowable ahead of closure           | finance    | **High**     | **Awaiting Owner**       | Owner | **T-385**, T-394             | 2027-01-19   |
+| T-439 | Supplier products still live; checkout can error for 23 days while the store stays open       | ops        | **Critical** | **Awaiting Owner**       | Owner | **T-407**                    | 2026-12-30   |
+| T-440 | A-39 charge and print-on-demand expiry both fall 2027-01-04; not established as the same      | finance    | Normal       | In Verification          | Agent | **A-39**, T-437              | 2027-01-03   |
+| T-441 | A live G8 calibration job ran 12-28 into 12-29; no price in this record; seventh unpriced     | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-430              | 2026-12-29   |
+| T-442 | Store closes 2027-01-20: the only rail the cash review counts is the one being closed         | finance    | **High**     | **Awaiting Owner**       | Owner | **T-425**, T-394             | 2026-12-30   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 57 In
-Verification · 4 In Progress · **18 Awaiting Approval** · **254 Awaiting Owner**
-· 8 Blocked · 42 Planned · 2 Backlog. **434 tasks.** Recounted mechanically with
+Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 58 In
+Verification · 4 In Progress · **18 Awaiting Approval** · **260 Awaiting Owner**
+· 8 Blocked · 42 Planned · 2 Backlog. **441 tasks.** Recounted mechanically with
 `^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-28**, after four runs in one day
-(**T-424 from the cash review; T-425–T-431 from the intake; none from the daily
-brief, deliberately; T-432–T-435 from the opportunity scan; T-164 and T-424
-retitled**). **254 of the 434 rows are Awaiting Owner**, **349 of the 385 open
-rows are past due**, and **seventy-six rows are Critical and open.** **Sixteen
-rows fall due today.** **Twenty-three approval packets pending**, counted from
-the board rather than carried forward; **the figure counts pending packets only
-(T-257).**
+and IDs checked for duplicates — last **2026-12-29** (**T-436–T-442 added by the
+inbox intake, all seven arising from one storefront wind-down**). **260 of the
+441 rows are Awaiting Owner**, **365 of the 392 open rows are past due**, and
+**eighty rows are Critical and open.** **Eight rows fall due today.**
+**Twenty-three approval packets pending**, counted from the board rather than
+carried forward; **the figure counts pending packets only (T-257).**
 
-**Past due: 93%, 94%, 93%, 93%, 92%, 91% across the last six runs, counts 340,
-346, 348, 349, 349, 349. 349 of 385 is 90.65%.** The arithmetic behind this
-figure was explained on nine consecutive runs and **is now a cross-reference
-rather than a paragraph**: it moves with when rows were dated, not with the
-work. **The past-due count has not moved once across the last three runs — 349
-each time — while the percentage fell twice.** Twelve rows were added and dated
-forward today and **nothing was finished**; the denominator grew and that is the
-whole of the movement.
+**Past due: 94%, 93%, 93%, 92%, 91%, 93% across the last six runs, counts 346,
+348, 349, 349, 349, 365.** The arithmetic behind this figure was explained on
+nine consecutive runs and **is now a cross-reference rather than a paragraph**:
+it moves with when rows were dated, not with the work.
 
-**`Superseded` was written into T-422's status cell this morning and reverted
+**The count moved for the first time in four runs — 349 to 365 — and that is not
+new work going stale.** It is yesterday's sixteen due-today rows crossing
+midnight unanswered. **The three runs where the percentage fell while the count
+held at 349 were the denominator growing; this is the numerator growing**, and
+the two mean opposite things. **Four of the sixteen were Critical.**
+
+**`Superseded` was written into T-422's status cell on 2026-12-28 and reverted
 within the minute.** The register has ten status values and that is not one of
 them; adding an eleventh would have broken the closed-row test every count in
 this file depends on. **T-422 stays Awaiting Owner because its underlying
 question — what the cards are doing — is still the owner's; T-431 carries the
 correction to its wording instead.**
 
-**The daily brief added no rows on purpose** and said so: every finding it made
-mapped to a row that already existed. **A routine that mints a duplicate for
-each observation makes this register worse, not more complete**, and at 385 open
-rows that is the more expensive failure.
+**The daily brief of 2026-12-28 added no rows on purpose** and said so: every
+finding it made mapped to a row that already existed. **A routine that mints a
+duplicate for each observation makes this register worse, not more complete**,
+and at 392 open rows that is the more expensive failure.
 
 **T-413 was retitled because this record had the refusal reason wrong twice.**
 Two consecutive briefs said the marketplace refusal reason "is not stated
