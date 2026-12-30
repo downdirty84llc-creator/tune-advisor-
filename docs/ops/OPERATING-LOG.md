@@ -21983,4 +21983,77 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0183
+## OL-0183 — 2026-12-30 daily command brief
+
+**Run:** fired 2026-12-30T10:50:41Z, started 10:53Z, finished
+2026-12-30T10:54:35Z. Both read from the clock (T-116). **Routine:**
+`/dd84-daily-brief`. **Class A. Nothing sent, published, charged or changed.**
+**Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `4b589ed`, clean,
+no `src/`. **169 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-30-daily-brief.md`. **Second run today**, after an
+intake that survived two restarts.
+
+### No rows added, and that is the test being applied rather than a habit
+
+**Every finding mapped to a row that already exists** — T-421, T-430, T-436,
+T-437, T-439, T-441, T-443, T-444, T-402, T-404 — **so no row was minted.**
+
+**Two days ago this routine added none for the same reason; yesterday it added
+two because two findings genuinely had no row.** The register's counts paragraph
+now carries the test explicitly: **whether a row already covers the finding, not
+whether the routine is the kind that usually adds rows.** **At 396 open rows,
+duplicating is the more expensive failure.**
+
+### What the brief could not answer, and refused to assume
+
+**Two of the three Criticals falling due today — whether the checkout works and
+whether the supplier-imported products are still live — are questions one
+storefront call would settle.** The connector has not answered for two days.
+
+**The brief reports both as unknown rather than assuming either way**, and then
+states the practical position in one sentence: **DD84 may have a shop front that
+takes money and fails, and nobody can currently check.** **That is the honest
+shape of an unknown with a customer on the other side of it** — neither an
+assumption that it is broken nor a silence that implies it is fine.
+
+**The count of refusals was kept accurate.** Three refusals across two days,
+plus **one call closed unanswered by a restart, which is not a refusal and is
+counted as neither.**
+
+### Dates that have passed
+
+**A-37's deadline passed two days ago and its outcome is still unrecorded**
+(T-444). **A-39 charges in five days.** Both are cash leaving an account whose
+balance this record cannot read, and the brief pairs them on that basis rather
+than by subject.
+
+**T-421 is now one day from the date it is about.** The public listing
+advertises 9:00–5:30 and the calendar has been empty for three consecutive
+briefs; **the New Year's hours question has been deferred since 12-25.**
+
+### Process
+
+**Owner-blocked work is reported with ages, not adjectives: 263 Awaiting Owner,
+oldest 82 days past due; 80 Critical and open, oldest 132 days.** Six packets
+named with what each stands on and how long it has waited — **2 to 83 days** —
+and none presented as agent work.
+
+**Past due rose 365 to 373, a second consecutive rise.** **The numerator
+growing**, which is the only direction this figure has moved that meant
+anything.
+
+**The three wind-down Criticals have not moved since they were raised
+yesterday**, and the brief says that plainly rather than re-describing them as
+though they were new.
+
+**The brief again declines the prompt's "quiet day" framing**, and names the
+reason: three Criticals fell due untouched, a paying customer has waited three
+days, **and the one connector that would resolve two of those Criticals is the
+one that is down.**
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0184
