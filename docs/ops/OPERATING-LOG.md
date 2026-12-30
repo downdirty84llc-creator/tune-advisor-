@@ -21879,4 +21879,108 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0182
+## OL-0182 — 2026-12-30 inbox and lead intake
+
+**Run:** fired 2026-12-30T10:20:33Z, started 10:20:51Z, **interrupted by two
+worker restarts**, resumed from 10:50Z and finished 2026-12-30T10:53:10Z. All
+timestamps read from the clock (T-116). **Routine:** `/dd84-inbox-intake`.
+**Class A, drafting only. Nothing sent, forwarded or replied to; no label
+applied, no mail state changed, no link followed, no attachment downloaded.**
+**Checkout re-verified after the restarts:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `7fad0bd`, clean, no `src/`. **168
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-30-inbox-intake.md`. Window: 2026-12-29T10:20Z →
+2026-12-30T10:20Z.
+
+**Two restarts in one run, and the brief was written anyway, dated today.** Same
+test as 12-29: the run started and finished on the day it covers, so a late
+brief is late rather than false.
+
+### The live job is a job, and the owner's wording was not interpreted
+
+**The G8 exchange ran a second full day: a customer message at 02:11Z on 12-29,
+the owner sending a tune file at 23:07Z, and a customer reply at 03:13Z today.**
+
+**The owner's message reads "Here is the 8new tune file attached" and is
+reproduced exactly.** It may be a typo or it may number the revision. **The run
+does not decide which, and therefore does not state a revision count for this
+vehicle** — this record has been wrong before by inferring one, and a count
+nobody supplied is a fabricated figure.
+
+**No new row was minted. T-441 was retitled**, because it already said the job
+was unpriced and what changed — the owner now actively delivering against it —
+is real but small. **At 396 open rows, a second row saying the same thing with a
+newer date is the more expensive mistake**, and the register's counts paragraph
+now carries that test.
+
+### A cadence rather than a price
+
+**A fourth tuning-credit order was placed 12-29T19:54Z — the third consecutive
+day.** Four orders in nine days, **and exactly one total is known** ($99.98 on
+12-27, two credits at $49.99).
+
+**T-445 names the cadence as the finding.** T-424 was retitled on 12-28 when a
+unit price first appeared; **that now understates it, because buying the
+consumable three days running is the fact, not what one of the four cost.**
+**The unit price was deliberately not carried across**: quantities differ
+between orders, and a known unit price times an assumed quantity is an estimate
+wearing a figure's clothes.
+
+**Buying the consumable three days running is consistent with the live job above
+— and both sides of that sentence are unpriced to this record.**
+
+### A correction to a correction
+
+**T-431, written on 12-28, established that the card cycling was on a consumer
+card while the business card had simply been off since 12-21.** **That no longer
+holds.** On 12-29 the **business** card was turned on at 18:58:35Z and off at
+19:00:37Z — **two minutes.** T-446.
+
+**The off-notice again records one recurring payment scheduled against the card
+while it is off**, which is T-385's point for the fifth time.
+
+### The storefront, and a distinction worth keeping
+
+**Shopify has now refused three times across two days.** **A fourth call was
+closed unanswered by a restart before it ran** — **that is not a refusal, and
+the brief records it as neither.** Counting an unrun call as a refusal would
+inflate the evidence for T-443.
+
+**T-439 remains unverifiable: whether a customer can currently complete a
+checkout is still unknown**, and that is the cost of the connector being down
+rather than a general inconvenience.
+
+### The things that did not happen
+
+**Deposits were searched directly for the second consecutive run — the T-425
+discipline — and came back zero.**
+
+**No reply to the customer who paid $300.00 on 12-27.** Sent mail for the window
+holds only the G8 tune file. **Three days.** **It is the oldest unanswered thing
+on the board that a single sentence would fix**, and the brief says so.
+
+**Nothing in the window mentions A-37's outcome** (T-444), and **nothing shows a
+domain transfer started** (T-436, 21 days left).
+
+### Process
+
+**One page of results, reaching back to 2026-12-29T00:38Z — earlier than the
+window's 10:20Z start — so the window is covered end to end.** Fifty threads,
+eleven business-relevant.
+
+**Past due rose to 94.19% and the count rose 365 to 373.** **That is the
+numerator growing again**: due-today rows crossing midnight unanswered. The
+counts paragraph now states plainly that **a falling percentage has meant
+progress on none of the occasions it fell, and the rise is the only movement
+that has ever meant anything.**
+
+**No draft was prepared.** The $300.00 acknowledgement still needs A-21 or a
+decision that receipt may be acknowledged without naming the remaining $150.00 —
+**asked on 12-28 and 12-29, and asked again today.**
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0183
