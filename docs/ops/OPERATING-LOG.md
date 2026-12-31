@@ -22177,4 +22177,82 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0185
+## OL-0185 — 2026-12-31 daily command brief
+
+**Run:** 2026-12-31, fired 10:50:39Z, started 10:51:01Z, finished
+2026-12-31T10:51:58Z. Both read from the clock (T-116). **Routine:**
+`/dd84-daily-brief`. **Class A. Nothing sent, published, charged or changed.**
+**Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `6ee2880`, clean,
+no `src/`. **171 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-31-daily-brief.md`. **Second run today. Last brief
+of 2026.**
+
+### No rows added
+
+**Every finding mapped to an existing row** — T-421, T-430, T-432, T-436, T-437,
+T-439, T-441, T-443, T-447, T-450, T-444. **Nothing was minted.** The test
+stands as the register's counts paragraph states it: whether a row already
+covers the finding, not whether the routine usually adds rows. **At 402 open
+rows, duplicating is the more expensive failure.**
+
+### The observation the brief is actually for
+
+**A-21 began as "price the December work."** It now blocks **a reply to a
+customer who has paid, a reply to a second customer mid-job, and a reply to the
+first shop that ever said yes to a partnership.**
+
+**That is named as the most expensive single fact in the brief**, because it is
+not visible from any one row: T-430, T-441 and T-450 each read as separate
+items, and the thing they share only appears when the board is read as a whole.
+**One unmade pricing decision is holding three conversations shut.**
+
+### A window that closes tonight
+
+**T-421 has been open since 12-25 and is about tomorrow.** The public listing
+advertises 9:00–5:30, a platform asked what the New Year's Day hours are, and
+**the calendar has been empty for four consecutive briefs.**
+
+**The brief states what happens if it is not answered: it answers itself,
+badly** — whatever the listing says is what a customer will believe. **It is
+ranked first not by size but because it is the only item whose window closes
+today**, and the answer is one sentence.
+
+### Ten receipts reported as zero, deliberately
+
+**The ten Gumroad self-purchases are carried in the money section as $0.00 with
+the reason stated, rather than omitted.** **A reader who saw ten sale
+notifications and found no mention of them here would reasonably assume the run
+had missed them.** Reporting them as zero _and_ saying why is the only version
+that is both accurate and complete.
+
+**December closes with one readable revenue figure on one rail — $2,970.00 of
+Zelle receipts — and $0.00 from the storefront**, whose last order was
+2026-10-23 and which closes 2027-01-20. **The brief puts those two side by side
+without drawing a conclusion the owner has not drawn.**
+
+### Process
+
+**Six Critical rows are past due, five of them raised this week**, and the three
+wind-down Criticals have not moved in two days. The brief lists them with dates
+rather than describing them again.
+
+**Owner-blocked work reported with ages: 268 Awaiting Owner, oldest 83 days; 81
+Critical and open, oldest 133 days.** Six packets named with what each stands on
+and how long it has waited — **3 to 84 days** — none presented as agent work.
+
+**Past due rose to 95.27%, count 373 to 383 — a third consecutive rise.** The
+numerator growing.
+
+**The storefront failed for a fourth consecutive run.**
+
+**The brief declines the prompt's "quiet day" framing for the fourth time**, and
+names the reason rather than asserting busyness: six past-due Criticals, a
+paying customer at four days, a partner waiting on an answer that does not exist
+yet, and a checkout that has been unverifiable for four days.
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0186
