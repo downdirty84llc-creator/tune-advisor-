@@ -22056,4 +22056,125 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0184
+## OL-0184 — 2026-12-31 inbox and lead intake
+
+**Run:** 2026-12-31, fired 10:20:33Z, started 10:20:52Z, finished
+2026-12-31T10:23:50Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only. Nothing sent,
+forwarded or replied to; no label applied, no mail state changed, no link
+followed, no attachment downloaded.** **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `fefc456`, clean, no `src/`. **170
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2026-12-31-inbox-intake.md`. Window: 2026-12-30T10:20Z →
+2026-12-31T10:20Z.
+
+**The busiest window in this record since the storefront wind-down, and most of
+it is outbound work this record has never seen.** Twenty-four of fifty threads
+were business-relevant, by far the highest proportion recorded.
+
+### A product being sold that the registry does not know about
+
+**Nine cold partnership pitches went out between 16:27Z and 16:34Z on 12-30**,
+to tuning and diagnostics shops across the United States. **They pitch a product
+called "Who Tuned It?"**, described in the owner's own words as a way for
+drivers to find a tuner, request mobile or in-shop work, and book dyno time.
+
+**It appears nowhere in `ventures.md`, in any register row, or in any brief
+here.** `ventures.md` is the file this platform is told to read before making
+any claim about the business — **and a product actively pitched to nine
+businesses is not in it.** T-447, Critical.
+
+**The outreach is Class C and the owner is entitled to do it; it is recorded,
+not questioned.** **What is recorded as a gap is that the registry did not know
+the product existed**, which means every brief that described DD84's offering
+was describing an incomplete one. **That is a defect in this record, not in the
+owner's conduct**, and the brief says so in those terms.
+
+**A second undocumented storefront surfaced the same day.** Ten Gumroad receipts
+name **nine distinct digital products.** T-448.
+
+### Ten "sales" that are not revenue
+
+**Every one of those ten Gumroad receipts names the customer as the owner, at
+the owner's own address.**
+
+**They are self-purchases and are counted as no revenue at all.** **Reporting
+them as sales would be fabricating revenue**, which this record treats as
+disqualifying — and the temptation was real, because ten sale notifications in
+one day is exactly the shape of a good day. **The likely explanation is the
+owner testing his own checkout, and the brief declines to assert even that**,
+because nothing in the mail says so.
+
+**A related finding is sharper than the receipts.** A 12-30T17:21Z notice
+reports that **an MCP application changed the Gumroad account, editing receipt
+text on at least two products.** **An automated agent edited a live storefront's
+customer-facing text**, which is precisely the class of change this platform's
+own rules gate behind approval, and **no approval for it exists in this
+record.** T-451.
+
+### Two replies pointing opposite ways
+
+**A Metro Atlanta shop said yes within fourteen hours** — open to referrals for
+diagnostics, GM programming and tuning, setting its own pricing and schedule.
+**The first positive partnership reply in this record.** T-450. **It is recorded
+as a partnership, not a customer lead**, and the customer-lead count stays zero
+rather than being inflated by it.
+
+**Another shop rejected the approach and named the method.** Its reply is quoted
+exactly in the brief, because the wording is the finding: it calls the outreach
+"AI slop" and asks why the shop would pay to be listed. **A peer in the same
+industry read the message, concluded it was machine-written, and said so.**
+**That is a reputational signal about the method, not merely a declined pitch**,
+and it is recorded without softening. T-449.
+
+**One of the nine has not arrived** — a delivery delay with 67 hours of retries
+left. **Not yet a permanent failure**, unlike the 12-21 appeal, and the brief
+keeps that distinction.
+
+### What the brief refused to draft
+
+**Three messages are owed and none was drafted.** The $300.00 acknowledgement
+still needs A-21 — **asked four days running.** A reply to the Metro Atlanta
+shop cannot be written because **what DD84 would offer a referral partner is not
+in the registry, since the product being referred is not either.**
+
+**And on the hostile reply, the brief recommends sending nothing**: nothing in
+the record suggests a reply improves anything, and **a machine-written answer to
+"no AI slop" would confirm the complaint.**
+
+### The thing this run did not read
+
+**One page was read and it does not cover the window.** It reaches back only to
+2026-12-30T14:53Z against a window starting at 10:20Z, and a continuation token
+was returned. **Roughly four and a half hours of 12-30 morning was not read by
+this run, and the next run's window will not reach back into it.**
+
+**That is stated rather than glossed.** T-254's rule is that a full page has
+filled the page, not covered the window — **and this is the first time this
+record has had to apply it against itself and leave a bounded gap standing.**
+T-452.
+
+### Process
+
+**The sent folder for 12-30 holds ten messages: nine cold pitches and one tune
+file. None was to the customer who paid $300.00 on 12-27.** The brief states
+that as fact and not as accusation — **the capacity to send ten emails existed
+on the day the reply did not go out** — and leaves the judgement to the owner.
+
+**The storefront failed for a fourth consecutive run.**
+
+**T-448's title was rejected by the row-builder at 98 characters against a
+95-character column and nothing was written.** The guard exists because a
+silently truncated title is a corrupted row. **It fired, the title was
+shortened, the insert was re-run whole, and the register's counts paragraph
+records it** — a guard that works is worth as much in the log as one that fails.
+
+**Past due rose to 95.27% and the count rose 373 to 383 — a third consecutive
+rise.** The numerator growing again.
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0185

@@ -479,46 +479,52 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-444 | A-37 deadline passed 12-28 undecided; lapsed or renewed is unrecorded, not guessed            | finance    | **High**     | **Awaiting Owner**       | Owner | **A-37**, T-395              | 2026-12-30   |
 | T-445 | Four credit orders in nine days, one total known; cadence is the finding, not the price       | finance    | **High**     | **Awaiting Owner**       | Owner | **T-424**, T-441             | 2026-12-31   |
 | T-446 | Business card cycled on and off in 2 minutes on 12-29; T-431 distinction no longer holds      | finance    | **High**     | **Awaiting Owner**       | Owner | **T-431**, T-385             | 2026-12-31   |
+| T-447 | "Who Tuned It?" pitched to nine shops on 12-30 and absent from the venture registry           | ops        | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-448              | 2027-01-02   |
+| T-448 | Gumroad storefront of nine products absent from registry; 12-30 receipts are self-buys        | ops        | **High**     | **Awaiting Owner**       | Owner | **T-447**                    | 2027-01-02   |
+| T-449 | A peer rejected the 12-30 outreach as AI-written; one of nine also undelivered so far         | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-447**                    | 2027-01-02   |
+| T-450 | Metro Atlanta shop open to referrals, sets own pricing; first positive partnership reply      | sales      | **High**     | **Awaiting Owner**       | Owner | **T-447**, A-21              | 2027-01-02   |
+| T-451 | An MCP application edited live Gumroad receipt text on 12-30; no approval in this record      | ops        | **High**     | **Awaiting Owner**       | Owner | **T-448**                    | 2027-01-02   |
+| T-452 | Intake page stopped 4.5h inside the window on 12-30; that span was not read by any run        | ops        | Normal       | **Blocked**              | Agent | **T-254**, T-44              | 2027-01-02   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
 Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 58 In
-Verification · 4 In Progress · **18 Awaiting Approval** · **263 Awaiting Owner**
-· 9 Blocked · 42 Planned · 2 Backlog. **445 tasks.** Recounted mechanically with
-`^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
-and IDs checked for duplicates — last **2026-12-30** (**T-445–T-446 added by the
-inbox intake, and T-441 retitled rather than duplicated**). **263 of the 445
-rows are Awaiting Owner**, **373 of the 396 open rows are past due**, and
-**eighty rows are Critical and open.** **Ten rows fall due today.**
+Verification · 4 In Progress · **18 Awaiting Approval** · **268 Awaiting Owner**
+· 10 Blocked · 42 Planned · 2 Backlog. **451 tasks.** Recounted mechanically
+with `^\| T-\d+\s*\|`, every bucket printed and the total checked against their
+sum, and IDs checked for duplicates — last **2026-12-31** (**T-447–T-452 added
+by the inbox intake, six rows from one day's outbound work**). **268 of the 451
+rows are Awaiting Owner**, **383 of the 402 open rows are past due**, and
+**eighty-one rows are Critical and open.** **Two rows fall due today.**
 **Twenty-three approval packets pending**, counted from the board rather than
 carried forward; **the figure counts pending packets only (T-257).**
 
-**Past due: 93%, 92%, 91%, 93%, 93%, 94% across the last six runs, counts 349,
-349, 349, 365, 365, 373.** The arithmetic behind this figure was explained on
+**Past due: 92%, 91%, 93%, 93%, 94%, 95% across the last six runs, counts 349,
+349, 365, 365, 373, 383.** The arithmetic behind this figure was explained on
 nine consecutive runs and **is now a cross-reference rather than a paragraph**:
 it moves with when rows were dated, not with the work.
 
-**Both directions of this figure are now on the record and they are
-indistinguishable in a single percentage.** Three runs held at 349 while the
-percentage fell — **the denominator growing.** Two jumps since, 349 to 365 and
-365 to 373, were **the numerator growing**, as due-today rows crossed midnight
-unanswered. **A falling percentage has meant progress on none of these
-occasions**, and the rise is the only movement that has ever meant anything.
+**Both directions are on the record and they are indistinguishable in a single
+percentage.** Three runs held at 349 while the percentage fell — **the
+denominator growing.** Three rises since, 349→365→373→383, were **the numerator
+growing**, as due-today rows crossed midnight unanswered. **A falling percentage
+has meant progress on none of the occasions it fell**, and the rise is the only
+movement that has ever meant anything. **It has now risen three runs running.**
 
-**The intake added two rows where a third was tempting.** The G8 job had changed
-— the owner began actively delivering against it — but **T-441 already said the
-job was unpriced, so it was retitled rather than duplicated.** The test is
-whether a row already covers the finding. **At 396 open rows, a second row
-saying the same thing with a newer date is the more expensive mistake.**
+**T-448's title was rejected by the row-builder at 98 characters against a
+95-character column, and nothing was written.** The assertion that catches this
+exists because a silently truncated title is a corrupted row; **it fired, the
+title was shortened, and the insert was re-run whole.** Recorded because a guard
+that works is worth as much in the log as one that fails.
 
 **`Superseded` was written into T-422's status cell on 2026-12-28 and reverted
 within the minute.** The register has ten status values and that is not one of
 them; adding an eleventh would have broken the closed-row test every count in
 this file depends on. **T-422 stays Awaiting Owner because its underlying
 question — what the cards are doing — is still the owner's; T-431 carries the
-correction to its wording, and T-446 now corrects T-431 in turn.**
+correction to its wording, and T-446 corrects T-431 in turn.**
 
 **T-413 was retitled because this record had the refusal reason wrong twice.**
 Two consecutive briefs said the marketplace refusal reason "is not stated
