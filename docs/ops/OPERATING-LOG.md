@@ -22467,4 +22467,114 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0188
+## OL-0188 — 2027-01-01 weekly revenue and cash review
+
+**Run:** 2027-01-01, fired 11:10:48Z, started 11:11:18Z, finished
+2027-01-01T11:13:13Z. Both read from the clock (T-116). **Routine:**
+`/dd84-cash-review`. **Class A. No money was moved** — nothing charged,
+refunded, transferred, subscribed or accepted; payment systems read only.
+**Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `b269d3b`, clean,
+no `src/`. **174 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2027-01-01-cash-review.md`. Period: **2026-12-29 to 2027-01-01
+— four days**, because the previous review ran to 12-28. **Third run today.**
+
+**All four standing owner decisions observed**: the ten invoices stay closed as
+a line of enquiry; the front door is the Manus site and Shopify is a checkout
+behind it; DD84 and the Ledger are reported separately and never combined; and
+figures over 30 days old are re-verified or reported as unverifiable.
+
+### The routine's own prompt is stale, and the registry is right
+
+**The prompt quotes the August baseline including "last payment 2025-09-12, 0
+Shopify orders."** **`ventures.md` carries both struck through** — last payment
+corrected to **2026-10-22** on 2026-10-23, and Shopify orders corrected from **0
+to 1** on 2026-10-29.
+
+**Recorded rather than quietly worked around.** A routine whose prompt quotes a
+baseline its own registry has corrected **will keep re-importing the error every
+time someone reads the prompt instead of the file.** T-456 — **and it is an
+owner item, because the prompt lives in a Routine that no tool in this session
+can edit.**
+
+**The $3,507.86 and the three-customer count are not corrected, only 151 days
+old**, and the review keeps that distinction: stale is not the same as wrong.
+
+### Revenue, and four zeroes that are a finding
+
+**$0.00 closed across four days.** **Deposits were searched directly on each of
+12-29, 12-30, 12-31 and 01-01 — four separate queries, four zeroes.** **That is
+a finding rather than an absence of checking**, which is exactly the distinction
+T-425 was opened to force.
+
+**The $300.00 of 2026-12-27 was not double-counted.** It belongs to the previous
+period and was added there by correction.
+
+### Re-verification fell to zero of six
+
+**The 12-18 and 12-28 reviews each re-verified one registry figure of six. This
+one re-verified none** — Shopify has refused **five consecutive times across
+three days**, so even the order count is quoted at its October date.
+
+**The review states that as a degradation rather than a presentational choice**,
+and carries **no figure at all** for the storefront, not even the
+twelve-times-confirmed `1`.
+
+### T-425's lesson arriving from the other side
+
+**Nine digital products are on sale through a storefront absent from
+`ventures.md` and from every prior cash review.** No revenue from it is counted,
+**because none has been observed**: the ten receipts of 12-30 all name the owner
+as the customer.
+
+**Gross self-purchased: $73.93 across nine products.** **The review files it as
+neither revenue nor a $73.93 expense.** Money left one account and most of it
+returned to another of the same owner; **the real net effect is the platform's
+fee on $73.93, and that fee has not been read.** **Reporting $73.93 as a cost or
+as a sale would be the same error in opposite directions.** T-457.
+
+**The framing is the point and is stated in the brief**: T-425 was a revenue
+line **too narrow**, counting only the storefront while money arrived by Zelle.
+**This is the risk of one too wide**, counting receipts that look like sales and
+are not. **Both are failures to ask where the money actually came from.**
+
+### Margin, whose reason has changed shape three times
+
+**12-18: the cost side was absent. 12-28: a cost existed and had not been read.
+Today: a unit price exists for one of four purchases — and the work those
+credits were spent on has no price at all.**
+
+**So margin on priced work cannot be computed because there is no priced work**,
+which is a different sentence from the two before it and is written as such.
+
+**The unit price was deliberately not multiplied across the three unread
+orders.** Quantities differ; **a known unit price times an assumed quantity is
+an estimate wearing a figure's clothes.**
+
+### Process
+
+**Eight corrective actions, six of them the owner's**, each naming the task and
+the deadline rather than the concern.
+
+**Upcoming spend is ordered by date, not by size**: A-39 charges in 3 days, the
+domain window closes in 19, the storefront closes and auto-charges a final
+invoice the same day, and **two apps bill outside Shopify that closing the store
+does not stop.**
+
+**Past due held at 385 while the percentage fell to 95.06%** — two rows added
+and dated forward. **The fifth occasion the percentage has fallen, and it has
+meant progress on none of them.**
+
+**Cash position: withheld under A-19 and unread in fact** — the shape recorded,
+no figure, and **two card statements whose figures were not read.**
+
+**The period in one line, as the review closes it: nothing came in across four
+days, one cost went out unread, $73.93 went round in a circle, and the one
+figure this review could previously re-verify is now behind a connector that has
+refused five times.**
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0189
