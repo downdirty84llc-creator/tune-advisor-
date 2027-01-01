@@ -22255,4 +22255,123 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0186
+## OL-0186 — 2027-01-01 inbox and lead intake
+
+**Run:** 2027-01-01, fired 10:20:44Z, started 10:21:09Z, finished
+2027-01-01T10:23:45Z. Both run timestamps read from the clock (T-116).
+**Routine:** `/dd84-inbox-intake`. **Class A, drafting only. Nothing sent,
+forwarded or replied to; no label applied, no mail state changed, no link
+followed, no attachment downloaded.** **Checkout:** `HEAD` =
+`origin/claude/claude-md-docs-cqvhy6` = `3f04683`, clean, no `src/`. **172
+tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2027-01-01-inbox-intake.md`. Window: 2026-12-31T10:20Z →
+2027-01-01T10:20Z. **First intake of 2027.**
+
+### The first front-door lead in this record
+
+**A contact-form submission arrived 2027-01-01T01:07:18Z** through
+`downdirty84llc.com`, the domain the owner designated the front door on
+2026-08-13. **It asks about training — the form's own wording is "Training
+inquiry / developing tuner"** — and is marked "Submitted for human review; no
+automatic acceptance."
+
+**The catalogue conflict was flagged and not resolved**, as the routine
+requires. **`ventures.md` lists calibration, diagnostics, PCM services, digital
+tools and merchandise. Teaching someone to tune is none of them.** Whether DD84
+offers training, at what price and to whom **is not in the record**, so no reply
+could be drafted. T-453.
+
+**Name, contact and every identifying particular withheld.** The enquiry carries
+no vehicle, engine, transmission or modification because it is not about a
+vehicle, and **the spec's fields are recorded as absent rather than filled in
+with guesses.**
+
+### Evidence about A-37, kept as evidence
+
+**The mail proves the site's form was still delivering on 2027-01-01, four days
+after A-37's subscription deadline passed.**
+
+**It does not prove the subscription renewed.** A contact form can outlive a
+lapsed platform plan. **T-455 records the evidence and T-444 stays open** —
+**closing an approval on an inference is how a record starts lying to itself**,
+and the brief says so in those words.
+
+### The owner had the answer the registry did not
+
+**At 2026-12-31T11:20:26Z the owner replied to the Metro Atlanta shop with pilot
+terms**: signup free, no card or bank information required, the shop bills
+customers directly.
+
+**Yesterday's brief said that reply could not be drafted because DD84's partner
+offer was recorded nowhere. That was true of the record and false of the
+business.**
+
+**T-450 closes Done**, answered by the owner. **T-447 does not**, because the
+product is still absent from `ventures.md` — **and now so are its commercial
+terms, which a partner has in writing.** T-454.
+
+**This is the cleanest statement yet of what T-447 is about.** The gap was never
+that DD84 lacked an offer. **It is that this operating record cannot answer a
+question the owner answers in nine minutes**, which makes every brief built on
+it incomplete in a way the brief itself cannot detect.
+
+### A gap closed rather than absorbed
+
+**Yesterday's intake left roughly four and a half hours of 2026-12-30 morning
+unread and recorded it as T-452 instead of absorbing it.** **A bounded re-query
+closed it this run** — filtering promotions and social let one page reach back
+past the window's start.
+
+**Contents: a merchant-feed December store-quality report, two promotions, a
+newsletter, a "Sign in with Google to Gumroad" notice timed 09:36 local, and the
+first Gumroad receipt.** **Nothing customer-facing and nothing urgent — and one
+item worth having.** The sign-in notice **dates the start of the Gumroad session
+that produced the ten self-purchases**, which the 12-31 intake could describe
+only by its effects.
+
+**T-452 closes Done with the contents as the evidence.** **A gap recorded is a
+gap that can be closed; a gap absorbed is not** — which is the argument for
+having written it down at all.
+
+### Process
+
+**Done moved for the first time since 2026-12-21, 34 to 36**, and **both
+closures carry their evidence in the row title** rather than in a brief a reader
+would have to find. **Ten consecutive runs added rows and closed none; this is
+the first that did both.**
+
+**The Georgia Opportunity Ledger's weekly digest arrived, reporting zero
+published opportunities verified in the last 30 days. It was read, recorded and
+acted on not at all** — CLAUDE.md is explicit that Ledger work does not belong
+in this repository, and a digest landing in a shared mailbox does not change
+that.
+
+**The storefront was not called.** It has refused four consecutive times and
+**the question it would answer, T-439, is unchanged since 12-28** — so the
+section reads not available without spending a fifth refusal to say so.
+
+**Deposits searched directly for the fourth consecutive run: zero.** **The
+customer who paid $300.00 has had no reply for five days, and sent mail for this
+window holds exactly one message.**
+
+**Past due rose to 95.53% — a fourth consecutive rise** — while **no row falls
+due today**, the first time that has been true since Christmas Day.
+
+**The leak gate caught one address and was not loosened.** The brief first
+quoted the sender of the contact-form mail in full. **It is DD84's own no-reply
+sender on its own front-door domain, not a customer's** — so the A-13 rule it
+tripped was arguably not the rule it was written for.
+
+**The class stays blunt about the `@` anyway.** An address class that exempted
+"system" senders would require judging, each time, which addresses belong to
+people — **and that is exactly the judgement that fails under habit**, which is
+the reasoning recorded on 2026-12-21 and again on 12-28. **The sentence was
+reworded to name the domain, which is already in this record, and drop the
+mailbox, which adds nothing.**
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0187

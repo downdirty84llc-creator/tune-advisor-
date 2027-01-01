@@ -482,39 +482,47 @@ since 2026-10-08 `service`, `real estate` and `sales`.
 | T-447 | "Who Tuned It?" pitched to nine shops on 12-30 and absent from the venture registry           | ops        | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-448              | 2027-01-02   |
 | T-448 | Gumroad storefront of nine products absent from registry; 12-30 receipts are self-buys        | ops        | **High**     | **Awaiting Owner**       | Owner | **T-447**                    | 2027-01-02   |
 | T-449 | A peer rejected the 12-30 outreach as AI-written; one of nine also undelivered so far         | marketing  | **High**     | **Awaiting Owner**       | Owner | **T-447**                    | 2027-01-02   |
-| T-450 | Metro Atlanta shop open to referrals, sets own pricing; first positive partnership reply      | sales      | **High**     | **Awaiting Owner**       | Owner | **T-447**, A-21              | 2027-01-02   |
+| T-450 | Answered by owner 12-31 with pilot terms; terms themselves now tracked as T-454               | sales      | **High**     | Done                     | Owner | **T-447**, A-21              | 2027-01-02   |
 | T-451 | An MCP application edited live Gumroad receipt text on 12-30; no approval in this record      | ops        | **High**     | **Awaiting Owner**       | Owner | **T-448**                    | 2027-01-02   |
-| T-452 | Intake page stopped 4.5h inside the window on 12-30; that span was not read by any run        | ops        | Normal       | **Blocked**              | Agent | **T-254**, T-44              | 2027-01-02   |
+| T-452 | Gap closed: the 12-30 span held a feed report, a Gumroad sign-in and no customer mail         | ops        | Normal       | Done                     | Agent | **T-254**, T-44              | 2027-01-02   |
+| T-453 | Front-door lead asks for training; training is not a service in the registry or priced        | sales      | **Critical** | **Awaiting Owner**       | Owner | **A-21**, T-447              | 2027-01-02   |
+| T-454 | Pilot terms given to a partner in writing are absent from the registry; two firms know more   | ops        | **High**     | **Awaiting Owner**       | Owner | **T-447**, T-450             | 2027-01-02   |
+| T-455 | Front-door form delivered mail 01-01, four days after A-37 lapsed; evidence, not a verdict    | ops        | Normal       | In Verification          | Agent | **T-444**, A-37              | 2027-01-04   |
 
 **T-37 to T-44 all came from one intake run** against a mailbox no routine had
 ever read. Seven of the eight concern a customer, a permit, money or a deadline,
 and **none existed in this register an hour earlier.**
 
-Counts: **34 Done** · **13 No Action** · **2 Accepted Risk** · 58 In
-Verification · 4 In Progress · **18 Awaiting Approval** · **268 Awaiting Owner**
-· 10 Blocked · 42 Planned · 2 Backlog. **451 tasks.** Recounted mechanically
-with `^\| T-\d+\s*\|`, every bucket printed and the total checked against their
-sum, and IDs checked for duplicates — last **2026-12-31** (**T-447–T-452 added
-by the inbox intake, six rows from one day's outbound work**). **268 of the 451
-rows are Awaiting Owner**, **383 of the 402 open rows are past due**, and
-**eighty-one rows are Critical and open.** **Two rows fall due today.**
-**Twenty-three approval packets pending**, counted from the board rather than
-carried forward; **the figure counts pending packets only (T-257).**
+Counts: **36 Done** · **13 No Action** · **2 Accepted Risk** · 59 In
+Verification · 4 In Progress · **18 Awaiting Approval** · **269 Awaiting Owner**
+· 9 Blocked · 42 Planned · 2 Backlog. **454 tasks.** Recounted mechanically with
+`^\| T-\d+\s*\|`, every bucket printed and the total checked against their sum,
+and IDs checked for duplicates — last **2027-01-01** (**T-453–T-455 added by the
+inbox intake; T-450 and T-452 closed Done with evidence and retitled to carry
+it**). **269 of the 454 rows are Awaiting Owner**, **385 of the 403 open rows
+are past due**, and **eighty-two rows are Critical and open.** **No row falls
+due today.** **Twenty-three approval packets pending**, counted from the board
+rather than carried forward; **the figure counts pending packets only (T-257).**
 
-**Past due: 92%, 91%, 93%, 93%, 94%, 95% across the last six runs, counts 349,
-349, 365, 365, 373, 383.** The arithmetic behind this figure was explained on
+**Done moved for the first time since 2026-12-21: 34 to 36.** Both closures
+carry evidence in their titles rather than in a brief that has to be looked up —
+**T-452 because the gap it recorded was re-queried and read, and T-450 because
+the owner answered it in writing on 12-31.** **Ten consecutive runs added rows
+and closed none; this is the first that did both.**
+
+**Past due: 91%, 93%, 93%, 94%, 95%, 96% across the last six runs, counts 349,
+365, 365, 373, 383, 385.** The arithmetic behind this figure was explained on
 nine consecutive runs and **is now a cross-reference rather than a paragraph**:
 it moves with when rows were dated, not with the work.
 
 **Both directions are on the record and they are indistinguishable in a single
-percentage.** Three runs held at 349 while the percentage fell — **the
-denominator growing.** Three rises since, 349→365→373→383, were **the numerator
-growing**, as due-today rows crossed midnight unanswered. **A falling percentage
-has meant progress on none of the occasions it fell**, and the rise is the only
-movement that has ever meant anything. **It has now risen three runs running.**
+percentage.** Three early runs held at 349 while the percentage fell — **the
+denominator growing.** **Four consecutive rises since, 349→365→373→383→385, are
+the numerator growing**, as due-today rows crossed midnight unanswered. **A
+falling percentage has meant progress on none of the occasions it fell.**
 
 **T-448's title was rejected by the row-builder at 98 characters against a
-95-character column, and nothing was written.** The assertion that catches this
+95-character column on 2026-12-31, and nothing was written.** The assertion
 exists because a silently truncated title is a corrupted row; **it fired, the
 title was shortened, and the insert was re-run whole.** Recorded because a guard
 that works is worth as much in the log as one that fails.
