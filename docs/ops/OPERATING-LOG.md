@@ -22374,4 +22374,97 @@ explicit placeholder token first.
 
 ---
 
-## Next entry: OL-0187
+## OL-0187 — 2027-01-01 daily command brief
+
+**Run:** 2027-01-01, fired 10:50:51Z, started 10:51:10Z, finished
+2027-01-01T10:52:30Z. Both read from the clock (T-116). **Routine:**
+`/dd84-daily-brief`. **Class A. Nothing sent, published, charged or changed.**
+**Checkout:** `HEAD` = `origin/claude/claude-md-docs-cqvhy6` = `ac0a8eb`, clean,
+no `src/`. **173 tracked files against the prompt's 28.** **Output:**
+`docs/ops/briefs/2027-01-01-daily-brief.md`. **Second run today. First daily
+brief of 2027.**
+
+### A pending question became a recorded outcome
+
+**T-421 asked what DD84's New Year's Day hours were. Today is that day and it
+was never answered.**
+
+**So the public listing answered it by default**: anyone who looked the business
+up today was told 9:00 AM–5:30 PM, while the calendar showed nobody expected.
+**Whether that is true is not something this record can establish, and what it
+cost, if anything, is unknowable from here.**
+
+**T-421 was retitled to carry the outcome rather than left reading as a live
+question** — "New Year hours never answered; the public listing answered by
+default on 2027-01-01." **A row that still asks a question whose date has passed
+is a row that misleads the next reader.**
+
+**Its status was changed to In Verification and then reverted within the
+minute.** In Verification is this register's bucket for agent work awaiting
+evidence; **the hours on a public listing are still the owner's to set**, so
+Awaiting Owner is the accurate bucket and the retitle alone carries the change.
+**The same reasoning as the `Superseded` reversion on 2026-12-28: the status
+vocabulary means something, and bending it to express nuance costs more than the
+nuance is worth.**
+
+### No rows added
+
+**Every other finding mapped to an existing row** — T-430, T-432, T-436, T-437,
+T-439, T-441, T-443, T-447, T-453, T-454, T-455, A-37 via T-444. **One retitle,
+no new rows.**
+
+### The count that the brief argues actually matters
+
+**Eighty of the eighty-two open Critical rows are past due, and the oldest is
+134 days old.** Six were raised this week and none has moved.
+
+**The brief states the conclusion plainly and it is not about volume:** this
+record has produced a brief every weekday without interruption since the
+Routines gap was fixed, **so the board is not short of information. What it is
+short of is decisions** — and **the number that matters is not 403 open rows but
+23 approval packets, the oldest pending since October.**
+
+**That is a judgement about the shape of the board rather than a finding from
+the mail**, which is what a daily brief is for, and it is stated once rather
+than implied across six sections.
+
+### Two people waiting, neither answerable
+
+**A customer who paid $300.00 five days ago, and a training enquiry that arrived
+overnight.** **Neither can be replied to**: the first needs A-21 or a narrower
+decision on acknowledging receipt without the $150.00 figure; **the second asks
+for a service the registry does not list at all.**
+
+**Eight obligations now carry no price.** The brief offers the narrower
+decisions alongside A-21 rather than only restating the blocked packet — **a
+reply that says "received, details to follow" needs no pricing authority, and
+saying whether training is offered at all needs no price either.**
+
+### Process
+
+**No deposit in the window — fourth consecutive direct search — and no outbound
+payment either**, which the brief notes as **the first day since 12-21 with
+neither a credit order nor a subscription charge.**
+
+**The storefront was not called**, by this morning's judgement: four consecutive
+refusals and an unchanged question behind them. **Spending a fifth refusal to
+report the same "not available" would be activity rather than work.**
+
+**No row falls due today, the first time since Christmas Day — and the brief
+says in the same breath that it is a dating artefact, not a lull**, with eighty
+past-due Criticals behind it. **A zero that looks like calm and is not gets the
+correction in the same sentence as the figure.**
+
+**Past due rose to 95.53%, a fourth consecutive rise.** **Done moved 34 to 36
+this morning**, the first closures since 2026-12-21.
+
+**The brief declines the prompt's "quiet day" framing for the fifth time, and
+for once concedes half of it**: a quiet day in the mail, not a quiet day on the
+board.
+
+**The finish time was read from the clock and substituted**, written as an
+explicit placeholder token first.
+
+---
+
+## Next entry: OL-0188
